@@ -36,8 +36,10 @@ After approval, connect the GitHub account to [Community Cloud](https://share.st
 | Suggested repository name | `Netflix-Content-Strategy-Analytics` |
 | Branch | `main` |
 | Main file path | `dashboard/app.py` |
-| Python | `3.12` |
+| Python | `3.12` for local reproduction or `3.14` for the current Cloud build |
 | Access | Public only with owner approval |
+
+The Cloud build uses Python 3.14. The app requirements select NumPy 2.3.5 for Python 3.14 to use its prebuilt Linux wheel. The local Python 3.12 environment retains NumPy 2.2.6.
 
 In Advanced settings, enter this top-level TOML setting in the Secrets field. It selects the file source and contains no credentials.
 
