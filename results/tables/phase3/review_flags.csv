@@ -1,0 +1,20 @@
+show_id,type,release_year,date_added,addition_delay_years,invalid_date,invalid_duration,negative_delay,runtime_recovered,possible_duplicate
+s1552,TV Show,2021,2020-12-14,-1,False,False,True,False,False
+s1697,TV Show,2021,2020-11-15,-1,False,False,True,False,False
+s2921,TV Show,2021,2020-02-13,-1,False,False,True,False,False
+s3169,TV Show,2020,2019-12-06,-1,False,False,True,False,False
+s3288,TV Show,2020,2019-11-13,-1,False,False,True,False,False
+s3370,TV Show,2020,2019-10-25,-1,False,False,True,False,False
+s3372,Movie,2014,2019-10-25,5,False,False,False,False,True
+s3434,TV Show,2020,2019-10-11,-1,False,False,True,False,False
+s4845,TV Show,2019,2018-05-30,-1,False,False,True,False,False
+s4846,TV Show,2019,2018-05-29,-1,False,False,True,False,False
+s5395,Movie,2018,2017-07-01,-1,False,False,True,False,False
+s5542,Movie,2017,2017-04-04,0,False,False,False,True,False
+s5659,TV Show,2018,2016-12-23,-2,False,False,True,False,False
+s5678,TV Show,2017,2016-12-13,-1,False,False,True,False,False
+s5795,Movie,2010,2016-09-16,6,False,False,False,True,False
+s5814,Movie,2015,2016-08-15,1,False,False,False,True,False
+s6530,Movie,2014,2019-10-25,5,False,False,False,False,True
+s7064,Movie,2019,2018-10-26,-1,False,False,True,False,False
+s7113,TV Show,2016,2013-03-31,-3,False,False,True,False,False

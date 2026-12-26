@@ -1,0 +1,13 @@
+column,before_dtype,before_missing,before_missing_pct,after_dtype,after_missing,after_missing_pct
+show_id,object,0,0.0,string,0,0.0
+type,object,0,0.0,object,0,0.0
+title,object,0,0.0,string,0,0.0
+director,object,2634,29.91,string,2634,29.91
+cast,object,825,9.37,string,825,9.37
+country,object,831,9.44,string,831,9.44
+date_added,object,10,0.11,datetime64[ns],10,0.11
+release_year,int64,0,0.0,Int64,0,0.0
+rating,object,4,0.05,string,7,0.08
+duration,object,3,0.03,string,0,0.0
+listed_in,object,0,0.0,string,0,0.0
+description,object,0,0.0,string,0,0.0

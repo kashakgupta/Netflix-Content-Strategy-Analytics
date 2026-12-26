@@ -1,0 +1,19 @@
+-- Local administrator runs this once in the netflix_db Query Tool.
+-- Fail on any existing role of the same name. Never change an existing password.
+BEGIN;
+DO $check$
+BEGIN
+ IF current_database() <> 'netflix_db' THEN
+   RAISE EXCEPTION 'Open the netflix_db Query Tool';
+ END IF;
+END $check$;
+CREATE ROLE netflix_reader LOGIN NOSUPERUSER NOCREATEDB NOCREATEROLE NOREPLICATION
+ PASSWORD '__VERIFIER__';
+ALTER ROLE netflix_reader SET default_transaction_read_only = on;
+GRANT CONNECT ON DATABASE netflix_db TO netflix_reader;
+GRANT USAGE ON SCHEMA netflix_bi TO netflix_reader;
+GRANT SELECT ON netflix_bi.source_titles, netflix_bi.summary TO netflix_reader;
+COMMIT;
+SELECT current_database() AS database_name,
+ has_table_privilege('netflix_reader','netflix_bi.source_titles','SELECT') AS source_read,
+ has_table_privilege('netflix_reader','netflix_bi.summary','SELECT') AS summary_read;

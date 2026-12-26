@@ -1,0 +1,10 @@
+genre,snapshot_titles,snapshot_pct,baseline,recent,growth_pct,share_change_pp,exclusion,segment,size_cutoff,benchmark_pct
+Classic Movies,116,1.317134,19,73,284.210526,1.204476,Below minimum,Excluded,370.000000,37.292915
+TV Sci-Fi & Fantasy,84,0.953787,19,38,100.000000,0.305888,Below minimum,Excluded,370.000000,37.292915
+TV Horror,75,0.851595,14,40,185.714286,0.533479,Below minimum,Excluded,370.000000,37.292915
+Anime Features,71,0.806177,16,28,75.000000,0.154894,Below minimum,Excluded,370.000000,37.292915
+Cult Movies,71,0.806177,16,35,118.750000,0.334612,Below minimum,Excluded,370.000000,37.292915
+Teen TV Shows,69,0.783468,10,37,270.000000,0.597451,Below minimum,Excluded,370.000000,37.292915
+TV Thrillers,57,0.647212,10,26,160.000000,0.315037,Below minimum,Excluded,370.000000,37.292915
+Classic & Cult TV,28,0.317929,13,7,-46.153846,-0.278513,Below minimum,Excluded,370.000000,37.292915
+TV Shows,16,0.181674,4,5,25.000000,-0.012624,Below minimum,Excluded,370.000000,37.292915

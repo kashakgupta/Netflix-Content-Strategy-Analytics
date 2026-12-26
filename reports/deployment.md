@@ -1,0 +1,68 @@
+# Streamlit Community Cloud deployment
+
+**Deployment target** · public portfolio demonstration of the historical catalogue. This guide describes the configuration. A public URL is only usable after a successful hosted check.
+
+## Run from a clean checkout
+
+From the repository root in Windows PowerShell, use Python 3.12. Create a separate environment outside the checkout. This path reads the included CSVs and needs no database credentials.
+
+```powershell
+$venv = Join-Path $env:TEMP ("netflix-demo-" + [guid]::NewGuid().ToString("N"))
+python -m venv $venv
+$python = Join-Path $venv 'Scripts\python.exe'
+& $python -m pip install -r dashboard/requirements.txt
+& $python -m pip check
+$env:DATA_SOURCE = 'csv'
+& $python -m streamlit run dashboard/app.py --server.address localhost --server.port 8518
+```
+
+Open the local URL printed by Streamlit. Expect the **Processed CSV** indicator, 8,807 titles, 6,131 movies and 2,676 TV shows. The app displays a load failure if any required extract is absent. Use the [full project setup](../README.md#new-machine) to rebuild the extracts or run the notebooks.
+
+## Repository contents
+
+- [Application](../dashboard/app.py) and [app dependencies](../dashboard/requirements.txt). Community Cloud searches the entry point's directory first. The [root requirements](../requirements.txt) also support local notebooks and tests.
+- Five UTF-8 CSV files under `data/processed`. The cleaned titles and four sets of credits are required together. Review the [notices](../THIRD_PARTY_NOTICES.md) before publication.
+- [Country codes](../src/country_codes.csv) and [map boundaries](../results/graphs/world_50m.json) for the Global Content Analysis page.
+- [Theme](../.streamlit/config.toml), [styles](../dashboard/assets/styles.css), [views](../dashboard/views/) and [shared modules](../src/). Keep the same directory structure and filename case.
+
+Do not upload the raw source, workstation credentials, local exports or an environment directory. The public app allows filtered CSV downloads. Anyone with access to a public repository can also read the five processed files.
+
+## Hosted settings
+
+After approval, connect the GitHub account to [Community Cloud](https://share.streamlit.io/) and select the published repository. Use the following settings.
+
+| Field | Value |
+|---|---|
+| Suggested repository name | `Netflix-Content-Strategy-Analytics` |
+| Branch | `main` |
+| Main file path | `dashboard/app.py` |
+| Python | `3.12` |
+| Access | Public only with owner approval |
+
+In Advanced settings, enter this top-level TOML setting in the Secrets field. It selects the file source and contains no credentials.
+
+```toml
+DATA_SOURCE = "csv"
+```
+
+Keep the local PostgreSQL password off the service. Cloud cannot reach a database on the developer's localhost. Without the setting above, the app defaults to PostgreSQL. Restart the app after changing the source. The local configuration binds to localhost. The hosting service must set its own server address and port at launch.
+
+## Local deployment rehearsal
+
+A separate Windows environment installed only the seven direct requirements in the dashboard file. The package consistency check passed. A checkout from the Git index started with the CSV setting above and no raw dataset. All nine pages rendered at 1,440 and 390 pixels in Edge. India plus Dramas returned 662 titles. An actor search for Kher narrowed those results to 55. Empty results and reset worked. The browser downloaded one matching record with eleven columns for *Dick Johnson Is Dead*.
+
+These checks used a local server. A hosted Linux build and signed-out visit still require verification.
+
+## Public acceptance check
+
+1. Visit the deployed URL in a signed-out browser. Verify that the app renders without GitHub or Streamlit login.
+2. Confirm the source indicator, the three overview counts and all nine navigation links. Open the map and confirm country shading.
+3. Select India and Dramas, verify 662 distinct titles, navigate to Explorer and confirm that the selection persists. Reset.
+4. Search for *Dick Johnson Is Dead* and open the downloaded CSV. Expect one matching record and eleven columns. Verify that clearing the search restores the catalogue.
+5. Check a phone-width view, refresh the page, and confirm there are no credential prompts or application exceptions. Record the public URL and date only after these checks pass.
+
+If setup fails, inspect the Community Cloud build logs for missing packages, wrong case in filenames, missing map assets or a missing source setting. Never include credentials in a shared log.
+
+## Platform references
+
+[Deployment steps](https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app/deploy) · [Dependency resolution](https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app/app-dependencies) · [Root-level settings and environment variables](https://docs.streamlit.io/develop/concepts/connections/secrets-management)

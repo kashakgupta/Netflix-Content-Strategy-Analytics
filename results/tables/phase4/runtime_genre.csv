@@ -1,0 +1,21 @@
+genre,count,mean,median
+International Movies,2752,110.34993,107.00000
+Dramas,2427,113.05109,109.00000
+Comedies,1674,103.87634,101.00000
+Documentaries,869,81.63061,86.00000
+Action & Adventure,859,113.51572,108.00000
+Independent Movies,756,101.05159,98.00000
+Children & Family Movies,641,79.93604,87.00000
+Romantic Movies,616,110.57305,107.00000
+Thrillers,577,107.16638,103.00000
+Music & Musicals,375,106.12533,101.00000
+Horror Movies,357,98.44538,95.00000
+Stand-Up Comedy,343,67.32653,65.00000
+Sci-Fi & Fantasy,243,106.01646,102.00000
+Sports Movies,219,94.69863,95.00000
+Classic Movies,116,118.64655,118.00000
+LGBTQ Movies,102,94.29412,94.00000
+Anime Features,71,92.94366,96.00000
+Cult Movies,71,104.52113,99.00000
+Faith & Spirituality,65,105.58462,105.00000
+Movies,57,47.01754,44.00000

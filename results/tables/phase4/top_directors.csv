@@ -1,0 +1,4994 @@
+director,Movie,TV Show,titles,rank
+Rajiv Chilaka,22,0,22,1
+Jan Suter,21,0,21,2
+Raúl Campos,19,0,19,3
+Marcus Raboy,15,1,16,4
+Suhas Kadav,16,0,16,4
+Jay Karas,15,0,15,6
+Cathy Garcia-Molina,13,0,13,7
+Jay Chapman,12,0,12,8
+Martin Scorsese,12,0,12,8
+Youssef Chahine,12,0,12,8
+Steven Spielberg,11,0,11,11
+Don Michael Paul,10,0,10,12
+Anurag Kashyap,8,1,9,13
+David Dhawan,9,0,9,13
+Shannon Hartman,9,0,9,13
+Yılmaz Erdoğan,9,0,9,13
+Fernando Ayllón,8,0,8,17
+Hakan Algül,8,0,8,17
+Hanung Bramantyo,8,0,8,17
+Johnnie To,8,0,8,17
+Justin G. Dyck,8,0,8,17
+Kunle Afolayan,8,0,8,17
+Lance Bangs,8,0,8,17
+Quentin Tarantino,7,1,8,17
+Robert Rodriguez,8,0,8,17
+Ryan Polito,7,1,8,17
+Troy Miller,8,0,8,17
+Umesh Mehra,8,0,8,17
+Clint Eastwood,7,0,7,29
+Dibakar Banerjee,7,0,7,29
+Hidenori Inoue,7,0,7,29
+Lasse Hallström,7,0,7,29
+Leslie Small,7,0,7,29
+Mae Czarina Cruz,7,0,7,29
+McG,7,0,7,29
+Noah Baumbach,7,0,7,29
+Omoni Oboli,7,0,7,29
+Ozan Açıktan,7,0,7,29
+Prakash Satam,7,0,7,29
+Priyadarshan,6,1,7,29
+Ram Gopal Varma,7,0,7,29
+Ron Howard,7,0,7,29
+S.S. Rajamouli,7,0,7,29
+Toshiya Shinohara,7,0,7,29
+Anees Bazmee,6,0,6,45
+Ashutosh Gowariker,6,0,6,45
+David Fincher,6,0,6,45
+Imtiaz Ali,6,0,6,45
+Jesse V. Johnson,6,0,6,45
+Joey So,6,0,6,45
+Karan Johar,6,0,6,45
+Kevin Smith,6,0,6,45
+Manny Rodriguez,6,0,6,45
+Matt Askem,6,0,6,45
+Michael Simon,5,1,6,45
+Milan Luthria,6,0,6,45
+Rajkumar Santoshi,6,0,6,45
+Riri Riza,6,0,6,45
+Robert Luketic,6,0,6,45
+Robert Vince,6,0,6,45
+Rocky Soraya,6,0,6,45
+Sameh Abdulaziz,6,0,6,45
+Sooraj R. Barjatya,6,0,6,45
+Steve Ball,6,0,6,45
+Steve Brill,6,0,6,45
+Steven Soderbergh,6,0,6,45
+Tilak Shetty,6,0,6,45
+Vlad Yudin,6,0,6,45
+Wenn V. Deramas,6,0,6,45
+William Lau,6,0,6,45
+Wong Jing,6,0,6,45
+Zoya Akhtar,6,0,6,45
+Abbas Alibhai Burmawalla,5,0,5,73
+Abhishek Chaubey,4,1,5,73
+Alex Woo,5,0,5,73
+Andy Tennant,5,0,5,73
+Angga Dwimas Sasongko,5,0,5,73
+Antoinette Jadaone,5,0,5,73
+Anurag Basu,5,0,5,73
+Ava DuVernay,5,0,5,73
+David Batty,5,0,5,73
+Detlev Buck,5,0,5,73
+Indra Kumar,5,0,5,73
+Ishi Rudell,5,0,5,73
+Jay Roach,5,0,5,73
+Joe Berlinger,3,2,5,73
+John G. Avildsen,5,0,5,73
+John Paul Tremblay,4,1,5,73
+Ken Burns,2,3,5,73
+Khaled Marei,5,0,5,73
+Kıvanç Baruönü,5,0,5,73
+Lana Wachowski,5,0,5,73
+Lilly Wachowski,5,0,5,73
+Lynn Shelton,5,0,5,73
+Madhur Bhandarkar,5,0,5,73
+Mahesh Manjrekar,5,0,5,73
+Mani Ratnam,5,0,5,73
+Martin Campbell,5,0,5,73
+Masahiko Murata,5,0,5,73
+Mastan Alibhai Burmawalla,5,0,5,73
+Mike Clattenburg,5,0,5,73
+Mike Smith,4,1,5,73
+Nagesh Kukunoor,5,0,5,73
+Niyi Akinmolayan,5,0,5,73
+Oliver Stone,4,1,5,73
+Paul Thomas Anderson,5,0,5,73
+Poj Arnon,5,0,5,73
+Prakash Jha,5,0,5,73
+Rajiv Mehra,5,0,5,73
+Rathindran R Prasad,4,1,5,73
+Robb Wells,4,1,5,73
+Rohit Shetty,5,0,5,73
+Shigeaki Kubo,5,0,5,73
+Spike Lee,5,0,5,73
+Stanley Moore,5,0,5,73
+Thierry Donard,5,0,5,73
+Vince Marcello,5,0,5,73
+Vishal Bhardwaj,5,0,5,73
+Wilson Yip,5,0,5,73
+Ahmad El-Badri,4,0,4,120
+Ahmed Nader Galal,4,0,4,120
+Alastair Fothergill,1,3,4,120
+Antoine Fuqua,4,0,4,120
+Antonio Campos,4,0,4,120
+B. V. Nandini Reddy,3,1,4,120
+Banjong Pisanthanakun,4,0,4,120
+Barry Avrich,4,0,4,120
+Bo Burnham,4,0,4,120
+Brad Anderson,3,1,4,120
+Brian Levant,4,0,4,120
+Bruno Garotti,4,0,4,120
+Chia-Liang Liu,4,0,4,120
+Chris Stokes,4,0,4,120
+Christopher Storer,4,0,4,120
+Clay Glen,4,0,4,120
+Conrad Helten,4,0,4,120
+Cristina Jacob,4,0,4,120
+Dan Villegas,4,0,4,120
+David Ayer,3,1,4,120
+David Zucker,4,0,4,120
+Dennis Dugan,4,0,4,120
+Edward Cotterill,4,0,4,120
+Ernie Barbarash,4,0,4,120
+Fajar Bustomi,4,0,4,120
+Farah Khan,4,0,4,120
+Farhan Akhtar,4,0,4,120
+Fernando González Molina,4,0,4,120
+Frank Capra,4,0,4,120
+Gregory Hoblit,4,0,4,120
+Hernán Zin,4,0,4,120
+Hiroyuki Seshita,3,1,4,120
+Hrishikesh Mukherjee,4,0,4,120
+Jeremy Saulnier,4,0,4,120
+John Huston,4,0,4,120
+Jun Lana,4,0,4,120
+Karthik Subbaraj,3,1,4,120
+Kayode Kasum,4,0,4,120
+Kundan Shah,4,0,4,120
+Lee Tamahori,4,0,4,120
+Lucas Margutti,4,0,4,120
+Luis Ara,4,0,4,120
+Maroun Baghdadi,4,0,4,120
+Michael McKay,4,0,4,120
+Michael Tiddes,4,0,4,120
+Mike Flanagan,3,1,4,120
+Mike Gunther,4,0,4,120
+Mike Newell,4,0,4,120
+Moses Inwang,4,0,4,120
+Nishikant Kamat,4,0,4,120
+Paul Dugdale,4,0,4,120
+Peter Farrelly,4,0,4,120
+Peter Segal,4,0,4,120
+Philippe Aractingi,4,0,4,120
+Qaushiq Mukherjee,4,0,4,120
+Raja Gosnell,4,0,4,120
+Rakeysh Omprakash Mehra,4,0,4,120
+Rob Minkoff,4,0,4,120
+Rob Reiner,4,0,4,120
+Roger Kumble,4,0,4,120
+Rohit Jugraj,4,0,4,120
+Sam Liu,4,0,4,120
+Savage Steve Holland,4,0,4,120
+Sean McNamara,4,0,4,120
+Shaun Paul Piccinino,4,0,4,120
+Shyam Benegal,4,0,4,120
+Stan Lathan,2,2,4,120
+Steve Carr,4,0,4,120
+Subhash Ghai,4,0,4,120
+Sudhir Mishra,4,0,4,120
+Terry Gilliam,4,0,4,120
+Vikramaditya Motwane,3,1,4,120
+Wael Ehsan,4,0,4,120
+Wael Ihsan,4,0,4,120
+Werner Herzog,4,0,4,120
+Yoshiyuki Tomino,4,0,4,120
+Abhinay Deo,3,0,3,196
+Abhishek Kapoor,3,0,3,196
+Abhishek Sharma,3,0,3,196
+Adam Carolla,3,0,3,196
+Adam McKay,3,0,3,196
+Adam Shankman,3,0,3,196
+Adrian Teh,3,0,3,196
+Adriano Rudiman,3,0,3,196
+Adze Ugah,3,0,3,196
+Ahmed Al-Badry,3,0,3,196
+Akiva Schaffer,3,0,3,196
+Alex Díaz,3,0,3,196
+Alex Lehmann,3,0,3,196
+Alexis Morante,3,0,3,196
+Alfonso Cuarón,3,0,3,196
+Amitoj Mann,3,0,3,196
+Amr Arafa,3,0,3,196
+Andibachtiar Yusuf,3,0,3,196
+Andrew Duncan,3,0,3,196
+Andrew Lau Wai-Keung,3,0,3,196
+Andrzej Bartkowiak,3,0,3,196
+Anirban Majumder,3,0,3,196
+Ashwin Saravanan,3,0,3,196
+Asit Mohapatra,3,0,3,196
+Atom Egoyan,3,0,3,196
+Aziz Mirza,3,0,3,196
+BB Sasore,2,1,3,196
+Barak Goodman,3,0,3,196
+Barry Levinson,3,0,3,196
+Barry Sonnenfeld,3,0,3,196
+Bedran Güzel,3,0,3,196
+Bejoy Nambiar,2,1,3,196
+Blair Simmons,3,0,3,196
+Bobby Farrelly,3,0,3,196
+Bobcat Goldthwait,3,0,3,196
+Brett Haley,3,0,3,196
+Burak Aksak,3,0,3,196
+Cem Yılmaz,3,0,3,196
+Chandrakant Kulkarni,3,0,3,196
+Chapman Way,3,0,3,196
+Charles Stone III,3,0,3,196
+Cheh Chang,3,0,3,196
+Chris Buck,3,0,3,196
+Chris Howe,3,0,3,196
+Chris Smith,3,0,3,196
+Chris Weitz,3,0,3,196
+Christopher Nolen,3,0,3,196
+Cosima Spender,2,1,3,196
+Craig Brewer,3,0,3,196
+Dante Lam,3,0,3,196
+David Mackenzie,3,0,3,196
+David Michôd,3,0,3,196
+David R. Ellis,3,0,3,196
+Diego Pignataro,3,0,3,196
+Drake Doremus,3,0,3,196
+Dustin McKenzie,3,0,3,196
+Elaine McMillion Sheldon,2,1,3,196
+Eli Roth,2,1,3,196
+Eric Darnell,3,0,3,196
+Ethan Coen,3,0,3,196
+Ezekiel Norton,3,0,3,196
+Florent Bodin,3,0,3,196
+Frank Coraci,3,0,3,196
+Frank Oz,3,0,3,196
+G.J. Echternkamp,3,0,3,196
+Gabriele Muccino,3,0,3,196
+Gajendra Ahire,3,0,3,196
+Garry Marshall,3,0,3,196
+Gastón Duprat,3,0,3,196
+Gerardo Olivares,3,0,3,196
+Gilles Paquet-Brenner,3,0,3,196
+Gonzalo López-Gallego,3,0,3,196
+Greg MacGillivray,3,0,3,196
+Greg Rankin,3,0,3,196
+Guillermo del Toro,3,0,3,196
+Hardik Mehta,3,0,3,196
+Hasan Karacadağ,3,0,3,196
+Ifa Isfansyah,2,1,3,196
+Ishaya Bako,3,0,3,196
+Ismail Farouk,3,0,3,196
+Israel Adrián Caetano,3,0,3,196
+Ivan Reitman,3,0,3,196
+Jalil Lespert,2,1,3,196
+James Wan,3,0,3,196
+Jane Campion,3,0,3,196
+Jared Hess,2,1,3,196
+Jeff Baena,3,0,3,196
+Jeff Nichols,3,0,3,196
+Jerry Rothwell,3,0,3,196
+Joe Camp,3,0,3,196
+Joel Coen,3,0,3,196
+John Asher,3,0,3,196
+John Fortenberry,3,0,3,196
+John Lee Hancock,3,0,3,196
+John Schultz,3,0,3,196
+Jon M. Chu,3,0,3,196
+Jon Rosenbaum,3,0,3,196
+Jonathan Demme,3,0,3,196
+Julien Leclercq,2,1,3,196
+Karyn Kusama,3,0,3,196
+Kazuchika Kise,3,0,3,196
+Kemi Adetiba,2,1,3,196
+Ken Ghosh,3,0,3,196
+Kenneth Gyang,3,0,3,196
+Ketan Mehta,3,0,3,196
+Kief Davidson,3,0,3,196
+Kim Nguyen,3,0,3,196
+Kobun Shizuno,2,1,3,196
+Latif Faiziyev,3,0,3,196
+Leena Yadav,3,0,3,196
+Leigh Janiak,3,0,3,196
+Lekh Tandon,3,0,3,196
+Les Mayfield,3,0,3,196
+Linda Mendoza,3,0,3,196
+Louis C.K.,3,0,3,196
+Maclain Way,3,0,3,196
+Mahesh Bhatt,3,0,3,196
+Mahmoud Karim,3,0,3,196
+Manolo Caro,2,1,3,196
+Marc Forster,3,0,3,196
+Marcos Bucay,3,0,3,196
+Maria Ripoll,3,0,3,196
+Mark A.Z. Dippé,3,0,3,196
+Mark Raso,3,0,3,196
+Mark Waters,3,0,3,196
+Matías Gueilburt,3,0,3,196
+Michael Bay,3,0,3,196
+Michael Dowse,3,0,3,196
+Michèle Ohayon,3,0,3,196
+Mikhail Red,3,0,3,196
+Mohamed Hamdy,3,0,3,196
+Mohamed Samy,3,0,3,196
+Momoko Kamiya,3,0,3,196
+Morgan Neville,3,0,3,196
+Munjal Shroff,3,0,3,196
+Nate Adams,3,0,3,196
+Neal Brennan,3,0,3,196
+Neeraj Pandey,3,0,3,196
+Nila Madhab Panda,3,0,3,196
+Noriyuki Abe,3,0,3,196
+Note Chern-Yim,3,0,3,196
+Obi Emelonye,2,1,3,196
+Olivia M. Lamasan,3,0,3,196
+Olivier Assayas,3,0,3,196
+Onir,3,0,3,196
+Orlando von Einsiedel,3,0,3,196
+Pablo Larraín,3,0,3,196
+Pang Ho-cheung,3,0,3,196
+Pankaj Batra,3,0,3,196
+Paul Greengrass,3,0,3,196
+Paul W.S. Anderson,3,0,3,196
+Paul Weitz,3,0,3,196
+Peter Jackson,3,0,3,196
+Peter Spirer,3,0,3,196
+Petra Costa,3,0,3,196
+Peyton Reed,3,0,3,196
+Phillip Noyce,3,0,3,196
+Pidi Baiq,3,0,3,196
+Prakash Mehra,3,0,3,196
+Pratim D. Gupta,3,0,3,196
+Raj Kapoor,3,0,3,196
+Raj Kumar Gupta,3,0,3,196
+Rajiv Menon,3,0,3,196
+Rajkumar Hirani,3,0,3,196
+Rako Prijanto,3,0,3,196
+Rano Karno,3,0,3,196
+Reginald Hudlin,3,0,3,196
+Remo D'Souza,3,0,3,196
+Renny Harlin,3,0,3,196
+Ribhu Dasgupta,3,0,3,196
+Ric Roman Waugh,3,0,3,196
+Richard Weston,3,0,3,196
+Ricky Gervais,3,0,3,196
+Rob Cohen,3,0,3,196
+Robert O. Peters,3,0,3,196
+Robert Zemeckis,3,0,3,196
+Roger Allers,3,0,3,196
+Roger Donaldson,3,0,3,196
+Roland Emmerich,3,0,3,196
+Ron Myrick,3,0,3,196
+Ron Oliver,3,0,3,196
+Sachin Yardi,3,0,3,196
+Satish Rajwade,3,0,3,196
+Scott Stewart,3,0,3,196
+Scott Zabielski,3,0,3,196
+Sebastián Schindel,3,0,3,196
+Sermiyan Midyat,3,0,3,196
+Seth Barrish,3,0,3,196
+Seyi Babatope,3,0,3,196
+Shawn Levy,3,0,3,196
+Shirish Kunder,3,0,3,196
+Shyamal Chaulia,3,0,3,196
+Simon Wells,3,0,3,196
+Simon Wincer,3,0,3,196
+Sofia Coppola,3,0,3,196
+Soudade Kaadan,3,0,3,196
+Steve Sacks,3,0,3,196
+Steven C. Miller,3,0,3,196
+Sujoy Ghosh,3,0,3,196
+Sumitra Bhave,3,0,3,196
+Sunil Sukthankar,3,0,3,196
+Sylvester Stallone,3,0,3,196
+TJ Sullivan,3,0,3,196
+Tate Taylor,3,0,3,196
+Theodore Boborol,3,0,3,196
+Tiller Russell,2,1,3,196
+Tim Burton,3,0,3,196
+Timo Tjahjanto,3,0,3,196
+Todd Phillips,3,0,3,196
+Toka McBaror,3,0,3,196
+Tom Hooper,3,0,3,196
+Tope Oshin,3,0,3,196
+Toshiyuki Kubooka,3,0,3,196
+Vicky Matthews,3,0,3,196
+Vikas Bahl,3,0,3,196
+Vivieno Caldinelli,3,0,3,196
+Walter C. Miller,3,0,3,196
+Walter Hill,3,0,3,196
+Wolfgang Petersen,3,0,3,196
+Yasmin Ahmad,3,0,3,196
+Yoshikazu Yasuhiko,3,0,3,196
+Ömer Faruk Sorak,3,0,3,196
+A. L. Vijay,2,0,2,418
+A.R. Murugadoss,2,0,2,418
+Aaron Moorhead,2,0,2,418
+Aaron Sorkin,2,0,2,418
+Abba T. Makama,2,0,2,418
+Abhijit Panse,2,0,2,418
+Aditya Kripalani,2,0,2,418
+Aditya Sarpotdar,2,0,2,418
+Ahishor Solomon,2,0,2,418
+Ahmed Zain,2,0,2,418
+Ahmed Zein,2,0,2,418
+Aitor Arregi,2,0,2,418
+Ajay Bhuyan,2,0,2,418
+Alban Teurlai,1,1,2,418
+Alejandro Agresti,2,0,2,418
+Alejandro Doria,2,0,2,418
+Alejandro Fernández Almendras,2,0,2,418
+Alejandro Montiel,2,0,2,418
+Alessandro Angulo,1,1,2,418
+Alex Merkin,2,0,2,418
+Alex Proyas,2,0,2,418
+Alex Timbers,2,0,2,418
+Alex Zamm,2,0,2,418
+Alexandre Aja,2,0,2,418
+Alexandre Avancini,2,0,2,418
+Ali F. Mostafa,2,0,2,418
+Ali Ragab,2,0,2,418
+Ali Taner Baltacı,2,0,2,418
+Alison Klayman,2,0,2,418
+Alistair Legrand,2,0,2,418
+Amy Poehler,2,0,2,418
+Amy Schumer,2,0,2,418
+Andrew Niccol,2,0,2,418
+Andrew Tan,1,1,2,418
+Andy Fickman,2,0,2,418
+Angelina Jolie,2,0,2,418
+Anggy Umbara,2,0,2,418
+Anthony D'Souza,2,0,2,418
+Anthony Giordano,2,0,2,418
+Anthony Minghella,2,0,2,418
+Anthony Scott Burns,2,0,2,418
+Antonio Serrano,2,0,2,418
+Anu Menon,2,0,2,418
+Anurin Nwunembom,2,0,2,418
+Apoorva Lakhia,2,0,2,418
+Ari Sandel,2,0,2,418
+Asghar Farhadi,2,0,2,418
+Ashok Nanda,2,0,2,418
+Ashwiny Iyer Tiwari,2,0,2,418
+Asif Kapadia,2,0,2,418
+Atanu Ghosh,2,0,2,418
+Audu Paden,2,0,2,418
+Avadhoot Gupte,2,0,2,418
+Baljit Singh Deo,2,0,2,418
+Baran bo Odar,2,0,2,418
+Barbra Streisand,2,0,2,418
+Basu Chatterjee,2,0,2,418
+Ben Simms,2,0,2,418
+Ben Wallis,2,0,2,418
+Ben Wheatley,2,0,2,418
+Benjamin Turner,2,0,2,418
+Benny Safdie,2,0,2,418
+Bernie Denk,2,0,2,418
+Bert Marcus,2,0,2,418
+Bill Condon,2,0,2,418
+Bill D'Elia,2,0,2,418
+Bille Woodruff,2,0,2,418
+Billy Corben,1,1,2,418
+Binayak Das,2,0,2,418
+Björn Stein,2,0,2,418
+Bong Joon Ho,2,0,2,418
+Bonni Cohen,2,0,2,418
+Brad Bird,2,0,2,418
+Brad Peyton,2,0,2,418
+Bradley Parker,2,0,2,418
+Brett Ratner,2,0,2,418
+Brian De Palma,2,0,2,418
+Brian Klein,2,0,2,418
+Brian Oakes,2,0,2,418
+Brian Robbins,2,0,2,418
+Brian Volk-Weiss,2,0,2,418
+Bruce Beresford,2,0,2,418
+Bryan Bertino,2,0,2,418
+Bunmi Ajakaiye,1,1,2,418
+Byron Howard,2,0,2,418
+Cal Seville,2,0,2,418
+Chad Van De Keere,2,0,2,418
+Chanda Bell,2,0,2,418
+Charles Uwagbai,2,0,2,418
+Charlie Lightening,2,0,2,418
+Charlie McDowell,2,0,2,418
+Chito S. Roño,2,0,2,418
+Chris Bell,2,0,2,418
+Chris Bould,2,0,2,418
+Chris Renaud,2,0,2,418
+Chris Robinson,2,0,2,418
+Chris Sivertson,2,0,2,418
+Christopher Guest,2,0,2,418
+Christopher Smith,2,0,2,418
+Ciarán Foy,2,0,2,418
+Claire Scanlon,2,0,2,418
+Clark Johnson,2,0,2,418
+Colin Trevorrow,2,0,2,418
+Corey Yuen,2,0,2,418
+Courtney Hunt,2,0,2,418
+Cristi Puiu,2,0,2,418
+Dallas Jackson,2,0,2,418
+Damien O’Connor,2,0,2,418
+Damián Romay,2,0,2,418
+Dan Forrer,1,1,2,418
+Dan Gilroy,2,0,2,418
+Daniel Alfredson,2,0,2,418
+Daniel Benmayor,2,0,2,418
+Daniel Calparsoro,2,0,2,418
+Daniel Gray Longino,2,0,2,418
+Daniel Kontur,1,1,2,418
+Daniel Lindsay,2,0,2,418
+Daniel Mann,2,0,2,418
+Daniel Oriahi,2,0,2,418
+Daniel Stamm,2,0,2,418
+Danny Boyle,2,0,2,418
+Darren Lynn Bousman,2,0,2,418
+Dave Higby,2,0,2,418
+David Dobkin,2,0,2,418
+David E. Talbert,2,0,2,418
+David Fairhead,2,0,2,418
+David Gordon Green,2,0,2,418
+David M. Rosenthal,2,0,2,418
+David O. Russell,2,0,2,418
+David Pablos,2,0,2,418
+David Pastor,2,0,2,418
+David Paul Meyer,2,0,2,418
+David Sington,2,0,2,418
+Davis Guggenheim,2,0,2,418
+Dee Rees,2,0,2,418
+Delhiprasad Deenadayalan,2,0,2,418
+Demetri Martin,2,0,2,418
+Dennie Gordon,2,0,2,418
+Derek Cianfrance,2,0,2,418
+Dharmesh Darshan,2,0,2,418
+Dimitri Logothetis,2,0,2,418
+Dino Risi,2,0,2,418
+Dominic Sena,2,0,2,418
+Don Bluth,2,0,2,418
+Duncan Jones,2,0,2,418
+Eduardo Chauvet,2,0,2,418
+Eduardo Roy Jr.,2,0,2,418
+Edwin,2,0,2,418
+Ekene Som Mekwunye,2,0,2,418
+Eli Craig,2,0,2,418
+Emmett Malloy,2,0,2,418
+Eric Idle,2,0,2,418
+Eric Radomski,2,0,2,418
+Erik Canuel,2,0,2,418
+Errol Morris,2,0,2,418
+Erwin van den Eshof,2,0,2,418
+Esteban Crespo,2,0,2,418
+Esteban Vidal,2,0,2,418
+Estela Renner,1,1,2,418
+Everardo González,2,0,2,418
+Fabien Beziat,2,0,2,418
+Faris Godus,1,1,2,418
+Federico Lemos,2,0,2,418
+Federico Veiroj,2,0,2,418
+Femi Oyeniran,2,0,2,418
+Fernando Meirelles,2,0,2,418
+Fisher Stevens,2,0,2,418
+Florian Henckel von Donnersmarck,2,0,2,418
+Floyd Russ,2,0,2,418
+Francesco Imperato,2,0,2,418
+Frank Rajah Arase,2,0,2,418
+Funke Akindele,2,0,2,418
+Gareth Evans,2,0,2,418
+Gary Fleder,2,0,2,418
+Gary Howsam,1,1,2,418
+Gary Ross,2,0,2,418
+Gautham Vasudev Menon,0,2,2,418
+George C. Wolfe,2,0,2,418
+George Clooney,2,0,2,418
+George Ford,2,0,2,418
+Gianfranco Rosi,2,0,2,418
+Gillian Robespierre,2,0,2,418
+Girish Malik,2,0,2,418
+Gore Verbinski,2,0,2,418
+Gregory Caruso,2,0,2,418
+Griffin Dunne,2,0,2,418
+Gus Van Sant,2,0,2,418
+Guy Ritchie,2,0,2,418
+Hadi El Bagoury,2,0,2,418
+Haifaa Al-Mansour,2,0,2,418
+Hajime Kamegaki,2,0,2,418
+Halitha Shameem,2,0,2,418
+Hani Hamdi,2,0,2,418
+Hannah Fidell,2,0,2,418
+Harold Cronk,2,0,2,418
+Harvey Lowry,2,0,2,418
+Hazem Fouda,2,0,2,418
+Heber Cannon,2,0,2,418
+Heidi Ewing,2,0,2,418
+Herman Yau,2,0,2,418
+Hideaki Anno,2,0,2,418
+Hiromasa Yonebayashi,2,0,2,418
+Houda Benyamina,1,1,2,418
+Howard Zieff,2,0,2,418
+Hsu Chih-yen,2,0,2,418
+Hsu Fu-chun,0,2,2,418
+Hugues Nancy,2,0,2,418
+Husam El-Gohari,2,0,2,418
+Hussein Kamal,2,0,2,418
+Ian Cheney,2,0,2,418
+Ian Edelman,2,0,2,418
+Ian MacNaughton,2,0,2,418
+Ibrahim Bin Mohamed,2,0,2,418
+Iginio Straffi,0,2,2,418
+Isaac Ezban,2,0,2,418
+Ivan Ayr,2,0,2,418
+J.A. Bayona,2,0,2,418
+J.C. Chandor,2,0,2,418
+J.D. Dillard,2,0,2,418
+JP Habac,2,0,2,418
+Jack C. Newell,2,0,2,418
+Jacob Joice,2,0,2,418
+Jacob Kornbluth,2,0,2,418
+James Bobin,2,0,2,418
+James Mangold,2,0,2,418
+James McTeigue,2,0,2,418
+James Ponsoldt,2,0,2,418
+James Toback,2,0,2,418
+James Wong,2,0,2,418
+James Yukich,2,0,2,418
+Jani Lachauer,1,1,2,418
+Janusz Majewski,2,0,2,418
+Jason Paul Laxamana,2,0,2,418
+Jason Reitman,2,0,2,418
+Javier Ruiz Caldera,2,0,2,418
+Jay Chandrasekhar,1,1,2,418
+Jayan Moodley,2,0,2,418
+Jayson Thiessen,2,0,2,418
+Jeethu Joseph,2,0,2,418
+Jeff Orlowski,2,0,2,418
+Jeff Tremaine,2,0,2,418
+Jeff Wadlow,2,0,2,418
+Jeffrey Walker,2,0,2,418
+Jehane Noujaim,2,0,2,418
+Jeremy Kenyon Lockyer Corbell,2,0,2,418
+Jerrold Tarog,2,0,2,418
+Jerry Seinfeld,1,1,2,418
+Jill Bauer,1,1,2,418
+Jim Henson,2,0,2,418
+Joe Dante,2,0,2,418
+Joe DeMaio,2,0,2,418
+Joe Roth,2,0,2,418
+Joel Gallen,1,1,2,418
+Johannes Roberts,2,0,2,418
+John Dahl,2,0,2,418
+John Dower,1,1,2,418
+John Duigan,2,0,2,418
+John Erick Dowdle,2,0,2,418
+John Ford,2,0,2,418
+John Hillcoat,2,0,2,418
+John Stockwell,2,0,2,418
+John Wells,2,0,2,418
+Jon Favreau,2,0,2,418
+Jon Garaño,2,0,2,418
+Jon Lucas,2,0,2,418
+Jon Shenk,2,0,2,418
+Jonathan Hensleigh,2,0,2,418
+Jonathan Levine,2,0,2,418
+Jonathan Mostow,2,0,2,418
+Joram Lürsen,2,0,2,418
+Jose Manuel Colón,2,0,2,418
+Joseph Sargent,2,0,2,418
+Josh Safdie,2,0,2,418
+Jota Linares,2,0,2,418
+Joyce Bernal,2,0,2,418
+Julia Reichert,1,1,2,418
+Julián Hernández,2,0,2,418
+Jung-ah Im,0,2,2,418
+Justin Benson,2,0,2,418
+Justin Kelly,2,0,2,418
+Justin Webster,1,1,2,418
+Kabir Sadanand,2,0,2,418
+Kagiso Lediga,2,0,2,418
+Kareem Tabsch,2,0,2,418
+Karen J. Lloyd,2,0,2,418
+Kasia Uscinska,2,0,2,418
+Kedar Shinde,2,0,2,418
+Keegan Kuhn,2,0,2,418
+Keishi Otomo,2,0,2,418
+Keith Scholey,2,0,2,418
+Kenny Young,2,0,2,418
+Keoni Waxman,2,0,2,418
+Kevin Layne,2,0,2,418
+Kevin MacDonald,2,0,2,418
+Kevin Munroe,2,0,2,418
+Khaled El Halafawy,2,0,2,418
+Kim A. Snyder,2,0,2,418
+Kim Joo-hyung,2,0,2,418
+Kim Seong-hun,1,1,2,418
+Kingsley Ogoro,2,0,2,418
+Kip Andersen,2,0,2,418
+Kris Pearn,2,0,2,418
+Kristian Mercado,2,0,2,418
+Ksshitij Chaudhary,2,0,2,418
+Kunal Kohli,2,0,2,418
+Kunihiko Yuyama,2,0,2,418
+Kyle Newacheck,2,0,2,418
+Kyran Kelly,1,1,2,418
+Larry Latham,2,0,2,418
+Lars von Trier,2,0,2,418
+Laura Brownson,2,0,2,418
+Laxman Utekar,2,0,2,418
+Lee Hirsch,2,0,2,418
+Leo Riley,2,0,2,418
+Leslie Iwerks,2,0,2,418
+Lewis Milestone,2,0,2,418
+Liam Lynch,2,0,2,418
+Liam O'Donnell,2,0,2,418
+Liz Garbus,2,0,2,418
+Luc Vinciguerra,2,0,2,418
+Lucky Kuswandi,2,0,2,418
+Luis Alfaro,1,1,2,418
+Luis Estrada,2,0,2,418
+Luis Lopez,2,0,2,418
+Luis Valdez,2,0,2,418
+Luv Ranjan,2,0,2,418
+Lynn Novick,0,2,2,418
+M. Night Shyamalan,2,0,2,418
+Madeleine Parry,2,0,2,418
+Mag Hsu,2,0,2,418
+Mahsun Kırmızıgül,2,0,2,418
+Makarand Mane,2,0,2,418
+Malcolm D. Lee,2,0,2,418
+Malik Nejer,1,1,2,418
+Mana Yasuda,2,0,2,418
+Manish Jha,2,0,2,418
+Mar Targarona,2,0,2,418
+Marcelo Galvão,2,0,2,418
+Mariano Cohn,2,0,2,418
+Mark Osborne,2,0,2,418
+Mark Palansky,2,0,2,418
+Mark Steven Johnson,2,0,2,418
+Mark Thornton,2,0,2,418
+Mark Tonderai,1,1,2,418
+Martin Gorst,2,0,2,418
+Mary Harron,2,0,2,418
+Maryo J. De los Reyes,2,0,2,418
+Masaaki Yuasa,1,1,2,418
+Masaru Matsumoto,2,0,2,418
+Mateo Gil,1,1,2,418
+Matt Kugelman,2,0,2,418
+Matthew Vaughn,2,0,2,418
+Meltem Bozoflu,2,0,2,418
+Mez Tharatorn,2,0,2,418
+Michael Cuesta,2,0,2,418
+Michael D. Black,2,0,2,418
+Michael Damian,2,0,2,418
+Michael Drumm,2,0,2,418
+Michael Fimognari,2,0,2,418
+Michael Goguen,2,0,2,418
+Michael J. Bassett,2,0,2,418
+Michael Patrick King,2,0,2,418
+Michael Showalter,2,0,2,418
+Michael Winterbottom,2,0,2,418
+Miguel Arteta,2,0,2,418
+Mike Binder,2,0,2,418
+Mike Birbiglia,2,0,2,418
+Mikhil Musale,2,0,2,418
+Mitch Schauer,2,0,2,418
+Mohamed Diab,2,0,2,418
+Mohit Suri,2,0,2,418
+Morgan Spurlock,2,0,2,418
+Muharrem Gülmez,2,0,2,418
+Mukul Anand,2,0,2,418
+Mysskin,2,0,2,418
+Måns Mårlind,2,0,2,418
+N. Linguswamy,2,0,2,418
+Nadia Hallgren,2,0,2,418
+Nagraj Manjule,2,0,2,418
+Najwa Najjar,2,0,2,418
+Naoko Yamada,2,0,2,418
+Navaniat Singh,2,0,2,418
+Nawapol Thamrongrattanarit,2,0,2,418
+Neil Jordan,2,0,2,418
+Neill Blomkamp,2,0,2,418
+Nelson McCormick,2,0,2,418
+Nia Dinata,2,0,2,418
+Nicholas Kharkongor,2,0,2,418
+Nick Broomfield,2,0,2,418
+Nick Castle,2,0,2,418
+Nicolas Pesce,2,0,2,418
+Nicolás López,2,0,2,418
+Nikhil Advani,2,0,2,418
+Nitesh Tiwari,2,0,2,418
+Noam Murro,1,1,2,418
+Norman Jewison,2,0,2,418
+Oliver Twinch,2,0,2,418
+Olivier Marchal,2,0,2,418
+Olivier Megaton,1,1,2,418
+Oluseyi Asurf,2,0,2,418
+Oriol Paulo,1,1,2,418
+Osgood Perkins,2,0,2,418
+Oz Rodriguez,2,0,2,418
+Paco Plaza,2,0,2,418
+Padmakumar Narasimhamurthy,2,0,2,418
+Parambrata Chatterjee,2,0,2,418
+Park Hoon-jung,2,0,2,418
+Parkpoom Wongpoom,2,0,2,418
+Pascal Amanfo,2,0,2,418
+Patricia Font,1,1,2,418
+Patricia Rozema,2,0,2,418
+Patrick Brice,2,0,2,418
+Patryk Vega,2,0,2,418
+Paul Andrew Williams,2,0,2,418
+Paul Haggis,2,0,2,418
+Paul Solet,2,0,2,418
+Paul Soriano,2,0,2,418
+Paul Verhoeven,2,0,2,418
+Pete Travis,2,0,2,418
+Peter Berg,2,0,2,418
+Peter Chelsom,2,0,2,418
+Peter Hutchings,2,0,2,418
+Peter Lepeniotis,2,0,2,418
+Peter Orton,2,0,2,418
+Peter Sullivan,2,0,2,418
+Phil Weinstein,2,0,2,418
+Philipp Stölzl,2,0,2,418
+Pierre Morel,2,0,2,418
+Punit Malhotra,2,0,2,418
+R. Ellis Frazier,2,0,2,418
+RZA,2,0,2,418
+Rachel Grady,2,0,2,418
+Raditya Dika,2,0,2,418
+Rajat Kapoor,2,0,2,418
+Ramsey Nouah,2,0,2,418
+Randal Kleiser,2,0,2,418
+Randall Lobb,2,0,2,418
+Rashida Jones,1,1,2,418
+Rebecca Zlotowski,2,0,2,418
+Reema Kagti,2,0,2,418
+Renzil D'Silva,2,0,2,418
+Rhys Thomas,2,0,2,418
+Rian Johnson,2,0,2,418
+Richard Bailey,2,0,2,418
+Richard LaGravenese,2,0,2,418
+Richard Rich,2,0,2,418
+Ridley Scott,2,0,2,418
+Ringo Lam,2,0,2,418
+Rizal Mantovani,2,0,2,418
+Rob Marshall,2,0,2,418
+Rob Seidenglanz,0,2,2,418
+Robert Altman,2,0,2,418
+Robert Kenner,1,1,2,418
+Robin Swicord,2,0,2,418
+Rod Blackhurst,2,0,2,418
+Rodrigo Van Der Put,2,0,2,418
+Ron Davis,2,0,2,418
+Ronna Gradus,1,1,2,418
+Ross Boyask,2,0,2,418
+Ross Kauffman,2,0,2,418
+Ruben Fleischer,2,0,2,418
+Rudy Soedjarwo,2,0,2,418
+Ruel S. Bayani,2,0,2,418
+Rusty Cundieff,2,0,2,418
+Ryan Coogler,2,0,2,418
+Ryan Murphy,2,0,2,418
+S.S. Wilson,2,0,2,418
+Sachin,2,0,2,418
+Saket Chaudhary,2,0,2,418
+Salvador Calvo,2,0,2,418
+Sam Dunn,2,0,2,418
+Sam Hobkinson,2,0,2,418
+Sam Mendes,2,0,2,418
+Sam Raimi,2,0,2,418
+Sam Taplin,2,0,2,418
+Sam Wrench,2,0,2,418
+Sameer Vidwans,2,0,2,418
+Sang-ho Yeon,2,0,2,418
+Sangeeth Sivan,2,0,2,418
+Sanjay Jadhav,2,0,2,418
+Santosh Sivan,2,0,2,418
+Sara Colangelo,2,0,2,418
+Sarah Adina Smith,2,0,2,418
+Sarah Gavron,2,0,2,418
+Saratswadee Wongsomphet,2,0,2,418
+Sarjun,1,1,2,418
+Satish Kaushik,2,0,2,418
+Satyajit Bhatkal,2,0,2,418
+Scott Aukerman,2,0,2,418
+Scott Hicks,2,0,2,418
+Scott L. Montoya,2,0,2,418
+Scott Moore,2,0,2,418
+Scott Moran,2,0,2,418
+Sean Cisterna,2,0,2,418
+Sean Penn,2,0,2,418
+Sekhar Kammula,2,0,2,418
+Selçuk Aydemir,2,0,2,418
+Sergio Leone,2,0,2,418
+Shakti Samanta,2,0,2,418
+Shakun Batra,2,0,2,418
+Shalini Kantayya,2,0,2,418
+Shashank Khaitan,2,0,2,418
+Shashanka Ghosh,2,0,2,418
+Sherif Arafa,2,0,2,418
+Shin Won-ho,0,2,2,418
+Shinji Aramaki,2,0,2,418
+Shirley Frimpong-Manso,2,0,2,418
+Shivam Nair,2,0,2,418
+Shlok Sharma,2,0,2,418
+Sidheswar Shukla,2,0,2,418
+Simon J. Smith,2,0,2,418
+Simon Stone,2,0,2,418
+Sion Sono,1,1,2,418
+Smeep Kang,2,0,2,418
+Soumendra Padhi,1,1,2,418
+Spike Jonze,2,0,2,418
+Sridhar Rangayan,2,0,2,418
+Sriram Raghavan,2,0,2,418
+Stacie Passon,2,0,2,418
+Stanisław Różewicz,2,0,2,418
+Stanley Kubrick,2,0,2,418
+Stanley Nelson,2,0,2,418
+Stanley Tong,2,0,2,418
+Stephen Chiodo,2,0,2,418
+Stephen Chow,2,0,2,418
+Stephen Daldry,2,0,2,418
+Stephen Frears,2,0,2,418
+Stephen Herek,2,0,2,418
+Steve Gukas,2,0,2,418
+Steve Paley,2,0,2,418
+Steven Bognar,1,1,2,418
+Steven Brill,2,0,2,418
+Sudesh Manjrekar,2,0,2,418
+Sumit Das,2,0,2,418
+Sundar C.,2,0,2,418
+Suparn Verma,2,0,2,418
+Susan Johnson,2,0,2,418
+Susannah Ward,2,0,2,418
+Swapnaneel Jayakar,2,0,2,418
+Sylvie Verheyde,2,0,2,418
+Syrine Boulanouar,2,0,2,418
+Sze Yu Lau,2,0,2,418
+T.J. Martin,2,0,2,418
+Taika Waititi,2,0,2,418
+Tanuja Chandra,2,0,2,418
+Tarek Al Eryan,2,0,2,418
+Tarsem Singh,2,0,2,418
+Tarun Mansukhani,2,0,2,418
+Ted Demme,2,0,2,418
+Ted Emery,2,0,2,418
+Tensai Okamura,1,1,2,418
+Terry Jones,2,0,2,418
+Thierry Demaizière,1,1,2,418
+Thiru,2,0,2,418
+Thomas Astruc,1,1,2,418
+Thomas Sieben,2,0,2,418
+Tig Notaro,1,1,2,418
+Tigmanshu Dhulia,2,0,2,418
+Tim Johnson,2,0,2,418
+Tim Maltby,2,0,2,418
+Tim Story,2,0,2,418
+Timothy Woodward Jr.,2,0,2,418
+Toa Fraser,2,0,2,418
+Todd Kauffman,2,0,2,418
+Tom Donahue,2,0,2,418
+Tom Ford,2,0,2,418
+Tom McGrath,2,0,2,418
+Tom Shadyac,2,0,2,418
+Tony Giglio,2,0,2,418
+Tony Scott,2,0,2,418
+Tosin Coker,1,1,2,418
+Tosin Igho,2,0,2,418
+Trey Edward Shults,2,0,2,418
+Trivikram Srinivas,2,0,2,418
+Tsutomu Mizushima,1,1,2,418
+Tsuyoshi Nakakuki,2,0,2,418
+Tyler Perry,2,0,2,418
+Tyler Spindel,2,0,2,418
+Ulises Valencia,2,0,2,418
+Umesh Shukla,2,0,2,418
+Upi Avianto,2,0,2,418
+V Vignarajan,2,0,2,418
+Vasan Bala,1,1,2,418
+Vikram Bhatt,2,0,2,418
+Vinil Mathew,2,0,2,418
+Vipul Amrutlal Shah,2,0,2,418
+Vir Das,2,0,2,418
+Walter Taylaur,2,0,2,418
+Warren P. Sonoda,2,0,2,418
+Wayne Blair,2,0,2,418
+Weica Wang,1,1,2,418
+Wes Craven,2,0,2,418
+Will Gluck,2,0,2,418
+Will Yapp,2,0,2,418
+William Brent Bell,2,0,2,418
+William Wyler,2,0,2,418
+Yorgos Lanthimos,2,0,2,418
+Yoshiyuki Momose,2,0,2,418
+Zack Snyder,2,0,2,418
+Zak Hilditch,2,0,2,418
+Ziad Doueiri,1,1,2,418
+Zoe Berriatúa,2,0,2,418
+Àlex Pastor,2,0,2,418
+Álex de la Iglesia,2,0,2,418
+Şenol Sönmez,2,0,2,418
+A. Raajdheep,1,0,1,1023
+A. Salaam,1,0,1,1023
+Aadish Keluskar,1,0,1,1023
+Aamir Bashir,1,0,1,1023
+Aamir Khan,1,0,1,1023
+Aanand Rai,1,0,1,1023
+Aaron Burns,1,0,1,1023
+Aaron Hancox,1,0,1,1023
+Aaron Hann,1,0,1,1023
+Aaron Lieber,1,0,1,1023
+Aaron Nee,1,0,1,1023
+Aaron Woodley,1,0,1,1023
+Aaron Woolf,1,0,1,1023
+Aatmaram Dharne,1,0,1,1023
+Abbas Mustan,1,0,1,1023
+Abbas Tyrewala,1,0,1,1023
+Abby Epstein,1,0,1,1023
+Abdellatif Kechiche,1,0,1,1023
+Abdul Aziz Hashad,1,0,1,1023
+Abdulaziz Alshlahei,1,0,1,1023
+Abdullah Al Noor,1,0,1,1023
+Abel Ferrara,1,0,1,1023
+Abhay Chopra,1,0,1,1023
+Abhijeet Deshpande,1,0,1,1023
+Abhijit Kokate,1,0,1,1023
+Abhinav Shiv Tiwari,1,0,1,1023
+Abhishek Saxena,1,0,1,1023
+Abhishek Varman,1,0,1,1023
+Abir Sengupta,1,0,1,1023
+Abosi Ogba,1,0,1,1023
+Abu Bakr Shawky,1,0,1,1023
+Achille Brice,1,0,1,1023
+Aco Tenriyagelli,0,1,1,1023
+Adam Alleca,1,0,1,1023
+Adam B. Stein,1,0,1,1023
+Adam Bhala Lough,1,0,1,1023
+Adam Bolt,1,0,1,1023
+Adam Collins,1,0,1,1023
+Adam Darke,1,0,1,1023
+Adam Davis,1,0,1,1023
+Adam Del Giudice,1,0,1,1023
+Adam Deyoe,1,0,1,1023
+Adam Dubin,1,0,1,1023
+Adam Egypt Mortimer,1,0,1,1023
+Adam Larson Broder,1,0,1,1023
+Adam Leon,1,0,1,1023
+Adam MacDonald,1,0,1,1023
+Adam Marino,1,0,1,1023
+Adam Nee,1,0,1,1023
+Adam Nimoy,1,0,1,1023
+Adam Randall,1,0,1,1023
+Adam Salky,1,0,1,1023
+Adam Schlesinger,1,0,1,1023
+Adam Sjöberg,1,0,1,1023
+Adam Smith,1,0,1,1023
+Adam Wingard,1,0,1,1023
+Adam Wood,1,0,1,1023
+Adarsh Eshwarappa,1,0,1,1023
+Adekunle Nodash Adejuyigbe,1,0,1,1023
+Adele K. Thomas,1,0,1,1023
+Adirek Wattaleela,1,0,1,1023
+Adisorn Tresirikasem,1,0,1,1023
+Aditya Vikram Sengupta,1,0,1,1023
+Adrian Murray,1,0,1,1023
+Adriana Trigiani,1,0,1,1023
+Adrien Lagier,0,1,1,1023
+Adrián García Bogliano,0,1,1,1023
+Advait Chandan,1,0,1,1023
+Afia Nathaniel,1,0,1,1023
+Afonso Poyart,1,0,1,1023
+Agasyah Karim,1,0,1,1023
+Agnidev Chatterjee,1,0,1,1023
+Agustí Villaronga,1,0,1,1023
+Ah Loong,0,1,1,1023
+Ahmad Samir Farag,1,0,1,1023
+Ahmed El Gendy,1,0,1,1023
+Ahmed Medhat,1,0,1,1023
+Ahmed Saleh,1,0,1,1023
+Ahmed Siddiqui,1,0,1,1023
+Ahmed Yousry,1,0,1,1023
+Ahmet Katıksız,0,1,1,1023
+Ahn Byoung-wook,1,0,1,1023
+Ahsan Rahim,1,0,1,1023
+Aijaz Khan,1,0,1,1023
+Ainsley Gardiner,1,0,1,1023
+Ajay Bahl,1,0,1,1023
+Ajay Phansekar,1,0,1,1023
+Ajithkumar,1,0,1,1023
+Akashdeep,1,0,1,1023
+Akay Mason,1,0,1,1023
+Akhigbe Ilozobhie,1,0,1,1023
+Akhil Paul,1,0,1,1023
+Akihiko Yamashita,1,0,1,1023
+Akin Omotoso,1,0,1,1023
+Akira Saitoh,1,0,1,1023
+Akiva Goldsman,1,0,1,1023
+Akiyuki Shinbo,1,0,1,1023
+Akram Farouk,1,0,1,1023
+Akshay Akkineni,1,0,1,1023
+Akshay Sanjeev Chavan,1,0,1,1023
+Akshay Shankar,1,0,1,1023
+Al Campbell,1,0,1,1023
+Alaa Eddine Aljem,1,0,1,1023
+Alain Brunard,0,1,1,1023
+Alain Darborg,1,0,1,1023
+Alain Desrochers,1,0,1,1023
+Alain Gagnol,1,0,1,1023
+Alan Alda,1,0,1,1023
+Alan Hicks,1,0,1,1023
+Alan J. Pakula,1,0,1,1023
+Alan Mak,1,0,1,1023
+Alan Parker,1,0,1,1023
+Alan Poul,0,1,1,1023
+Alan Rickman,1,0,1,1023
+Alan Yang,1,0,1,1023
+Alana Waksman,1,0,1,1023
+Alankrita Shrivastava,1,0,1,1023
+Albert Hughes,1,0,1,1023
+Albert Sharpe,1,0,1,1023
+Alberto Arnaut Estrada,1,0,1,1023
+Alberto Rodríguez,1,0,1,1023
+Alejandra Márquez Abella,1,0,1,1023
+Alejandro De Grazia,1,0,1,1023
+Alejandro G. Iñárritu,1,0,1,1023
+Alejandro Hartmann,0,1,1,1023
+Alejandro Lozano,0,1,1,1023
+Alejandro Martinez-Beltran,1,0,1,1023
+Alejandro Ruax,1,0,1,1023
+Aleksey German,1,0,1,1023
+Aleksey Tsitsilin,1,0,1,1023
+Alessandra de Rossi,1,0,1,1023
+Alessandro Pepe,1,0,1,1023
+Alessio Cremonini,1,0,1,1023
+Alethea Jones,1,0,1,1023
+Alex Brewer,1,0,1,1023
+Alex Burunova,1,0,1,1023
+Alex Coletti,1,0,1,1023
+Alex Garland,1,0,1,1023
+Alex Gibney,0,1,1,1023
+Alex Holmes,1,0,1,1023
+Alex Infascelli,1,0,1,1023
+Alex Israel,1,0,1,1023
+Alex Law,1,0,1,1023
+Alex Parkinson,1,0,1,1023
+Alex Ranarivelo,1,0,1,1023
+Alex Richanbach,1,0,1,1023
+Alex Smith,1,0,1,1023
+Alex Stapleton,1,0,1,1023
+Alex Winter,1,0,1,1023
+Alexander Smith,1,0,1,1023
+Alexandra Dean,1,0,1,1023
+Alexandre Espigares,1,0,1,1023
+Alexandre Heboyan,1,0,1,1023
+Alexandre Reinecke,1,0,1,1023
+Alexandros Avranas,1,0,1,1023
+Alexis Almström,1,0,1,1023
+Alexx Media,0,1,1,1023
+Alfons Adetuyi,1,0,1,1023
+Alfonso Arau,1,0,1,1023
+Alfonso Cortés-Cavanillas,1,0,1,1023
+Alfonso Rodríguez,1,0,1,1023
+Alfonso Serrano Maturino,1,0,1,1023
+Alfred Gimeno,1,0,1,1023
+Ali Bin Matar,1,0,1,1023
+Ali Kalthami,0,1,1,1023
+Ali Samadi Ahadi,1,0,1,1023
+Ali Scher,1,0,1,1023
+Ali Tabrizi,1,0,1,1023
+Ali Yorgancıoğlu,1,0,1,1023
+Alice Filippi,1,0,1,1023
+Alice Mathias,1,0,1,1023
+Alice Rohrwacher,1,0,1,1023
+Alice Waddington,1,0,1,1023
+Alice Wu,1,0,1,1023
+Alicky Sussman,1,0,1,1023
+Alik Sakharov,1,0,1,1023
+Alina Teodorescu,1,0,1,1023
+Alison E. Rose,1,0,1,1023
+Alison MacLean,1,0,1,1023
+Alka Amarkant Dubey,1,0,1,1023
+Allan Jacobsen,1,0,1,1023
+Allan Ungar,1,0,1,1023
+Allen Coulter,1,0,1,1023
+Allen Hughes,1,0,1,1023
+Ally Pankiw,0,1,1,1023
+Alma Har'el,1,0,1,1023
+Almudena Carracedo,1,0,1,1023
+Almunsif Alsuwaisi,1,0,1,1023
+Alo Sarkar,1,0,1,1023
+Alphonso J. Wesson,1,0,1,1023
+Alê Abreu,1,0,1,1023
+Amaan Khan,1,0,1,1023
+Amal Neerad,1,0,1,1023
+Amalie Næsby Fick,1,0,1,1023
+Amanda Micheli,1,0,1,1023
+Amanda Raymond,1,0,1,1023
+Amandha Wyanto,1,0,1,1023
+Amar Gupte,1,0,1,1023
+Amar Kaushik,1,0,1,1023
+Amara Cash,1,0,1,1023
+Amardeep Singh Gill,1,0,1,1023
+Amarjit Virdi,1,0,1,1023
+Amarpreet G S Chabbra,1,0,1,1023
+Amber Tamblyn,1,0,1,1023
+Amin Dora,1,0,1,1023
+Amir Galvan Cervera,1,0,1,1023
+Amir Mohiuddin,1,0,1,1023
+Amit Barot,1,0,1,1023
+Amit Rai,1,0,1,1023
+Amit Roy,1,0,1,1023
+Amit Saxena,1,0,1,1023
+Amitabha Singh,1,0,1,1023
+Amitava Bhattacharya,1,0,1,1023
+Amman Abbasi,1,0,1,1023
+Amol Palekar,1,0,1,1023
+Amr Salama,1,0,1,1023
+Amro Salah,1,0,1,1023
+Amshan Kumar,1,0,1,1023
+Amy Rice,1,0,1,1023
+Amy Segal,1,0,1,1023
+Ana Kokkinos,1,0,1,1023
+Ana Lily Amirpour,1,0,1,1023
+Ana Quiroga,1,0,1,1023
+Anand Kamalakar,1,0,1,1023
+Anand Ravichandran,1,0,1,1023
+Anand Tiwari,1,0,1,1023
+Anand Tucker,1,0,1,1023
+Ananda Krishnan,1,0,1,1023
+Anant Balani,1,0,1,1023
+Ananth Narayan Mahadevan,1,0,1,1023
+Anas Khan,1,0,1,1023
+Anatole Litvak,1,0,1,1023
+Andaç Haznedaroğlu,1,0,1,1023
+Anders Falck,1,0,1,1023
+Anders Sømme Hammer,1,0,1,1023
+Andrea Arnold,1,0,1,1023
+Andrea Molaioli,1,0,1,1023
+Andreas Johnsen,1,0,1,1023
+Andreas Pichler,1,0,1,1023
+Andreas Prochaska,1,0,1,1023
+Andres Clariond,1,0,1,1023
+Andrew Bergman,1,0,1,1023
+Andrew Bujalski,1,0,1,1023
+Andrew C. Erin,1,0,1,1023
+Andrew Davis,1,0,1,1023
+Andrew Dean,1,0,1,1023
+Andrew Dominik,1,0,1,1023
+Andrew Douglas,1,0,1,1023
+Andrew Fleming,1,0,1,1023
+Andrew Goth,1,0,1,1023
+Andrew J. Smith,1,0,1,1023
+Andrew Jenks,1,0,1,1023
+Andrew L. Schmidt,1,0,1,1023
+Andrew Lau Wai-keung,1,0,1,1023
+Andrew Loo,1,0,1,1023
+Andrew Meier,1,0,1,1023
+Andrew Mogel,1,0,1,1023
+Andrew Nackman,1,0,1,1023
+Andrew Renzi,1,0,1,1023
+Andrew Sandler,1,0,1,1023
+Andrew Slater,1,0,1,1023
+Andrew Stanton,1,0,1,1023
+Andrew Sullivan,1,0,1,1023
+Andrew Wessels,1,0,1,1023
+Andrucha Waddington,0,1,1,1023
+André D'Elia,1,0,1,1023
+André Odendaal,1,0,1,1023
+André Øvredal,1,0,1,1023
+Andrés Beltrán,0,1,1,1023
+Andrés Couturier,1,0,1,1023
+Andrés Feddersen,1,0,1,1023
+Andy Caballero,1,0,1,1023
+Andy Capper,1,0,1,1023
+Andy Devonshire,0,1,1,1023
+Andy Goddard,1,0,1,1023
+Andy Serkis,1,0,1,1023
+Ang Lee,1,0,1,1023
+Ange Basterga,0,1,1,1023
+Angel Kristi Williams,1,0,1,1023
+Angelika Sigl,1,0,1,1023
+Angshuman Ghosh,1,0,1,1023
+Aniedi Anwah,1,0,1,1023
+Anik Datta,1,0,1,1023
+Anil Sharma,1,0,1,1023
+Anil Thomas,1,0,1,1023
+Anil V. Kumar,1,0,1,1023
+Anindya Chatterjee,1,0,1,1023
+Aniruddha Roy Chowdhury,1,0,1,1023
+Anissa Bonnefont,1,0,1,1023
+Anita Barbosa,1,0,1,1023
+Anita Udeep,1,0,1,1023
+Anjali Nayar,1,0,1,1023
+Anjum Shahzad,1,0,1,1023
+Ann Deborah Fishman,1,0,1,1023
+Anna Boden,1,0,1,1023
+Anna Elizabeth James,1,0,1,1023
+Anna Migotto,1,0,1,1023
+Anna Stone,1,0,1,1023
+Anna Wieczur-Bluszcz,1,0,1,1023
+Anne Fletcher,1,0,1,1023
+Anne Fontaine,1,0,1,1023
+Anneliese Vandenberg,1,0,1,1023
+Annie Clark,1,0,1,1023
+Anoop Sathyan,1,0,1,1023
+Anthony Abrams,1,0,1,1023
+Anthony Bell,1,0,1,1023
+Anthony Byrne,1,0,1,1023
+Anthony Caronna,1,0,1,1023
+Anthony Chan,1,0,1,1023
+Anthony Lucero,1,0,1,1023
+Anthony Mandler,1,0,1,1023
+Anthony Palmer,1,0,1,1023
+Anthony Pierce,1,0,1,1023
+Anthony Russo,1,0,1,1023
+Anthony Veiller,1,0,1,1023
+Anthony Wonke,1,0,1,1023
+Antoine Bardou-Jacquet,1,0,1,1023
+Anton Corbijn,1,0,1,1023
+Antoni Krauze,1,0,1,1023
+Antonin Baudry,1,0,1,1023
+Antonio Chavarrías,1,0,1,1023
+Antonio Díaz,1,0,1,1023
+Antonio Morabito,1,0,1,1023
+Antonio Piazza,1,0,1,1023
+Anubhav Sinha,1,0,1,1023
+Anurag Singh,1,0,1,1023
+Anuranjan Premji,1,0,1,1023
+Anusha Rizvi,1,0,1,1023
+Anvita Dutt,1,0,1,1023
+Anél Stolp,1,0,1,1023
+Apirak Samudkitpaisan,1,0,1,1023
+Appie Boudellah,1,0,1,1023
+April Mullen,1,0,1,1023
+Apurva Dhar Badgaiyann,1,0,1,1023
+Aram van de Rest,1,0,1,1023
+Arati Kadav,1,0,1,1023
+Archie Borders,1,0,1,1023
+Archie Hekagery,1,0,1,1023
+Ari Folman,1,0,1,1023
+Ari Levinson,1,0,1,1023
+Ariel Boles,1,0,1,1023
+Ariel Schulman,1,0,1,1023
+Ariel Vromen,1,0,1,1023
+Arjun Gourisaria,1,0,1,1023
+Arjun Jandyala,1,0,1,1023
+Armando Croda,1,0,1,1023
+Armando Iannucci,1,0,1,1023
+Arnab Chaudhuri,1,0,1,1023
+Arne Birkenstock,1,0,1,1023
+Arnon Manor,1,0,1,1023
+Arpan Sarkar,1,0,1,1023
+Artemis Joukowsky,1,0,1,1023
+Arthell Isom,1,0,1,1023
+Arthur Allan Seidelman,1,0,1,1023
+Arthur Muhammad,1,0,1,1023
+Arthur Penn,1,0,1,1023
+Arun Chidambaram,1,0,1,1023
+Arun Vaidyanathan,1,0,1,1023
+Aruna Raje,1,0,1,1023
+Arvind Swamy,0,1,1,1023
+Ash Brannon,1,0,1,1023
+Ashim Ahluwalia,1,0,1,1023
+Ashish R. Mohan,1,0,1,1023
+Ashish R. Shukla,1,0,1,1023
+Ashley York,1,0,1,1023
+Ashraf Fayeq,1,0,1,1023
+Ashu Trikha,1,0,1,1023
+Asim Abbasi,1,0,1,1023
+Asim Raza,1,0,1,1023
+Asri Bendacha,1,0,1,1023
+Atanu Mukherjee,1,0,1,1023
+Atharv Baluja,1,0,1,1023
+Athiyan Athirai,1,0,1,1023
+Atlee Kumar,1,0,1,1023
+Atsajun Sattakovit,1,0,1,1023
+Atsuko Ishizuka,1,0,1,1023
+Attila Till,1,0,1,1023
+Atul Kale,1,0,1,1023
+Atul Malhotra,1,0,1,1023
+Atul Sabharwal,1,0,1,1023
+Aubrey Powell,1,0,1,1023
+August Jakobsson,1,0,1,1023
+Augustine Frizzell,1,0,1,1023
+Augusto Matte,1,0,1,1023
+Aurora Guerrero,1,0,1,1023
+Austin Kolodney,1,0,1,1023
+Austin Peck,1,0,1,1023
+Austin Stark,1,0,1,1023
+Avgousta Zourelidi,1,0,1,1023
+Avi Federgreen,1,0,1,1023
+Avinash Arun,1,0,1,1023
+Avinash Das,1,0,1,1023
+Avinash Walzade,1,0,1,1023
+Awi Suryadi,1,0,1,1023
+Axelle Laffont,1,0,1,1023
+Ayaan Mukherji,1,0,1,1023
+Ayman Makram,1,0,1,1023
+Aytaç Ağırlar,1,0,1,1023
+Ayumu Watanabe,1,0,1,1023
+Ayush Raina,1,0,1,1023
+Azazel Jacobs,1,0,1,1023
+Azfar Jafri,1,0,1,1023
+Aziz Ansari,1,0,1,1023
+B. Subhash,1,0,1,1023
+B. T Thomas,1,0,1,1023
+B. Unnikrishnan,1,0,1,1023
+B.N. Shajeer Sha,1,0,1,1023
+Babak Anvari,1,0,1,1023
+Bagus Bramanti,1,0,1,1023
+Bahij Hojeij,1,0,1,1023
+Baltasar Kormákur,1,0,1,1023
+Balu Mahendra,1,0,1,1023
+Bao Nhan,1,0,1,1023
+Barbara Białowąs,1,0,1,1023
+Barbara Kopple,1,0,1,1023
+Barbara Schroeder,0,1,1,1023
+Barney Clay,1,0,1,1023
+Barry Gonzalez,1,0,1,1023
+Barry Jenkins,1,0,1,1023
+Bart Freundlich,1,0,1,1023
+Bartosz M. Kowalski,1,0,1,1023
+Bas van Teylingen,1,0,1,1023
+Basava Shankar Eeday,1,0,1,1023
+Bashir El Deek,1,0,1,1023
+Bassam Kurdali,1,0,1,1023
+Bassam Tariq,1,0,1,1023
+Bauddhayan Mukherji,1,0,1,1023
+Baz Luhrmann,1,0,1,1023
+Bedabrata Pain,1,0,1,1023
+Beeban Kidron,1,0,1,1023
+Ben A. Williams,1,0,1,1023
+Ben Bowie,1,0,1,1023
+Ben Brewer,1,0,1,1023
+Ben C. Lucas,1,0,1,1023
+Ben Falcone,1,0,1,1023
+Ben Foster,1,0,1,1023
+Ben Kasulke,1,0,1,1023
+Ben Nicholas,1,0,1,1023
+Ben Palmer,1,0,1,1023
+Ben Patterson,1,0,1,1023
+Ben Pluimer,1,0,1,1023
+Ben Ryder,1,0,1,1023
+Ben Shelton,1,0,1,1023
+Ben Stassen,1,0,1,1023
+Ben Steele,1,0,1,1023
+Ben Young,1,0,1,1023
+Ben Younger,1,0,1,1023
+Benedict Andrews,1,0,1,1023
+Benjamin Arfmann,1,0,1,1023
+Benjamin Cohen,1,0,1,1023
+Benjamin Dickinson,1,0,1,1023
+Benjamin Ree,1,0,1,1023
+Benjamin Ross,1,0,1,1023
+Benjamin Weill,1,0,1,1023
+Benny Fine,1,0,1,1023
+Benny Fredman,1,0,1,1023
+Benoît Jacquot,1,0,1,1023
+Benoît Philippon,1,0,1,1023
+Benson Lee,1,0,1,1023
+Bent-Jorgen Perlmutt,1,0,1,1023
+Bernard Rose,1,0,1,1023
+Bernardo Arellano,1,0,1,1023
+Beth Sleven,1,0,1,1023
+Bette Gordon,1,0,1,1023
+Betty Thomas,1,0,1,1023
+Beyoncé Knowles-Carter,1,0,1,1023
+Bhagyaraj,1,0,1,1023
+Bharat Jain,1,0,1,1023
+Bharat Nalluri,1,0,1,1023
+Bhavik Thakore,0,1,1,1023
+Bhavin Wadia,1,0,1,1023
+Bhushan Patel,1,0,1,1023
+Bigflo & Oli,1,0,1,1023
+Bilal Lashari,1,0,1,1023
+Bill Guttentag,1,0,1,1023
+Bill Oliver,1,0,1,1023
+Bill Plympton,1,0,1,1023
+Bille August,1,0,1,1023
+Billy Bob Thornton,1,0,1,1023
+Billy Lyons,1,0,1,1023
+Billy Ray,1,0,1,1023
+Bin Bunluerit,1,0,1,1023
+Binu Ulahhannan,1,0,1,1023
+Biodun Stephen,1,0,1,1023
+Birkan Pusa,1,0,1,1023
+Biswajeet Bora,1,0,1,1023
+Biyi Bandele,1,0,1,1023
+Blair Hayes,1,0,1,1023
+Blake Harris,1,0,1,1023
+Blayne Weaver,1,0,1,1023
+Bo Welch,1,0,1,1023
+Bob Hercules,1,0,1,1023
+Bob Nelson,1,0,1,1023
+Bob Odenkirk,1,0,1,1023
+Bob Persichetti,1,0,1,1023
+Bob Rose,1,0,1,1023
+Bobby Roth,1,0,1,1023
+Bolanle Austen-Peters,1,0,1,1023
+Borja Cobeaga,1,0,1,1023
+Brad Furman,1,0,1,1023
+Brad Rothschild,1,0,1,1023
+Brad Silberling,1,0,1,1023
+Braden R. Duemmler,1,0,1,1023
+Bradley Walsh,1,0,1,1023
+Brandon Camp,1,0,1,1023
+Brandon Dickerson,1,0,1,1023
+Brandon Jeffords,1,0,1,1023
+Brandon Jones,1,0,1,1023
+Brandon Kimber,1,0,1,1023
+Brandon Oldenburg,1,0,1,1023
+Brandon Somerhalder,1,0,1,1023
+Brant Sersen,1,0,1,1023
+Brendan Byrne,1,0,1,1023
+Brendan Malloy,1,0,1,1023
+Brendan Toller,1,0,1,1023
+Brendon Marotta,1,0,1,1023
+Brent Bonacorso,1,0,1,1023
+Brent Dawes,1,0,1,1023
+Brent Maddock,1,0,1,1023
+Brett Donowho,1,0,1,1023
+Brett Harvey,1,0,1,1023
+Brett Hedlund,1,0,1,1023
+Brett Weiner,1,0,1,1023
+Brett Whitcomb,1,0,1,1023
+Brian A. Miller,1,0,1,1023
+Brian Andrew Mendoza,1,0,1,1023
+Brian Baugh,1,0,1,1023
+Brian Helgeland,1,0,1,1023
+Brian Henson,1,0,1,1023
+Brian Knappenberger,1,0,1,1023
+Brian M. Conley,1,0,1,1023
+Brian McGinn,1,0,1,1023
+Brian Niles,1,0,1,1023
+Brian O'Malley,1,0,1,1023
+Brian Skiba,1,0,1,1023
+Brian Smith,1,0,1,1023
+Brian Smrz,1,0,1,1023
+Brian Webber,1,0,1,1023
+Briar Grace-Smith,1,0,1,1023
+Brie Larson,1,0,1,1023
+Brit McAdams,1,0,1,1023
+Brittany Andrews,1,0,1,1023
+Brodje Wemboendja,1,0,1,1023
+Brody Chu,1,0,1,1023
+Bronwen Hughes,1,0,1,1023
+Bruce Gowers,1,0,1,1023
+Bruce Leddy,1,0,1,1023
+Bruce MacDonald,1,0,1,1023
+Bruce McCulloch,1,0,1,1023
+Bruce McDonald,1,0,1,1023
+Bruce Robinson,1,0,1,1023
+Bruce Sinofsky,0,1,1,1023
+Bruce W. Smith,1,0,1,1023
+Bruno Ascenzo,1,0,1,1023
+Bruno Stagnaro,1,0,1,1023
+Bryan Buckley,1,0,1,1023
+Bryan Fogel,1,0,1,1023
+Bryan Singer,1,0,1,1023
+Bryce Wagoner,1,0,1,1023
+Bryn Evans,1,0,1,1023
+Buchi Babu Sana,1,0,1,1023
+Buddhadev Dasgupta,1,0,1,1023
+Bumpy,0,1,1,1023
+Burhan Qurbani,1,0,1,1023
+Burr Steers,1,0,1,1023
+Buta Singh,1,0,1,1023
+Buz Wallick,1,0,1,1023
+Buzz Kulik,1,0,1,1023
+Byeon Hee-sun,1,0,1,1023
+Byun Hyuk,1,0,1,1023
+C. Fitz,1,0,1,1023
+C.J. Wallis,1,0,1,1023
+Cai Cong,0,1,1,1023
+Caio Cobra,1,0,1,1023
+Cal Brunker,1,0,1,1023
+Cal Saville,1,0,1,1023
+Callie Khouri,1,0,1,1023
+Camilla Nielsson,1,0,1,1023
+Camille Delamarre,1,0,1,1023
+Camille Shooshani,1,0,1,1023
+Can Ulkay,1,0,1,1023
+Caradog W. James,1,0,1,1023
+Carey McKenzie,1,0,1,1023
+Carla Barros,0,1,1,1023
+Carles Torras,1,0,1,1023
+Carlo Padial,1,0,1,1023
+Carlos Algara,1,0,1,1023
+Carlos Bolado,0,1,1,1023
+Carlos Marques-Marcet,1,0,1,1023
+Carlos Moreno,1,0,1,1023
+Carlos Morett,1,0,1,1023
+Carlos Pérez Osorio,1,0,1,1023
+Carlos Sedes,0,1,1,1023
+Carlos Sorín,1,0,1,1023
+Carlos Therón,1,0,1,1023
+Carlos Vermut,1,0,1,1023
+Carly Stone,1,0,1,1023
+Carol Reed,1,0,1,1023
+Caroline Suh,1,0,1,1023
+Caroline Sá,0,1,1,1023
+Cary Joji Fukunaga,1,0,1,1023
+Cary Murnion,1,0,1,1023
+Caryn Waechter,1,0,1,1023
+Casey Suchan,1,0,1,1023
+Cassi Simonds,1,0,1,1023
+Cassia Dian,0,1,1,1023
+Castille Landon,1,0,1,1023
+Cate Shortland,1,0,1,1023
+Catherine Hardwicke,1,0,1,1023
+Catrin Einhorn,1,0,1,1023
+Cavi Borges,1,0,1,1023
+Cecilia Atán,1,0,1,1023
+Cecilia Peck,0,1,1,1023
+Cecilia Verheyden,1,0,1,1023
+Cedric Nicolas-Troyan,1,0,1,1023
+Chad Archibald,1,0,1,1023
+Chad Hartigan,1,0,1,1023
+Chad L. Scheifele,1,0,1,1023
+Chairun Nissa,1,0,1,1023
+Chaitanya Tamhane,1,0,1,1023
+Chakri Toleti,1,0,1,1023
+Chan-sang Lim,1,0,1,1023
+Chandan Arora,1,0,1,1023
+Chandra Liow,1,0,1,1023
+Chandra Prakash Dwivedi,1,0,1,1023
+Chandrakant Kanse,1,0,1,1023
+Chandran Narikode,1,0,1,1023
+Chang Chin-jung,0,1,1,1023
+Chang-Min Lee,0,1,1,1023
+Chanon Yingyong,1,0,1,1023
+Charles A. Nichols,1,0,1,1023
+Charles Gozali,1,0,1,1023
+Charles Martin,1,0,1,1023
+Charles Martin Smith,1,0,1,1023
+Charles Officer,1,0,1,1023
+Charles Walters,1,0,1,1023
+Charlie Haskell,1,0,1,1023
+Charlie Kaufman,1,0,1,1023
+Charlie Siskel,1,0,1,1023
+Charlie Vaughn,1,0,1,1023
+Charlotte Zwerin,1,0,1,1023
+Charneice Fox,1,0,1,1023
+Chatchai Katenut,1,0,1,1023
+Chayanop Boonprakob,1,0,1,1023
+Che Sandoval,1,0,1,1023
+Cheang Pou Soi,1,0,1,1023
+Cheewatan Pusitsuksa,0,1,1,1023
+Chen Hung-yi,0,1,1,1023
+Chen Kuan-chung,0,1,1,1023
+Chen Rong-hui,0,1,1,1023
+Cheng Wei-hao,1,0,1,1023
+Chester Tam,1,0,1,1023
+Cheta Chukwu,1,0,1,1023
+Chi Fat Chan,1,0,1,1023
+Chi Keung Fung,1,0,1,1023
+Chia Tang,1,0,1,1023
+Chiaki Kon,0,1,1,1023
+Chico Pereira,0,1,1,1023
+Chike,1,0,1,1023
+Chinaza Onuzo,1,0,1,1023
+Chineze Anyaene,1,0,1,1023
+Chiwetel Ejiofor,1,0,1,1023
+Cho Il,1,0,1,1023
+Cho Li,0,1,1,1023
+Choi Jin-seong,1,0,1,1023
+Chow Hin Yeung Roy,1,0,1,1023
+Chow Kwun-wai,1,0,1,1023
+Chris Appelhans,1,0,1,1023
+Chris Baugh,1,0,1,1023
+Chris Blake,1,0,1,1023
+Chris Bolan,1,0,1,1023
+Chris Bouchard,1,0,1,1023
+Chris Burkard,1,0,1,1023
+Chris Butler,1,0,1,1023
+Chris Columbus,1,0,1,1023
+Chris Eigeman,1,0,1,1023
+Chris Eneng Enaji,1,0,1,1023
+Chris Foggin,1,0,1,1023
+Chris Gorak,1,0,1,1023
+Chris Jenkins,1,0,1,1023
+Chris Kelly,1,0,1,1023
+Chris Koch,1,0,1,1023
+Chris McCoy,1,0,1,1023
+Chris Miller,1,0,1,1023
+Chris Moukarbel,1,0,1,1023
+Chris Nahon,1,0,1,1023
+Chris Nelson,1,0,1,1023
+Chris Perkel,1,0,1,1023
+Chris Rock,1,0,1,1023
+Chris Roland,1,0,1,1023
+Chris Sanders,1,0,1,1023
+Chris Sparling,1,0,1,1023
+Chris Williams,1,0,1,1023
+Christel Gibson,1,0,1,1023
+Christian Alvart,1,0,1,1023
+Christian Charles,1,0,1,1023
+Christian De Vita,1,0,1,1023
+Christian Desmares,1,0,1,1023
+Christian Ditter,1,0,1,1023
+Christian Duguay,1,0,1,1023
+Christian E. Christiansen,1,0,1,1023
+Christian Gudegast,1,0,1,1023
+Christian Herrendoerfer,1,0,1,1023
+Christian Schwochow,1,0,1,1023
+Christian Tureaud,1,0,1,1023
+Christian Zübert,1,0,1,1023
+Christina Clusiau,1,0,1,1023
+Christine Luby,1,0,1,1023
+Christophe Charrier,1,0,1,1023
+Christophe Honoré,1,0,1,1023
+Christopher Alender,1,0,1,1023
+Christopher Amos,1,0,1,1023
+Christopher Cain,1,0,1,1023
+Christopher Caldwell,1,0,1,1023
+Christopher Chambers,1,0,1,1023
+Christopher Loren Ewers,1,0,1,1023
+Christopher Louie,1,0,1,1023
+Christopher Martin,1,0,1,1023
+Christopher Miller,1,0,1,1023
+Christopher Murray,1,0,1,1023
+Christopher Nolan,1,0,1,1023
+Christopher Ray,1,0,1,1023
+Christopher S. Rech,1,0,1,1023
+Chuang Shiang-an,0,1,1,1023
+Chuck Russell,1,0,1,1023
+Chun Wong,1,0,1,1023
+Chung Mong-hong,1,0,1,1023
+Claire McCarthy,1,0,1,1023
+Clara Martínez-Lázaro,1,0,1,1023
+Clarence Yiu-leung Fok,1,0,1,1023
+Claude Barras,1,0,1,1023
+Claude Lelouch,1,0,1,1023
+Claus Wehlisch,1,0,1,1023
+Clay Kaytis,1,0,1,1023
+Clay Porter,1,0,1,1023
+Clay Staub,1,0,1,1023
+Clay Tweel,1,0,1,1023
+Clementine Malpas,1,0,1,1023
+Clint Butler,1,0,1,1023
+Clive Tonge,1,0,1,1023
+Clovis Cornillac,1,0,1,1023
+Cody Cameron,1,0,1,1023
+Cody Stokes,1,0,1,1023
+Coerte Voorhees,1,0,1,1023
+Cole D. Pruitt,1,0,1,1023
+Colin Dench,1,0,1,1023
+Colin Minihan,1,0,1,1023
+Colin Strause,1,0,1,1023
+Colin Teague,1,0,1,1023
+Conor Allyn,1,0,1,1023
+Conrad Vernon,1,0,1,1023
+Constance Marks,1,0,1,1023
+Coodie,1,0,1,1023
+Cooper Karl,1,0,1,1023
+Corbin Bernsen,1,0,1,1023
+Corey Grant,1,0,1,1023
+Cory Edwards,1,0,1,1023
+Cosmo Feilding-Mellen,1,0,1,1023
+Cosmo Segurson,1,0,1,1023
+Craig Anderson,1,0,1,1023
+Craig Elrod,1,0,1,1023
+Craig Freimond,1,0,1,1023
+Craig Gillespie,1,0,1,1023
+Craig Goodwill,1,0,1,1023
+Craig Johnson,1,0,1,1023
+Craig Moss,1,0,1,1023
+Cris D'Amato,1,0,1,1023
+Cristina Costantini,1,0,1,1023
+Crystal Moselle,1,0,1,1023
+Curro Velázquez,1,0,1,1023
+Curtis Graham,1,0,1,1023
+Curtis Hanson,1,0,1,1023
+Cyrus Nowrasteh,1,0,1,1023
+Cyrus Saidi,1,0,1,1023
+Cédric Jimenez,1,0,1,1023
+Célia Catunda,1,0,1,1023
+César Rodrigues,1,0,1,1023
+Cüneyt Kaya,1,0,1,1023
+D Ho,1,0,1,1023
+D.B. Weiss,1,0,1,1023
+DJ Chen,0,1,1,1023
+Daan Jansen,1,0,1,1023
+Dado C. Lumibao,1,0,1,1023
+Daisuke Nishio,1,0,1,1023
+Daito Manabe,1,0,1,1023
+Dallas Jenkins,1,0,1,1023
+Damani Baker,1,0,1,1023
+Damien Chazelle,0,1,1,1023
+Damien Leone,1,0,1,1023
+Damien Piscarel,1,0,1,1023
+Damon Cardasis,1,0,1,1023
+Damon Davis,1,0,1,1023
+Dan Forgione,1,0,1,1023
+Dan Fraga,1,0,1,1023
+Dan Harris,1,0,1,1023
+Dan Krauss,1,0,1,1023
+Dan Kuenster,1,0,1,1023
+Dan Kwan,1,0,1,1023
+Dan Lucchesi,0,1,1,1023
+Dana Doron,1,0,1,1023
+Dana Nachman,1,0,1,1023
+Dani Levy,1,0,1,1023
+Dani de la Orden,1,0,1,1023
+Dani de la Torre,1,0,1,1023
+Daniel Ablin,1,0,1,1023
+Daniel Arasanz,1,0,1,1023
+Daniel Burman,1,0,1,1023
+Daniel Camenisch,1,0,1,1023
+Daniel DiMauro,1,0,1,1023
+Daniel Effiong,1,0,1,1023
+Daniel Espinosa,1,0,1,1023
+Daniel Goldhaber,1,0,1,1023
+Daniel Gordon,1,0,1,1023
+Daniel J. Clark,1,0,1,1023
+Daniel Joseph,1,0,1,1023
+Daniel Lee,1,0,1,1023
+Daniel Markowicz,1,0,1,1023
+Daniel McCabe,1,0,1,1023
+Daniel Minahan,0,1,1,1023
+Daniel Monzón,1,0,1,1023
+Daniel Noah,1,0,1,1023
+Daniel Prochaska,1,0,1,1023
+Daniel Raim,1,0,1,1023
+Daniel Růžička,1,0,1,1023
+Daniel Sandu,1,0,1,1023
+Daniel Schechter,1,0,1,1023
+Daniel Scheinert,1,0,1,1023
+Daniel Sánchez Arévalo,1,0,1,1023
+Daniel Vernon,1,0,1,1023
+Daniel Wilner,1,0,1,1023
+Daniel Yee Heng Chan,1,0,1,1023
+Daniela Goggi,1,0,1,1023
+Daniele Thompson,1,0,1,1023
+Danish Aslam,1,0,1,1023
+Danishka Esterhazy,1,0,1,1023
+Danny Cannon,0,1,1,1023
+Danny J. Boyle,1,0,1,1023
+Danny Leiner,1,0,1,1023
+Dar Gai,1,0,1,1023
+Dare Olaitan,1,0,1,1023
+Darin Scott,1,0,1,1023
+Darragh O'Connell,1,0,1,1023
+Darren Grant,1,0,1,1023
+Daryl Hannah,1,0,1,1023
+Dash Shaw,1,0,1,1023
+Datta Mohan Bhandare,1,0,1,1023
+Dava Whisenant,1,0,1,1023
+Dave Dorsey,1,0,1,1023
+Dave Green,1,0,1,1023
+Dave Needham,1,0,1,1023
+Dave Patten,1,0,1,1023
+Dave Skinner,1,0,1,1023
+David 'Tosh' Gitonga,1,0,1,1023
+David A. Vargas,1,0,1,1023
+David Allensworth,1,0,1,1023
+David Alvarado,1,0,1,1023
+David Batra,1,0,1,1023
+David Beier,1,0,1,1023
+David Benioff,1,0,1,1023
+David Benullo,1,0,1,1023
+David Blair,1,0,1,1023
+David Briggs,1,0,1,1023
+David Bruckner,1,0,1,1023
+David Cantolla,1,0,1,1023
+David Charhon,1,0,1,1023
+David Chirchirillo,1,0,1,1023
+David Chuang,0,1,1,1023
+David Cronenberg,1,0,1,1023
+David Dietz,1,0,1,1023
+David Feiss,1,0,1,1023
+David Felix Sutcliffe,1,0,1,1023
+David France,1,0,1,1023
+David Frankel,1,0,1,1023
+David Galán Galindo,1,0,1,1023
+David Gelb,1,0,1,1023
+David Grossman,1,0,1,1023
+David Guy Levy,1,0,1,1023
+David Hackl,1,0,1,1023
+David Hebditch,1,0,1,1023
+David Hunt,1,0,1,1023
+David Johndrow,1,0,1,1023
+David Koepp,1,0,1,1023
+David L. Cunningham,1,0,1,1023
+David L.G. Hughes,1,0,1,1023
+David LaChapelle,1,0,1,1023
+David Lam,1,0,1,1023
+David Lean,1,0,1,1023
+David Lee Miller,1,0,1,1023
+David Leveaux,1,0,1,1023
+David Lowery,1,0,1,1023
+David Lynch,1,0,1,1023
+David Marmor,1,0,1,1023
+David McCracken,1,0,1,1023
+David Mirkin,1,0,1,1023
+David Moreton,1,0,1,1023
+David Morris,1,0,1,1023
+David Mrnka,1,0,1,1023
+David Oelhoffen,1,0,1,1023
+David Oyelowo,1,0,1,1023
+David Raynr,1,0,1,1023
+David Salzberg,1,0,1,1023
+David Sampliner,1,0,1,1023
+David Schalko,0,1,1,1023
+David Serrano,1,0,1,1023
+David Shisgall,1,0,1,1023
+David Silberg,1,0,1,1023
+David Slade,1,0,1,1023
+David Soren,1,0,1,1023
+David Stubbs,1,0,1,1023
+David Tryhorn,1,0,1,1023
+David Wain,1,0,1,1023
+David Wnendt,1,0,1,1023
+David Yarovesky,1,0,1,1023
+David Zeiger,1,0,1,1023
+David de Vos,1,0,1,1023
+Dawn Porter,0,1,1,1023
+Dean Craig,1,0,1,1023
+Dean DeBlois,1,0,1,1023
+Dean Parisot,1,0,1,1023
+Dean Wellins,1,0,1,1023
+Dean Wright,1,0,1,1023
+Deane Taylor,1,0,1,1023
+Debaloy Dey,1,0,1,1023
+Debamitra Biswal,1,0,1,1023
+Debbie Allen,1,0,1,1023
+Deborah Kaplan,1,0,1,1023
+Debra Granik,1,0,1,1023
+Deep Joshi,1,0,1,1023
+Deepa Mehta,1,0,1,1023
+Deepika Narayan Bhardwaj,1,0,1,1023
+Deepti Kakkar,0,1,1,1023
+Deepti Naval,1,0,1,1023
+Dejan Zečević,1,0,1,1023
+Denis Do,1,0,1,1023
+Denis Hennelly,1,0,1,1023
+Denis Villeneuve,1,0,1,1023
+Deniz Gamze Ergüven,1,0,1,1023
+Dennis Bartok,1,0,1,1023
+Dennis Iliadis,1,0,1,1023
+Dennis Rovira van Boekholt,1,0,1,1023
+Dennis Scholl,1,0,1,1023
+Dennis Widmyer,1,0,1,1023
+Denny Lu,1,0,1,1023
+Derek Hui,1,0,1,1023
+Derek Peck,1,0,1,1023
+Derek Yee,1,0,1,1023
+Derick Cabrido,1,0,1,1023
+Desingh Periyasamy,1,0,1,1023
+Destin Daniel Cretton,1,0,1,1023
+Devaki Singh,1,0,1,1023
+Devashish Makhija,1,0,1,1023
+Devika Bhagat,1,0,1,1023
+Devin Chanda,1,0,1,1023
+Dhanush,1,0,1,1023
+Dharmendra Suresh Desai,1,0,1,1023
+Dheeraj Berry,0,1,1,1023
+Dhilip Kumar,1,0,1,1023
+Dhruv Dhawan,1,0,1,1023
+Dian Sastrowardoyo,0,1,1,1023
+Dianne Dreyer,1,0,1,1023
+Diego Cohen,1,0,1,1023
+Diego Corsini,1,0,1,1023
+Diego Enrique Osorno,0,1,1,1023
+Diego Kaplan,1,0,1,1023
+Diego Lerman,1,0,1,1023
+Diego Luna,1,0,1,1023
+Digo Ricio,1,0,1,1023
+Dileep Narayanan,1,0,1,1023
+Dilip Mehta,1,0,1,1023
+Ding Sheng,1,0,1,1023
+Ding-Lin Wang,1,0,1,1023
+Dirk Laabs,1,0,1,1023
+Dito Montiel,1,0,1,1023
+Doesjka van Hoogdalem,1,0,1,1023
+Dolapo Adeleke,1,0,1,1023
+Domenico de Feudis,1,0,1,1023
+Don Argott,1,0,1,1023
+Don Hardy Jr.,1,0,1,1023
+Don Mancini,1,0,1,1023
+Don Omope,1,0,1,1023
+Donald Petrie,1,0,1,1023
+Donick Cary,1,0,1,1023
+Donovan Marsh,1,0,1,1023
+Dorian Fernández-Moris,1,0,1,1023
+Doron Paz,1,0,1,1023
+Doug Hamilton,1,0,1,1023
+Doug Lefler,1,0,1,1023
+Doug McHenry,1,0,1,1023
+Douglas Attal,1,0,1,1023
+Douglas McGrath,1,0,1,1023
+Drea Cooper,1,0,1,1023
+Drew Casson,1,0,1,1023
+Drew Heriot,1,0,1,1023
+Drew Stone,1,0,1,1023
+Drue Metz,1,0,1,1023
+Duncan McMath,1,0,1,1023
+Duncan Skiles,1,0,1,1023
+Dustin Hoffman,1,0,1,1023
+Dustin Nguyen,1,0,1,1023
+Dylan Bank,1,0,1,1023
+Dylan C. Brown,1,0,1,1023
+Dylan Haegens,1,0,1,1023
+Dylan Howitt,1,0,1,1023
+Dylan Mohan Gray,1,0,1,1023
+Dylan Southern,1,0,1,1023
+Ed Lilly,1,0,1,1023
+Ed Perkins,1,0,1,1023
+Eddie Martin,1,0,1,1023
+Eddie Mensore,1,0,1,1023
+Eddie Rosas,1,0,1,1023
+Edgar Wright,1,0,1,1023
+Edoardo Ponti,1,0,1,1023
+Eduardo Casanova,1,0,1,1023
+Eduardo Mendoza de Echave,1,0,1,1023
+Eduardo Pinto,1,0,1,1023
+Edward Drake,1,0,1,1023
+Edward Ellis,1,0,1,1023
+Edward James Olmos,1,0,1,1023
+Edward Zwick,1,0,1,1023
+Eeshwar Nivas,1,0,1,1023
+Ehtesham Uddin,0,1,1,1023
+Einar Gabbassov,1,0,1,1023
+Ekachai Uekrongtham,1,0,1,1023
+Elaine Bogan,1,0,1,1023
+Eleonore Pourriat,1,0,1,1023
+Eliane Brum,1,0,1,1023
+Elisa Fuksas,1,0,1,1023
+Elisabeth Vogler,1,0,1,1023
+Elissa Down,1,0,1,1023
+Elite Zexer,1,0,1,1023
+Elizabeth Banks,1,0,1,1023
+Elizabeth Chai Vasarhelyi,1,0,1,1023
+Elizabeth Wood,1,0,1,1023
+Elle Callahan,1,0,1,1023
+Elle-Máijá Tailfeathers,1,0,1,1023
+Ellen Brown,1,0,1,1023
+Ellen Page,1,0,1,1023
+Ellen Seidler,1,0,1,1023
+Ellen Weissbrod,1,0,1,1023
+Ellena Wood,0,1,1,1023
+Elliot Hegarty,1,0,1,1023
+Elliot Silverstein,1,0,1,1023
+Elsa Flores Almaraz,1,0,1,1023
+Elsa Nakamichi,1,0,1,1023
+Elvira Lind,1,0,1,1023
+Elías León,0,1,1,1023
+Emanuel Hoss-Desmarais,1,0,1,1023
+Emcy Joseph,1,0,1,1023
+Emil Ben-Shimon,1,0,1,1023
+Emilio Martínez Lázaro,1,0,1,1023
+Emily Hagins,1,0,1,1023
+Emir Kusturica,1,0,1,1023
+Emma Hatherley,1,0,1,1023
+Emma Tammi,1,0,1,1023
+Emmanuel Amara,1,0,1,1023
+Emmanuel Mouret,1,0,1,1023
+Enah Johnscott,1,0,1,1023
+Enrico Bisi,1,0,1,1023
+Enrique García Meza,1,0,1,1023
+Eondeok Han,1,0,1,1023
+Eric Abrams,0,1,1,1023
+Eric Aghimien,1,0,1,1023
+Eric Bress,1,0,1,1023
+Eric Bross,1,0,1,1023
+Eric D. Cabello Díaz,1,0,1,1023
+Eric Drath,1,0,1,1023
+Eric Goode,0,1,1,1023
+Eric Juhola,1,0,1,1023
+Eric Khoo,1,0,1,1023
+Eric Laneuville,1,0,1,1023
+Eric Meza,1,0,1,1023
+Eric Notarnicola,1,0,1,1023
+Eric Schlosser,1,0,1,1023
+Eric Stoltz,1,0,1,1023
+Eric Summer,1,0,1,1023
+Eric Zaragosa,1,0,1,1023
+Erich Sturm,1,0,1,1023
+Erik Ewers,1,0,1,1023
+Erik Kling,1,0,1,1023
+Erik Matti,1,0,1,1023
+Erik Nelson,1,0,1,1023
+Erik White,1,0,1,1023
+Erol Özlevi,1,0,1,1023
+Ertanto Robby Soediskam,1,0,1,1023
+Eshom Nelms,1,0,1,1023
+Espen Sandberg,1,0,1,1023
+Esteban Sapir,1,0,1,1023
+Ester Gould,1,0,1,1023
+Ethan Hawke,1,0,1,1023
+Eugenio Derbez,1,0,1,1023
+Eva Müller,1,0,1,1023
+Eva Orner,1,0,1,1023
+Eva Trobisch,1,0,1,1023
+Eva Vives,1,0,1,1023
+Evan Goldberg,1,0,1,1023
+Evan Katz,1,0,1,1023
+Evan Spiridellis,1,0,1,1023
+Everardo Gout,0,1,1,1023
+Evgeny Afineevsky,1,0,1,1023
+Eylem Kaftan,1,0,1,1023
+Fab Five Freddie,1,0,1,1023
+Fabio Grassadonia,1,0,1,1023
+Fabio Ock,1,0,1,1023
+Fabrice Du Welz,1,0,1,1023
+Fabrizio Copano,1,0,1,1023
+Fahad Mustafa,0,1,1,1023
+Faisal al Amer,0,1,1,1023
+Falz,1,0,1,1023
+Faozan Rizal,1,0,1,1023
+Faraday Okoro,1,0,1,1023
+Farah Nabulsi,1,0,1,1023
+Farah X,1,0,1,1023
+Faraz Haider,1,0,1,1023
+Farhad Safinia,1,0,1,1023
+Farhan Alam,1,0,1,1023
+Farishad I. Latjuba,1,0,1,1023
+Farjad Nabi,1,0,1,1023
+Fazila Allana,1,0,1,1023
+Federico D'Alessandro,1,0,1,1023
+Felipe Cano,0,1,1,1023
+Felix Binder,1,0,1,1023
+Felix Chong,1,0,1,1023
+Felix Herngren,1,0,1,1023
+Felix Starck,1,0,1,1023
+Felix Thompson,1,0,1,1023
+Felix Van Groeningen,1,0,1,1023
+Felix van Groeningen,1,0,1,1023
+Fellipe Barbosa,1,0,1,1023
+Femi D. Ogunsanwo,1,0,1,1023
+Feng Xiaogang,1,0,1,1023
+Ferdinando Cito Filomarino,1,0,1,1023
+Fermín Muguruza,1,0,1,1023
+Fernando Coimbra,1,0,1,1023
+Fernando Colomo,1,0,1,1023
+Fernando Frías De La Parra,1,0,1,1023
+Fernando Frías de la Parra,1,0,1,1023
+Fernando Lebrija,1,0,1,1023
+Fernando Moro,0,1,1,1023
+Fernando Sariñana,1,0,1,1023
+Fernando Villena,1,0,1,1023
+Feroz,1,0,1,1023
+Ferzan Özpetek,1,0,1,1023
+Filip Renc,1,0,1,1023
+Filip Zylber,1,0,1,1023
+Filippo Gastaldi,1,0,1,1023
+Flor Salcedo,1,0,1,1023
+Floria Sigismondi,1,0,1,1023
+Florian Gallenberger,1,0,1,1023
+Florian Schnell,1,0,1,1023
+Florian Schott,1,0,1,1023
+Fluvio Iannuci,1,0,1,1023
+Fouad Al Shatti,1,0,1,1023
+Fouad El-Mohandes,1,0,1,1023
+Francesco Amato,1,0,1,1023
+Francesco Carnesecchi,1,0,1,1023
+Francesco Carrozzini,1,0,1,1023
+Francesco Lettieri,1,0,1,1023
+Francine Parker,1,0,1,1023
+Francis Ford Coppola,1,0,1,1023
+Francis Lee,1,0,1,1023
+Francis Whately,1,0,1,1023
+Francisco D'Eufemia,1,0,1,1023
+Francisco Macri,1,0,1,1023
+Francisco Ruiz Velasco,1,0,1,1023
+Francisco Schultz,1,0,1,1023
+Franck Ekinci,1,0,1,1023
+Franck Nataf,1,0,1,1023
+Franck Phelizon,1,0,1,1023
+Franck Ribière,1,0,1,1023
+Frank Ariza,1,0,1,1023
+Frank E. Abney III,1,0,1,1023
+Frank Marshall,1,0,1,1023
+Frank O'Connor,1,0,1,1023
+Frank Paur,1,0,1,1023
+Frank W Chen,1,0,1,1023
+Frant Gwo,1,0,1,1023
+Franziska Meyer Price,1,0,1,1023
+Frasco Mortiz,1,0,1,1023
+Fred Cavayé,1,0,1,1023
+Fred Durst,1,0,1,1023
+Fred M. Wilcox,1,0,1,1023
+Fred Olen Ray,1,0,1,1023
+Fred Ouro Preto,1,0,1,1023
+Fred Wolf,1,0,1,1023
+Freddie Waters,1,0,1,1023
+Frederick Cipoletti,1,0,1,1023
+Fredric Lean,1,0,1,1023
+Fredrick Munk,1,0,1,1023
+Fritz Böhm,1,0,1,1023
+Fritz Ofner,1,0,1,1023
+Frédéric Tonolli,1,0,1,1023
+Fumihiko Sori,1,0,1,1023
+Fuwad Khan,1,0,1,1023
+Gabe Ibáñez,1,0,1,1023
+Gabe Klinger,1,0,1,1023
+Gabe Turner,1,0,1,1023
+Gabriel Clarke,1,0,1,1023
+Gabriel Cruz Rivas,1,0,1,1023
+Gabriel Grieco,1,0,1,1023
+Gabriel Sabloff,1,0,1,1023
+Gabriela Cowperthwaite,1,0,1,1023
+Gabriela García Rivas,1,0,1,1023
+Gabriela Tagliavini,1,0,1,1023
+Gaby Dellal,1,0,1,1023
+Gafoor Y. Elliyaas,1,0,1,1023
+Gagan Puri,1,0,1,1023
+Gail Willumsen,1,0,1,1023
+Galley Molina,1,0,1,1023
+Ganesh Kadam,1,0,1,1023
+Gangadhar Salimath,1,0,1,1023
+Gareth Sacala,1,0,1,1023
+Garin Nugroho,1,0,1,1023
+Garrett Bradley,0,1,1,1023
+Garth Davis,1,0,1,1023
+Gary Andrews,1,0,1,1023
+Gary Binkow,1,0,1,1023
+Gary Cohen,1,0,1,1023
+Gary David Goldberg,1,0,1,1023
+Gary Goldman,1,0,1,1023
+Gary Mak,1,0,1,1023
+Gary Michael Schultz,1,0,1,1023
+Gary Shore,1,0,1,1023
+Gary Sing,0,1,1,1023
+Gary Stretch,1,0,1,1023
+Gary Wang,1,0,1,1023
+Gary Wheeler,1,0,1,1023
+Gary Winick,1,0,1,1023
+Gary Young,1,0,1,1023
+Gaspar Antillo,1,0,1,1023
+Gaurav Bavdankar,1,0,1,1023
+Gaurav Narayanan,1,0,1,1023
+Gauravv K Chawla,1,0,1,1023
+Gauri Shinde,1,0,1,1023
+Gautier & Leduc,1,0,1,1023
+Gavin Fitzgerald,1,0,1,1023
+Gavin O'Connor,1,0,1,1023
+Gavin Yap,1,0,1,1023
+Gayane Petrosyan,1,0,1,1023
+Gaëtan Brizzi,1,0,1,1023
+Geetu Mohandas,1,0,1,1023
+Gene Quintano,1,0,1,1023
+Genevieve Nnaji,1,0,1,1023
+Genndy Tartakovsky,1,0,1,1023
+Geoff Anderson,1,0,1,1023
+Geoff Luck,1,0,1,1023
+Geoffrey Orthwein,1,0,1,1023
+George Cukor,1,0,1,1023
+George Gallo,1,0,1,1023
+George Jackson,1,0,1,1023
+George Mendeluk,1,0,1,1023
+George Miller,1,0,1,1023
+George Nolfi,1,0,1,1023
+George Ratliff,1,0,1,1023
+George Stevens,1,0,1,1023
+Georges Hachem,1,0,1,1023
+Gerard Barrett,1,0,1,1023
+Gerard McMurray,1,0,1,1023
+Gerardo Gatica,1,0,1,1023
+Gerhard Mostert,0,1,1,1023
+Gerry Blaksley,1,0,1,1023
+Gerry Hoban,1,0,1,1023
+Gervasio Iglesias,1,0,1,1023
+Geun-hyun Cho,1,0,1,1023
+Giancarlo Esposito,1,0,1,1023
+Gideon Raff,1,0,1,1023
+Gil Baroni,1,0,1,1023
+Gil Kenan,1,0,1,1023
+Gilbert Chan,1,0,1,1023
+Gillian Armstrong,1,0,1,1023
+Gina Prince-Bythewood,1,0,1,1023
+Ginny Mohler,1,0,1,1023
+Girish Joshi,1,0,1,1023
+Girish Mohite,1,0,1,1023
+Gitanjali Rao,1,0,1,1023
+Giulia Clark,1,0,1,1023
+Giulio Base,1,0,1,1023
+Glen Goei,1,0,1,1023
+Glen Keane,1,0,1,1023
+Glen Winter,0,1,1,1023
+Glendyn Ivin,1,0,1,1023
+Glenn Miller,1,0,1,1023
+Glenn Weiss,0,1,1,1023
+Go Koga,0,1,1,1023
+Golam Kibria Farooki,1,0,1,1023
+Gonzalo Bendala,1,0,1,1023
+Gordon Anderson,0,1,1,1023
+Gordon Chan,1,0,1,1023
+Gordon Parks,1,0,1,1023
+Graham Phillips,1,0,1,1023
+Graham Townsley,1,0,1,1023
+Grand Corps Malade,1,0,1,1023
+Grant Heslov,1,0,1,1023
+Grant Korgan,1,0,1,1023
+Grant S. Johnson,1,0,1,1023
+Grant Singer,1,0,1,1023
+Grant Sputore,1,0,1,1023
+Greg Barker,1,0,1,1023
+Greg Berlanti,1,0,1,1023
+Greg Coolidge,1,0,1,1023
+Greg Kohs,1,0,1,1023
+Greg McLean,1,0,1,1023
+Greg Mottola,1,0,1,1023
+Greg Pritikin,1,0,1,1023
+Greg Richardson,1,0,1,1023
+Greg Strause,1,0,1,1023
+Greg Tiernan,0,1,1,1023
+Greg Whiteley,1,0,1,1023
+Greg Young,1,0,1,1023
+Gregg Bishop,1,0,1,1023
+Gregory Jacobs,1,0,1,1023
+Gregory Nava,1,0,1,1023
+Gregory Plotkin,1,0,1,1023
+Greta Gerwig,1,0,1,1023
+Guilherme Fontes,1,0,1,1023
+Guillaume Pierret,1,0,1,1023
+Guillaume Renard,1,0,1,1023
+Guillermo Garcia,1,0,1,1023
+Guillermo de Oliveira,1,0,1,1023
+Gulzar,1,0,1,1023
+Guntur Soeharjanto,1,0,1,1023
+Guo Jingming,1,0,1,1023
+Gupse Özay,1,0,1,1023
+Gurinder Chadha,1,0,1,1023
+Gurmmeet Singh,1,0,1,1023
+Gurudev Bhalla,1,0,1,1023
+Gurvinder Singh,1,0,1,1023
+Gustavo Ron,1,0,1,1023
+Guy Vasilovich,0,1,1,1023
+Habib Faisal,1,0,1,1023
+Hadrah Daeng Ratu,1,0,1,1023
+Haile Gerima,1,0,1,1023
+Haissam Hussain,1,0,1,1023
+Hajime Sasaki,1,0,1,1023
+Hakan Yonat,1,0,1,1023
+Halder Gomes,1,0,1,1023
+Hallie Meyers-Shyer,1,0,1,1023
+Hallvard Bræin,1,0,1,1023
+Ham Tran,1,0,1,1023
+Hamad AlSarraf,1,0,1,1023
+Hamisha Daryani Ahuja,1,0,1,1023
+Han Han,1,0,1,1023
+Han Kwang Il,1,0,1,1023
+Han Qing,0,1,1,1023
+Han Yan,1,0,1,1023
+Handan İpekçi,1,0,1,1023
+Hang-Jun Jang,1,0,1,1023
+Hani Al-Shaibani,1,0,1,1023
+Hannes Stöhr,1,0,1,1023
+Hanno Olderdissen,1,0,1,1023
+Hanns-Bruno Kammertöns,1,0,1,1023
+Hans Petter Moland,1,0,1,1023
+Hany Motawie,1,0,1,1023
+Hao Wu,1,0,1,1023
+Haoling Li,1,0,1,1023
+Harald Zwart,1,0,1,1023
+Hari Nath,1,0,1,1023
+Hari Viswanath,1,0,1,1023
+Harjit Singh,1,0,1,1023
+Hark Tsui,1,0,1,1023
+Harmony Korine,1,0,1,1023
+Harold Becker,1,0,1,1023
+Harpeet Singh,1,0,1,1023
+Harrison Smith,1,0,1,1023
+Harry Baweja,1,0,1,1023
+Harry Bradbeer,1,0,1,1023
+Harry Chaskin,1,0,1,1023
+Harry Elfont,1,0,1,1023
+Harshavardhan Kulkarni,1,0,1,1023
+Haruka Fujita,1,0,1,1023
+Harvey Glazer,1,0,1,1023
+Harvey Lilley,1,0,1,1023
+Hasan Aljaberi,1,0,1,1023
+Hashim Nadeem Khan,1,0,1,1023
+Hasraf Dulull,1,0,1,1023
+Hassan AbdulSalam,1,0,1,1023
+Hassan Hegazy,1,0,1,1023
+Hatem Khraiche,1,0,1,1023
+Hayao Miyazaki,1,0,1,1023
+Hayato Date,0,1,1,1023
+Hayden Guppy,1,0,1,1023
+Hayden Schlossberg,1,0,1,1023
+He Xiaofeng,0,1,1,1023
+Heather Walsh,1,0,1,1023
+Heidi Brandenburg,1,0,1,1023
+Heidi Saman,1,0,1,1023
+Heitor Dhalia,1,0,1,1023
+Helena Bergström,1,0,1,1023
+Helena Coan,1,0,1,1023
+Hemambar Jasti,1,0,1,1023
+Hemant Gaba,1,0,1,1023
+Henri Wong,1,0,1,1023
+Henrik Martin Dahlsbakken,1,0,1,1023
+Henrik Ruben Genz,1,0,1,1023
+Henry Hathaway,1,0,1,1023
+Henry Joost,1,0,1,1023
+Henry Sarwer-Foner,1,0,1,1023
+Henry Selick,1,0,1,1023
+Henry Thurlow,1,0,1,1023
+Hepi Mita,1,0,1,1023
+Hernán Guerschuny,0,1,1,1023
+Hideaki Takizawa,1,0,1,1023
+Hideki Futamura,1,0,1,1023
+Hidetaka Inazuka,1,0,1,1023
+Hikari,1,0,1,1023
+Hikaru Toda,0,1,1,1023
+Hiroshi Aoyama,1,0,1,1023
+Hiroshi Katagiri,1,0,1,1023
+Hiroshi Yamazaki,1,0,1,1023
+Hirotsugu Kawasaki,1,0,1,1023
+Hitoshi Namba,1,0,1,1023
+Holger Tappe,1,0,1,1023
+Honey Trehan,1,0,1,1023
+Hong Khaou,1,0,1,1023
+Hong Won-ki,0,1,1,1023
+Hong-seon Kim,1,0,1,1023
+Houssam El-Din Mustafa,1,0,1,1023
+Hoyt Yeatman,1,0,1,1023
+Hua Shan,1,0,1,1023
+Huang Hsin-Yao,1,0,1,1023
+Huang Jianming,1,0,1,1023
+Huang Lei,1,0,1,1023
+Hubert Woroniecki,1,0,1,1023
+Hugh Stewart,1,0,1,1023
+Hugh WIlson,1,0,1,1023
+Hugo Stuven,1,0,1,1023
+Hussein El Ansary,1,0,1,1023
+Huw Cordey,1,0,1,1023
+Hèctor Hernández Vicens,1,0,1,1023
+Héctor Gálvez,1,0,1,1023
+Iain Softley,1,0,1,1023
+Ian Barber,0,1,1,1023
+Ian Daniel,1,0,1,1023
+Ian Kirby,1,0,1,1023
+Ian MacAllister-McDonald,1,0,1,1023
+Ian Nelms,1,0,1,1023
+Ian Samuels,1,0,1,1023
+Ibai Abad,1,0,1,1023
+Icíar Bollaín,1,0,1,1023
+Ifeanyi Ikpoenyi,1,0,1,1023
+Ignacio Jaunsolo,1,0,1,1023
+Ignacio López Escrivá,1,0,1,1023
+Igor Kovalyov,1,0,1,1023
+Ildiko Enyedi,1,0,1,1023
+Ilya Naishuller,1,0,1,1023
+Iman Brotoseno,1,0,1,1023
+Inas El-Degheidy,1,0,1,1023
+Indrajit Nattoji,1,0,1,1023
+Indrasis Acharya,1,0,1,1023
+Inma Torrente,0,1,1,1023
+Ippsie Jones,1,0,1,1023
+Ira Sachs,1,0,1,1023
+Irek Dobrowolski,1,0,1,1023
+Irwin Winkler,1,0,1,1023
+Isa Campo,1,0,1,1023
+Isaac Florentine,1,0,1,1023
+Isaac Rentz,1,0,1,1023
+Isabel Coixet,1,0,1,1023
+Isabel Sandoval,1,0,1,1023
+Isabelle Nanty,1,0,1,1023
+Isaki Lacuesta,1,0,1,1023
+Isao Yukisada,1,0,1,1023
+Ishaan Trivedi,1,0,1,1023
+Ivan Andrew Payawal,0,1,1,1023
+Ivan Sen,1,0,1,1023
+Ivan Silvestrini,1,0,1,1023
+Ivona Juka,1,0,1,1023
+Iwao Takamoto,1,0,1,1023
+Izidore K. Musallam,1,0,1,1023
+Izu Ojukwu,1,0,1,1023
+Iñaki Dorronsoro,1,0,1,1023
+J Blakeson,1,0,1,1023
+J. Davis,1,0,1,1023
+J. Lee Thompson,1,0,1,1023
+J. Michael Long,1,0,1,1023
+J.C. Falcón,1,0,1,1023
+J.F. Musial,1,0,1,1023
+J.J. Abrams,1,0,1,1023
+J.M. Berrios,1,0,1,1023
+JJC Skillz,1,0,1,1023
+Jacek Koprowicz,1,0,1,1023
+Jack Starrett,1,0,1,1023
+Jack Zagha Kababie,1,0,1,1023
+Jackie van Beek,1,0,1,1023
+Jacob LaMendola,1,0,1,1023
+Jacob Schwab,1,0,1,1023
+Jacqueline Monetta,1,0,1,1023
+Jacques Cluzaud,1,0,1,1023
+Jacques Perrin,1,0,1,1023
+Jacqui Morris,1,0,1,1023
+Jadesola Osiberu,1,0,1,1023
+Jagdeep Sidhu,1,0,1,1023
+Jaime Rayo,0,1,1,1023
+Jaivi Dhanda,1,0,1,1023
+Jake Paltrow,1,0,1,1023
+Jake Szymanski,1,0,1,1023
+Jaki Bradley,1,0,1,1023
+Jakob Lass,1,0,1,1023
+Jakob Schuh,0,1,1,1023
+Jakob Verbruggen,0,1,1,1023
+Jakub Piątek,1,0,1,1023
+Jamal Hill,1,0,1,1023
+Jameel Buari,1,0,1,1023
+James Bamford,0,1,1,1023
+James Barr,1,0,1,1023
+James Brown,1,0,1,1023
+James D. Stern,1,0,1,1023
+James Dearden,1,0,1,1023
+James Duffy,1,0,1,1023
+James Foley,1,0,1,1023
+James Franco,1,0,1,1023
+James Gunn,1,0,1,1023
+James Haslam,1,0,1,1023
+James Hawes,0,1,1,1023
+James Ivory,1,0,1,1023
+James L. Brooks,1,0,1,1023
+James Lee,0,1,1,1023
+James Marsh,1,0,1,1023
+James Mather,1,0,1,1023
+James Moll,1,0,1,1023
+James Redford,1,0,1,1023
+James Reed,1,0,1,1023
+James Rogan,1,0,1,1023
+James Spinney,1,0,1,1023
+James Sweeney,1,0,1,1023
+James Tovell,1,0,1,1023
+James Watkins,1,0,1,1023
+James Woodroffe,1,0,1,1023
+Jami,1,0,1,1023
+Jamie Babbit,1,0,1,1023
+Jamie M. Dagg,1,0,1,1023
+Jan Belcl,1,0,1,1023
+Jan Holoubek,0,1,1,1023
+Jan Komasa,1,0,1,1023
+Jan-Peter Horns,1,0,1,1023
+Janet Tobias,1,0,1,1023
+Jang Jae-hyun,1,0,1,1023
+Jarand Herdal,1,0,1,1023
+Jared Moshé,1,0,1,1023
+Jared Stern,1,0,1,1023
+Jarrad Paul,1,0,1,1023
+Jasbir Bijendra Bhati,1,0,1,1023
+Jasmine D'Souza,1,0,1,1023
+Jason Bourque,1,0,1,1023
+Jason Cohen,1,0,1,1023
+Jason Hehir,0,1,1,1023
+Jason Iskandar,0,1,1,1023
+Jason James,1,0,1,1023
+Jason Krawczyk,1,0,1,1023
+Jason Kwan,1,0,1,1023
+Jason Lai,1,0,1,1023
+Jason Moore,1,0,1,1023
+Jason Orley,1,0,1,1023
+Jason Priestley,1,0,1,1023
+Jason Spingarn-Koff,1,0,1,1023
+Jason Stone,1,0,1,1023
+Jason Sussberg,1,0,1,1023
+Jason Winer,1,0,1,1023
+Jason Zada,1,0,1,1023
+Jastis Arimba,1,0,1,1023
+Jathin Sanker Raj,1,0,1,1023
+Jatla Siddartha,1,0,1,1023
+Jaume Balagueró,1,0,1,1023
+Jaume Collet-Serra,1,0,1,1023
+Javier Ambrossi,1,0,1,1023
+Javier Calvo,1,0,1,1023
+Javier Colinas,1,0,1,1023
+Javier Gómez Santander,0,1,1,1023
+Jay Baruchel,1,0,1,1023
+Jay Bulger,1,0,1,1023
+Jay Chou,1,0,1,1023
+Jay Grace,1,0,1,1023
+Jay Lavender,1,0,1,1023
+Jay Lyons,1,0,1,1023
+Jay Oliva,0,1,1,1023
+Jay Russell,1,0,1,1023
+Jay Surridge,1,0,1,1023
+Jayan Vannery,1,0,1,1023
+Jayaprakash Radhakrishnan,1,0,1,1023
+Jayaraj Rajasekharan Nair,1,0,1,1023
+Jayme Monjardim,1,0,1,1023
+Jazz Boon,1,0,1,1023
+Jean-Bernard Marlin,1,0,1,1023
+Jean-Claude Flamand-Barny,1,0,1,1023
+Jean-Claude La Marre,1,0,1,1023
+Jean-François Blais,1,0,1,1023
+Jean-François Richet,1,0,1,1023
+Jean-Loup Felicioli,1,0,1,1023
+Jean-Marc Vallée,1,0,1,1023
+Jean-Patrick Benes,1,0,1,1023
+Jean-Pierre Dardenne,1,0,1,1023
+Jean-Pierre Devillers,1,0,1,1023
+Jean-Simon Chartier,1,0,1,1023
+Jeannie Gaffigan,1,0,1,1023
+Jeannot Szwarc,1,0,1,1023
+Jedd Wider,1,0,1,1023
+Jee-woon Kim,1,0,1,1023
+Jeeva,1,0,1,1023
+Jeferson De,1,0,1,1023
+Jeff Chan,1,0,1,1023
+Jeff Deverett,1,0,1,1023
+Jeff Garlin,1,0,1,1023
+Jeff Gill,1,0,1,1023
+Jeff Margolis,1,0,1,1023
+Jeff Newitt,1,0,1,1023
+Jeff Rowe,1,0,1,1023
+Jeff Stilson,1,0,1,1023
+Jeff Tomsic,1,0,1,1023
+Jeffrey C. Bell,1,0,1,1023
+Jeffrey Friedman,1,0,1,1023
+Jeffrey G. Hunt,1,0,1,1023
+Jeffrey Nachmanoff,1,0,1,1023
+Jeffrey Schwarz,1,0,1,1023
+Jeffrey W. Byrd,1,0,1,1023
+Jelle de Jonge,1,0,1,1023
+Jen McGowan,1,0,1,1023
+Jenna Laurenzo,1,0,1,1023
+Jenner Furst,0,1,1,1023
+Jennie Livingston,1,0,1,1023
+Jennifer Baichwal,1,0,1,1023
+Jennifer Beamish,1,0,1,1023
+Jennifer Brea,1,0,1,1023
+Jennifer Kaytin Robinson,1,0,1,1023
+Jennifer Lee,1,0,1,1023
+Jennifer Lynch,1,0,1,1023
+Jennifer M. Kroot,1,0,1,1023
+Jennifer Morrison,1,0,1,1023
+Jennifer Peedom,1,0,1,1023
+Jennifer Phang,1,0,1,1023
+Jennifer Siebel Newsom,1,0,1,1023
+Jennifer Westcott,1,0,1,1023
+Jennifer Yuh Nelson,1,0,1,1023
+Jenny Carchman,1,0,1,1023
+Jenny Gage,1,0,1,1023
+Jenny Popplewell,1,0,1,1023
+Jenée LaMarque,1,0,1,1023
+Jeo Baby,1,0,1,1023
+Jeon Go-woon,0,1,1,1023
+Jeremiah Jones,1,0,1,1023
+Jeremiah Zagar,1,0,1,1023
+Jeremy Coon,1,0,1,1023
+Jeremy David White,1,0,1,1023
+Jeremy Grant,1,0,1,1023
+Jeremy Kipp Walker,1,0,1,1023
+Jeremy Konner,1,0,1,1023
+Jeremy Rush,1,0,1,1023
+Jeremy Seifert,1,0,1,1023
+Jericca Cleland,1,0,1,1023
+Jerry G. Angelo,1,0,1,1023
+Jerry Kolber,1,0,1,1023
+Jesse Adang,1,0,1,1023
+Jesse Allain-Marcus,1,0,1,1023
+Jesse Gustafson,1,0,1,1023
+Jesse Handsher,1,0,1,1023
+Jesse Johnson,1,0,1,1023
+Jesse Moss,0,1,1,1023
+Jesse Peretz,1,0,1,1023
+Jesse Vile,0,1,1,1023
+Jesse Warn,0,1,1,1023
+Jessica Yu,1,0,1,1023
+Jessie Nelson,1,0,1,1023
+Jesús Magaña Vázquez,1,0,1,1023
+Jesús Torres Torres,1,0,1,1023
+Jetarin Ratanaserikiat,1,0,1,1023
+Jevons Au,1,0,1,1023
+Jijo Pancode,1,0,1,1023
+Jill Culton,1,0,1,1023
+Jim Fall,1,0,1,1023
+Jim Field Smith,1,0,1,1023
+Jim Gable,1,0,1,1023
+Jim Hosking,1,0,1,1023
+Jim Mickle,1,0,1,1023
+Jim Monaco,1,0,1,1023
+Jim Stenstrum,1,0,1,1023
+Jim Strouse,1,0,1,1023
+Jimmy Henderson,1,0,1,1023
+Jitender Pawar,1,0,1,1023
+Jitendra Tiwari,1,0,1,1023
+Jo Sung-hee,1,0,1,1023
+Joachim Fest,1,0,1,1023
+Joachim Rønning,1,0,1,1023
+Joan C. Gratz,1,0,1,1023
+Joana Mazzucchelli,1,0,1,1023
+Joann Sfar,1,0,1,1023
+Joanna Lombardi,1,0,1,1023
+Joaquín Mazón,1,0,1,1023
+Jocelyn Moorhouse,1,0,1,1023
+Jody Hill,1,0,1,1023
+Jody Lambert,1,0,1,1023
+Joe Alves,1,0,1,1023
+Joe Boyd,1,0,1,1023
+Joe Dietsch,1,0,1,1023
+Joe Johnston,1,0,1,1023
+Joe Ksander,1,0,1,1023
+Joe Lynch,1,0,1,1023
+Joe Mantello,1,0,1,1023
+Joe Menendez,1,0,1,1023
+Joe Miale,1,0,1,1023
+Joe Murray,1,0,1,1023
+Joe Nussbaum,1,0,1,1023
+Joe Penna,1,0,1,1023
+Joe Piscatella,1,0,1,1023
+Joe Robert Cole,1,0,1,1023
+Joe Russo,1,0,1,1023
+Joe Swanberg,1,0,1,1023
+Joe Wright,1,0,1,1023
+Joel Crawford,1,0,1,1023
+Joel Hopkins,1,0,1,1023
+Joel Oliansky,1,0,1,1023
+Joel Schumacher,1,0,1,1023
+Joey Curtis,1,0,1,1023
+Joey Kern,1,0,1,1023
+Johan Brisinger,1,0,1,1023
+Johan Vorster,1,0,1,1023
+Johane Matte,1,0,1,1023
+Johanna Demetrakas,1,0,1,1023
+John A. Davis,1,0,1,1023
+John Banas,1,0,1,1023
+John Barnard,1,0,1,1023
+John Bridcut,1,0,1,1023
+John Butler,1,0,1,1023
+John Carchietta,1,0,1,1023
+John Crowley,1,0,1,1023
+John Curran,1,0,1,1023
+John Edginton,1,0,1,1023
+John H. Lee,1,0,1,1023
+John Haptas,1,0,1,1023
+John Herzfeld,1,0,1,1023
+John Hoffman,1,0,1,1023
+John Hughes,1,0,1,1023
+John Irvin,1,0,1,1023
+John Kahrs,1,0,1,1023
+John L. Spencer,1,0,1,1023
+John Lee,1,0,1,1023
+John Luessenhop,1,0,1,1023
+John Lyde,1,0,1,1023
+John Maclean,1,0,1,1023
+John Madden,1,0,1,1023
+John Michael McDonagh,1,0,1,1023
+John Mikulak,1,0,1,1023
+John Milius,1,0,1,1023
+John Mitchell,1,0,1,1023
+John Murlowski,1,0,1,1023
+John Musker,1,0,1,1023
+John Papola,1,0,1,1023
+John Patrick Shanley,1,0,1,1023
+John Putch,1,0,1,1023
+John R. Leonetti,1,0,1,1023
+John Rice,1,0,1,1023
+John Ridley,1,0,1,1023
+John Sanford,1,0,1,1023
+John Scheinfeld,1,0,1,1023
+John Smithson,1,0,1,1023
+John Stephenson,1,0,1,1023
+John Stevenson,1,0,1,1023
+John Stewart Muller,1,0,1,1023
+John Sturges,1,0,1,1023
+John Suits,1,0,1,1023
+John Trengove,1,0,1,1023
+John Upchurch,1,0,1,1023
+John Voorhees,1,0,1,1023
+John Whitesell,1,0,1,1023
+John Woo,1,0,1,1023
+Johnny Breedt,1,0,1,1023
+Johnny Castuciano,1,0,1,1023
+Johnny Kevorkian,1,0,1,1023
+Johnny Martin,1,0,1,1023
+Johnny To,1,0,1,1023
+Johnson Esthappan,1,0,1,1023
+Jon Alpert,1,0,1,1023
+Jon Avnet,1,0,1,1023
+Jon Carey,1,0,1,1023
+Jon Freeman,1,0,1,1023
+Jon Greenhalgh,1,0,1,1023
+Jon Gunn,1,0,1,1023
+Jon Hurwitz,1,0,1,1023
+Jon Izen,1,0,1,1023
+Jon J. Whelan,1,0,1,1023
+Jon Manning,1,0,1,1023
+Jon Olb,1,0,1,1023
+Jon Reiner,1,0,1,1023
+Jon Rudberg,1,0,1,1023
+Jon Schnitzer,1,0,1,1023
+Jon Spira,1,0,1,1023
+Jon Turteltaub,1,0,1,1023
+Jon Watts,1,0,1,1023
+Jon YonKondy,1,0,1,1023
+Jonathan A. Rosenbaum,1,0,1,1023
+Jonathan Augustin,1,0,1,1023
+Jonathan Baker,1,0,1,1023
+Jonathan Clay,1,0,1,1023
+Jonathan Glazer,1,0,1,1023
+Jonathan Helpert,1,0,1,1023
+Jonathan Ignatius Green,1,0,1,1023
+Jonathan Liebesman,1,0,1,1023
+Jonathan Lynn,1,0,1,1023
+Jonathan Milott,1,0,1,1023
+Jonathan Sobol,1,0,1,1023
+Jonathan Taylor,1,0,1,1023
+Jonathan Teplitzky,1,0,1,1023
+Jonathan van Tulleken,1,0,1,1023
+Jonathon Link,1,0,1,1023
+Jonnie Hughes,1,0,1,1023
+Jonás Trueba,1,0,1,1023
+Jordan Brady,1,0,1,1023
+Jordan Ross,1,0,1,1023
+Jordana Spiro,1,0,1,1023
+Jordi Llompart,1,0,1,1023
+Jorge Blanco,1,0,1,1023
+Jorge Granier,1,0,1,1023
+Jorge Hernandez Aldana,1,0,1,1023
+Jorge M. Fontana,1,0,1,1023
+Jorge Michel Grau,1,0,1,1023
+Joris Ivens,1,0,1,1023
+Jos Humphrey,1,0,1,1023
+Jose Gomez,1,0,1,1023
+Jose Javier Reyes,1,0,1,1023
+Jose Mari Goenaga,1,0,1,1023
+Joseduardo Giordano,1,0,1,1023
+Josef Fares,1,0,1,1023
+Joseph Chou,1,0,1,1023
+Joseph Cross,1,0,1,1023
+Joseph Hsu,1,0,1,1023
+Joseph Mbah,1,0,1,1023
+Joseph Ruben,1,0,1,1023
+Josh Alexander,1,0,1,1023
+Josh Aronson,1,0,1,1023
+Josh Greenbaum,1,0,1,1023
+Josh Izenberg,1,0,1,1023
+Josh Koury,1,0,1,1023
+Josh Lowell,1,0,1,1023
+Josh Mendoza,1,0,1,1023
+Josh Vietze,1,0,1,1023
+Josh Wakely,1,0,1,1023
+Josh Webber,1,0,1,1023
+Josh Z. Weinstein,1,0,1,1023
+Joshua Brown,1,0,1,1023
+Joshua Caldwell,1,0,1,1023
+Joshua Marston,1,0,1,1023
+Joshua Oppenheimer,1,0,1,1023
+Joshua Rofé,1,0,1,1023
+Joshua Tickell,1,0,1,1023
+Joshua Z. Weinstein,1,0,1,1023
+Joshua Zeman,0,1,1,1023
+Josiah Ng,1,0,1,1023
+José Eduardo Belmonte,1,0,1,1023
+José Larraza,0,1,1,1023
+José Luis Gutiérrez,1,0,1,1023
+José Luis Ucha,1,0,1,1023
+José Miguel Contreras,1,0,1,1023
+José Ortuño,1,0,1,1023
+Jovanka Vuckovic,1,0,1,1023
+Juan Antin,1,0,1,1023
+Juan Antonio de la Riva,1,0,1,1023
+Juan Camilo Pinzon,1,0,1,1023
+Juan Carlos Medina,0,1,1,1023
+Juan Carlos Rulfo,1,0,1,1023
+Juan José Campanella,1,0,1,1023
+Juan Manuel Cotelo,1,0,1,1023
+Juan Pablo Buscarini,1,0,1,1023
+Juan Pablo Rebella,1,0,1,1023
+Juan Stadler,1,0,1,1023
+Juan Zapata,1,0,1,1023
+Juani Libonatti,1,0,1,1023
+Judah Friedlander,1,0,1,1023
+Jude Okwudiafor Johnson,1,0,1,1023
+Jude Weng,1,0,1,1023
+Julia Hart,1,0,1,1023
+Julia Knowles,1,0,1,1023
+Julia Willoughby Nason,0,1,1,1023
+Julia von Heinz,1,0,1,1023
+Julian Jarrold,1,0,1,1023
+Julian Schnabel,1,0,1,1023
+Juliana Vicente,0,1,1,1023
+Julie Dash,1,0,1,1023
+Julie Taymor,1,0,1,1023
+Julien Abraham,1,0,1,1023
+Julien Christian Lutz,1,0,1,1023
+Julien Rambaldi,1,0,1,1023
+Julien Royal,1,0,1,1023
+Julien Seri,1,0,1,1023
+Julien War,1,0,1,1023
+Juliet May,0,1,1,1023
+Julio Fernández Talamantes,1,0,1,1023
+Julio Medem,1,0,1,1023
+Julio Quintana,1,0,1,1023
+Julius Avery,1,0,1,1023
+Julius Onah,1,0,1,1023
+Julius R. Nasso,1,0,1,1023
+Julián Gaviria,1,0,1,1023
+July Hygreck,1,0,1,1023
+Jumpei Mizusaki,1,0,1,1023
+Jun Falkenstein,1,0,1,1023
+Jun-seong Kim,1,0,1,1023
+Jung Ji-woo,1,0,1,1023
+Jung-woo Park,1,0,1,1023
+Junichi Sato,1,0,1,1023
+Junior Carelli,1,0,1,1023
+Juraj Šajmovič,1,0,1,1023
+Just Philippot,1,0,1,1023
+Justin Baldoni,1,0,1,1023
+Justin Bare,1,0,1,1023
+Justin Chadwick,1,0,1,1023
+Justin Chon,1,0,1,1023
+Justin Krook,1,0,1,1023
+Justin Lee,1,0,1,1023
+Justin McConnell,1,0,1,1023
+Justin P. Lange,1,0,1,1023
+Justin Pemberton,1,0,1,1023
+Jérémie Degruson,1,0,1,1023
+Jérémie Levypon,1,0,1,1023
+Jérémy Clapin,1,0,1,1023
+Jørgen Lerdam,1,0,1,1023
+K. Gopinathan,1,0,1,1023
+K. Rajagopal,1,0,1,1023
+K. Ramanlal,1,0,1,1023
+K. Subhash,1,0,1,1023
+K.C. Bokadia,1,0,1,1023
+K.S. Ravikumar,1,0,1,1023
+KVR Mahendra,1,0,1,1023
+Kaashvie Nair,1,0,1,1023
+Kabir Bhatia,1,0,1,1023
+Kabir Khan,1,0,1,1023
+Kader Aoun,1,0,1,1023
+Kaila York,1,0,1,1023
+Kaizad Gustad,1,0,1,1023
+Kalvadour Peterson,1,0,1,1023
+Kamal Sahani,1,0,1,1023
+Kang Cheng,1,0,1,1023
+Kanika Batra,1,0,1,1023
+Kanwal Sethi,1,0,1,1023
+Karan Anshuman,1,0,1,1023
+Karan Bali,1,0,1,1023
+Karan Lalit Butani,1,0,1,1023
+Karan Malhotra,1,0,1,1023
+Karan Shivajirao Chavan,1,0,1,1023
+Karen Maine,1,0,1,1023
+Karen Moncrieff,1,0,1,1023
+Karey Kirkpatrick,1,0,1,1023
+Karim Amer,1,0,1,1023
+Karim El Shenawy,1,0,1,1023
+Karim El Sobky,1,0,1,1023
+Karl Mueller,1,0,1,1023
+Karsten Kiilerich,1,0,1,1023
+Karthik Narain,0,1,1,1023
+Kaspar Astrup Schröder,1,0,1,1023
+Kasper Barfoed,1,0,1,1023
+Kasper Collin,1,0,1,1023
+Kasra Farahani,1,0,1,1023
+Katarina Launing,1,0,1,1023
+Kate Horne,1,0,1,1023
+Kate Melville,1,0,1,1023
+Kate Mulleavy,1,0,1,1023
+Katherine Brooks,1,0,1,1023
+Katherine Dieckmann,1,0,1,1023
+Katherine Fairfax Wright,1,0,1,1023
+Kathleen Hepburn,1,0,1,1023
+Kathryn Bigelow,1,0,1,1023
+Kathryn Fasegha,1,0,1,1023
+Katia Lund,1,0,1,1023
+Katleho Ramaphakela,1,0,1,1023
+Katy Chevigny,1,0,1,1023
+Kavi Raz,1,0,1,1023
+Kayoze Irani,1,0,1,1023
+Kazuaki Kiriya,1,0,1,1023
+Kazumi Fukushima,1,0,1,1023
+Kazuya Murata,0,1,1,1023
+Kazuya Tsurumaki,1,0,1,1023
+Keanu Reeves,1,0,1,1023
+Keenen Ivory Wayans,1,0,1,1023
+Keerthi,1,0,1,1023
+Kees Van Oostrum,1,0,1,1023
+Keiichi Hara,1,0,1,1023
+Keiichi Sato,1,0,1,1023
+Keiko Yagi,1,0,1,1023
+Keith Fulton,1,0,1,1023
+Keith L. Smith,1,0,1,1023
+Keith Malloy,1,0,1,1023
+Kelly Duane de la Vega,1,0,1,1023
+Kelly Fremon Craig,1,0,1,1023
+Kelly Noonan,1,0,1,1023
+Kelly Reichardt,1,0,1,1023
+Ken Barbet,1,0,1,1023
+Ken Cunningham,1,0,1,1023
+Ken Hughes,1,0,1,1023
+Ken Kushner,1,0,1,1023
+Ken Kwapis,1,0,1,1023
+Ken Loach,1,0,1,1023
+Ken Marino,1,0,1,1023
+Kenneth Müller,1,0,1,1023
+Kenny Leon,1,0,1,1023
+Kenny Ortega,0,1,1,1023
+Kenzo Maihara,1,0,1,1023
+Kepa Sojo,1,0,1,1023
+Kery James,1,0,1,1023
+Ketche,1,0,1,1023
+Kevan Peterson,1,0,1,1023
+Kevin Booth,1,0,1,1023
+Kevin Bray,1,0,1,1023
+Kevin Costner,1,0,1,1023
+Kevin Derek,1,0,1,1023
+Kevin Deters,1,0,1,1023
+Kevin Donovan,1,0,1,1023
+Kevin Ford,1,0,1,1023
+Kevin Hooks,1,0,1,1023
+Kevin Johnson,1,0,1,1023
+Kevin Ko,1,0,1,1023
+Kevin Kolsch,1,0,1,1023
+Kevin Lima,1,0,1,1023
+Kevin Macdonald,1,0,1,1023
+Kevin McManus,1,0,1,1023
+Kevin Pang,1,0,1,1023
+Kevin Peaty,1,0,1,1023
+Kevin Peeples,1,0,1,1023
+Kevin Phillips,1,0,1,1023
+Kevin Pollak,1,0,1,1023
+Kevin R. Adams,1,0,1,1023
+Kevin Reynolds,1,0,1,1023
+Kevin Wotton,1,0,1,1023
+Khaled Youssef,1,0,1,1023
+Khalid Kashogi,1,0,1,1023
+Khalid Mohamed,1,0,1,1023
+Khalid Rahman,1,0,1,1023
+Kheiron,1,0,1,1023
+Kieran Darcy-Smith,1,0,1,1023
+Kike Maíllo,1,0,1,1023
+Kiki Goshay,1,0,1,1023
+Kiko Cruz Claverol,0,1,1,1023
+Kiko Mistrorigo,1,0,1,1023
+Kim Dong-kyu,1,0,1,1023
+Kim Jee-woon,1,0,1,1023
+Kim Jong-kwan,0,1,1,1023
+Kim Sung-hoon,1,0,1,1023
+Kim Tae-hyung,1,0,1,1023
+Kimmy Gatewood,1,0,1,1023
+Kimo Stamboel,1,0,1,1023
+Kinka Usher,1,0,1,1023
+Kiran Narayanan,1,0,1,1023
+Kiran Rao,1,0,1,1023
+Kirati Nakintanon,1,0,1,1023
+Kirby Dick,1,0,1,1023
+Kireet Khurana,1,0,1,1023
+Kirk De Micco,1,0,1,1023
+Kirk DeMicco,1,0,1,1023
+Kirk Wise,1,0,1,1023
+Kirk Wolfinger,1,0,1,1023
+Kirsten Johnson,1,0,1,1023
+Kitaro Kosaka,1,0,1,1023
+Kittiphak Thonguam,1,0,1,1023
+Kitty Green,1,0,1,1023
+Klaus Erik Okstad,1,0,1,1023
+Koichi Mashimo,1,0,1,1023
+Koichi Sakamoto,1,0,1,1023
+Koji Morimoto,1,0,1,1023
+Koji Sawai,1,0,1,1023
+Kongkiat Khomsiri,0,1,1,1023
+Kongkiat Komesiri,0,1,1,1023
+Kookie V. Gulati,1,0,1,1023
+Kornél Mundruczó,1,0,1,1023
+Kranthi Madhav,1,0,1,1023
+Kranti Kanade,1,0,1,1023
+Kranti Redkar,1,0,1,1023
+Krish,1,0,1,1023
+Krishna Agazzi,1,0,1,1023
+Krishna D.K.,1,0,1,1023
+Krishna Vamshi,1,0,1,1023
+Krishnendu Chattopadhyay,1,0,1,1023
+Kristian Levring,1,0,1,1023
+Kristin Hanggi,1,0,1,1023
+Kristina Goolsby,1,0,1,1023
+Kristine Samuelson,1,0,1,1023
+Kristine Stolakis,1,0,1,1023
+Krysia Plonka,1,0,1,1023
+Krzysztof Zanussi,1,0,1,1023
+Kubhaer T. Jethwani,1,0,1,1023
+Kubilay Sarikaya,1,0,1,1023
+Kumaran,1,0,1,1023
+Kunal Deshmukh,1,0,1,1023
+Kuntz Agus,1,0,1,1023
+Kurt Voelker,1,0,1,1023
+Kurt Wimmer,1,0,1,1023
+Kushal Srivastava,1,0,1,1023
+Kwabena Gyansah,1,0,1,1023
+Kyle Balda,1,0,1,1023
+Kyle Newman,1,0,1,1023
+Kyle Patrick Alvarez,1,0,1,1023
+Kyle Rankin,1,0,1,1023
+Kyle Rideout,1,0,1,1023
+Kyohei Ishiguro,1,0,1,1023
+Kyoko Miyake,1,0,1,1023
+Kyung Ho Lee,1,0,1,1023
+Kyzza Terrazas,1,0,1,1023
+L. Frazier,1,0,1,1023
+LP,1,0,1,1023
+Ladislaus Kiraly,1,0,1,1023
+Lai Chun-yu,0,1,1,1023
+Lana Wilson,1,0,1,1023
+Lance Daly,1,0,1,1023
+Lance Hool,1,0,1,1023
+Lance Young,1,0,1,1023
+Lara Saba,1,0,1,1023
+Larry Elikann,1,0,1,1023
+Lars Büchel,1,0,1,1023
+Lars Kaalund,0,1,1,1023
+Lars Klevberg,1,0,1,1023
+Lasja Fauzia Susatyo,1,0,1,1023
+Laura Alvea,1,0,1,1023
+Laura Fairrie,1,0,1,1023
+Laura Mañá,1,0,1,1023
+Laura Mulleavy,1,0,1,1023
+Laura Terruso,1,0,1,1023
+Laura VanZee Taylor,1,0,1,1023
+Lauren Hoekstra,1,0,1,1023
+Lauren MacMullan,1,0,1,1023
+Lauren Miller Rogen,1,0,1,1023
+Laurent Bouzereau,0,1,1,1023
+Laurent Cantet,1,0,1,1023
+Law Wing-cheong,1,0,1,1023
+Lawrence Cheng,1,0,1,1023
+Lawrence Kasdan,1,0,1,1023
+Laïla Marrakchi,0,1,1,1023
+Le Van Kiet,1,0,1,1023
+Lea Glob,1,0,1,1023
+Leandro Mark,1,0,1,1023
+Leandro Neri,1,0,1,1023
+Leanne Gater,1,0,1,1023
+Lee Chang-dong,1,0,1,1023
+Lee Chung-hyun,1,0,1,1023
+Lee Daniels,1,0,1,1023
+Lee Eung-bok,0,1,1,1023
+Lee Fulkerson,1,0,1,1023
+Lee Jeong-beom,1,0,1,1023
+Lee Kae-byeok,1,0,1,1023
+Lee Kirk,1,0,1,1023
+Lee Kyoungmi,0,1,1,1023
+Lee Seung-won,1,0,1,1023
+Lee Toland Krieger,0,1,1,1023
+Lee Yoon-jung,0,1,1,1023
+Leif Tilden,1,0,1,1023
+Leli Maki,1,0,1,1023
+Len Wiseman,1,0,1,1023
+Lena Khan,1,0,1,1023
+Lenin Bharathi,1,0,1,1023
+Lennart Ruff,1,0,1,1023
+Lenny Abrahamson,1,0,1,1023
+Leopoldo Aguilar,1,0,1,1023
+Lesli Linka Glatter,1,0,1,1023
+Leslie Knott,1,0,1,1023
+Leslye Davis,1,0,1,1023
+Leslye Headland,1,0,1,1023
+Lester Hsi,1,0,1,1023
+Leticia Jorge Romero,1,0,1,1023
+Letizia Lamartire,1,0,1,1023
+Leung Lok Man,1,0,1,1023
+Lev L. Spiro,1,0,1,1023
+Levan Gabriadze,1,0,1,1023
+Levan Tsikurishvili,1,0,1,1023
+Leïla Sy,1,0,1,1023
+Li Jun,1,0,1,1023
+Li Pei-Chuan,1,0,1,1023
+Li Weiran,1,0,1,1023
+Liao Shih-han,1,0,1,1023
+Lijo Jose Pellissery,1,0,1,1023
+Lilibet Foster,1,0,1,1023
+Limbert Fabian,1,0,1,1023
+Lin Guan-fu,0,1,1,1023
+Lin Oeding,1,0,1,1023
+Lina Al Abed,1,0,1,1023
+Linas Phillips,1,0,1,1023
+Linda Korsten,1,0,1,1023
+Linda Otto,1,0,1,1023
+Linda Saffire,1,0,1,1023
+Lindsey Cordero,1,0,1,1023
+Lionel C. Martin,1,0,1,1023
+Lisa Arnold,1,0,1,1023
+Lisa Cortés,1,0,1,1023
+Liu Bang-yao,0,1,1,1023
+Liu Jiang,1,0,1,1023
+Liu Jie,1,0,1,1023
+Liu Kuang-hui,1,0,1,1023
+Liu Yi,0,1,1,1023
+Liv Ullmann,1,0,1,1023
+Liz Plonka,1,0,1,1023
+Llewellyn M. Smith,1,0,1,1023
+Lluís Quílez,1,0,1,1023
+Logan Kibens,1,0,1,1023
+Lone Scherfig,1,0,1,1023
+Lonny Price,1,0,1,1023
+Lonzo Nzekwe,1,0,1,1023
+Lorena Munoz,1,0,1,1023
+Lorene Machado,1,0,1,1023
+Lorene Scafaria,1,0,1,1023
+Lori Kaye,1,0,1,1023
+Lotje Sodderland,1,0,1,1023
+Louie Gibson,1,0,1,1023
+Louie Psihoyos,1,0,1,1023
+Louie Schwartzberg,1,0,1,1023
+Louis J. Horvitz,1,0,1,1023
+Louis Leterrier,1,0,1,1023
+Louis Pepe,1,0,1,1023
+Louise Alston,1,0,1,1023
+Louise Wardle,1,0,1,1023
+Lu Yang,1,0,1,1023
+Luc Dardenne,1,0,1,1023
+Luca Vullo,1,0,1,1023
+Lucas Figueroa,1,0,1,1023
+Lucas Santa Ana,1,0,1,1023
+Luciano Vidigal,1,0,1,1023
+Lucien Bourjeily,1,0,1,1023
+Lucien Jean-Baptiste,1,0,1,1023
+Lucy Cohen,1,0,1,1023
+Lucy van Beek,1,0,1,1023
+Ludovic Bernard,1,0,1,1023
+Ludovico Di Martino,1,0,1,1023
+Luis A. Scalella,1,0,1,1023
+Luis Alberto Restrepo,0,1,1,1023
+Luis Alejandro Pérez,1,0,1,1023
+Luis Javier Henaine,1,0,1,1023
+Luis Javier M. Henaine,1,0,1,1023
+Luis Mandoki,1,0,1,1023
+Luis Prieto,1,0,1,1023
+Luk Kim-ching,1,0,1,1023
+Lukas Dhont,1,0,1,1023
+Lukasz Kosmicki,1,0,1,1023
+Luke Holland,1,0,1,1023
+Luke Jurevicius,1,0,1,1023
+Luke Kenny,1,0,1,1023
+Luke Radford,1,0,1,1023
+Luke Snellin,1,0,1,1023
+Luke Sparke,1,0,1,1023
+Lydia Dean Pilcher,1,0,1,1023
+Lydia Tenaglia,1,0,1,1023
+Lygia Barbosa da Silva,1,0,1,1023
+Lyric R. Cabral,1,0,1,1023
+Lô Politi,1,0,1,1023
+M.J. Bassett,1,0,1,1023
+M.J. Isakson,1,0,1,1023
+M.S. Prem Nath,1,0,1,1023
+MIKIKO,1,0,1,1023
+Maciej Dejczer,1,0,1,1023
+Macon Blair,1,0,1,1023
+Madeleine Gavin,1,0,1,1023
+Madeleine Sami,1,0,1,1023
+Madhumita,1,0,1,1023
+Madonna,1,0,1,1023
+Madonne Ashwin,1,0,1,1023
+Mads Matthiesen,1,0,1,1023
+Magdy Al-Hawwary,1,0,1,1023
+Magnus Martens,1,0,1,1023
+Maha Venkatesh,1,0,1,1023
+Mahin Ibrahim,1,0,1,1023
+Mahmood Ali-Balogun,1,0,1,1023
+Mahmood Farooqui,1,0,1,1023
+Mahmoud Sabbagh,1,0,1,1023
+Mahmoud al Massad,1,0,1,1023
+Mahmudul Islam,1,0,1,1023
+Maite Ruiz De Austri,0,1,1,1023
+Majid Al Ansari,1,0,1,1023
+Majid Majidi,1,0,1,1023
+Makoto Hanafusa,1,0,1,1023
+Makoto Shinkai,1,0,1,1023
+Malik Bendjelloul,1,0,1,1023
+Malik Vitthal,1,0,1,1023
+Mamat Khalid,1,0,1,1023
+Mamoru Hosoda,1,0,1,1023
+Mamoru Oshii,1,0,1,1023
+Manatsanun Phanlerdwongsakul,1,0,1,1023
+Manav Shah,1,0,1,1023
+Manbhavan Singh,1,0,1,1023
+Mandeep Kumar,1,0,1,1023
+Mandie Fletcher,1,0,1,1023
+Mandla Dube,1,0,1,1023
+Mangesh Hadawale,1,0,1,1023
+Mangesh Kanthale,1,0,1,1023
+Manika Sharma,1,0,1,1023
+Manish Gupta,1,0,1,1023
+Manish Saini,1,0,1,1023
+Manish Tiwary,1,0,1,1023
+Manjari Makijany,1,0,1,1023
+Manjeet Maan,1,0,1,1023
+Manjeet Singh,1,0,1,1023
+Manmohan Desai,1,0,1,1023
+Manoj Beedha,1,0,1,1023
+Manop Janjarasskul,1,0,1,1023
+Mansore,1,0,1,1023
+Manu Ashokan,1,0,1,1023
+Manuel Alcalá,1,0,1,1023
+Manuel Martín Cuenca,1,0,1,1023
+Manussa Vorasingha,1,0,1,1023
+Maradona Dias Dos Santos,1,0,1,1023
+Marc Abraham,1,0,1,1023
+Marc Fouchard,1,0,1,1023
+Marc Francis,1,0,1,1023
+Marc Levin,1,0,1,1023
+Marc Meyers,1,0,1,1023
+Marc Pons,0,1,1,1023
+Marc Vigil,1,0,1,1023
+Marc-Antoine Hélard,1,0,1,1023
+Marcel Barrena,1,0,1,1023
+Marcelo Altmark,1,0,1,1023
+Marcelo González,1,0,1,1023
+Marcelo Piñeyro,1,0,1,1023
+Marco Bonfanti,1,0,1,1023
+Marco Deufemia,1,0,1,1023
+Marco Dutra,1,0,1,1023
+Marco Petry,1,0,1,1023
+Marco Pontecorvo,1,0,1,1023
+Marco Risi,1,0,1,1023
+Marco Schnabel,1,0,1,1023
+Marcos Carnevale,1,0,1,1023
+Marcus Clarke,1,0,1,1023
+Marcus Nispel,1,0,1,1023
+Marek Kanievska,1,0,1,1023
+Marek Losey,1,0,1,1023
+Marek Piwowski,1,0,1,1023
+Maria Burton,1,0,1,1023
+Maria Demeshkina Peek,1,0,1,1023
+Maria Pulera,1,0,1,1023
+Maria Sadowska,1,0,1,1023
+Mariah Moore,1,0,1,1023
+Mariana Tschudi,1,0,1,1023
+Marianna Palka,1,0,1,1023
+Mariano Baez,1,0,1,1023
+Mariano Barroso,0,1,1,1023
+Mariano Mucci,1,0,1,1023
+Maribel Sánchez-Maroto,0,1,1,1023
+Marie Clements,1,0,1,1023
+Marie Madinier,1,0,1,1023
+Marina Seresesky,1,0,1,1023
+Marina Willer,1,0,1,1023
+Marina Zenovich,1,0,1,1023
+Mario Briongos,1,0,1,1023
+Mario Cambi,1,0,1,1023
+Mario Mattei,1,0,1,1023
+Mario Miscione,1,0,1,1023
+Mario Rouleau,1,0,1,1023
+Mario Van Peebles,1,0,1,1023
+Maris Curran,1,0,1,1023
+Marita Grabiak,1,0,1,1023
+Marius Arnesen,1,0,1,1023
+Marja Lewis Ryan,1,0,1,1023
+Mark Columbus,1,0,1,1023
+Mark Craig,1,0,1,1023
+Mark Dennis,1,0,1,1023
+Mark Dindal,1,0,1,1023
+Mark Franchetti,1,0,1,1023
+Mark Harris,1,0,1,1023
+Mark Helenowski,1,0,1,1023
+Mark Helfrich,1,0,1,1023
+Mark Henn,1,0,1,1023
+Mark Herman,1,0,1,1023
+Mark Landre Gould,1,0,1,1023
+Mark Lewis,0,1,1,1023
+Mark Lo,1,0,1,1023
+Mark McQueen,1,0,1,1023
+Mark Murphy,1,0,1,1023
+Mark Neveldine,1,0,1,1023
+Mark O'Connor,1,0,1,1023
+Mark Radice,1,0,1,1023
+Mark Risley,1,0,1,1023
+Mark Ritchie,1,0,1,1023
+Mark Rosman,1,0,1,1023
+Mark Sloper,1,0,1,1023
+Mark Williams,1,0,1,1023
+Mark Zwonitzer,1,0,1,1023
+Marla M. Ancheta,1,0,1,1023
+Marlene Melchior,1,0,1,1023
+Marston Sawyers,1,0,1,1023
+Marta Jaenes,1,0,1,1023
+Martha Coolidge,1,0,1,1023
+Marti Noxon,1,0,1,1023
+Martin Brest,1,0,1,1023
+Martin Desmond Roe,1,0,1,1023
+Martin Hodara,1,0,1,1023
+Martin Lawrence,1,0,1,1023
+Martin Prakkat,1,0,1,1023
+Martin Rosete,1,0,1,1023
+Martin Wood,1,0,1,1023
+Martin Zandvliet,1,0,1,1023
+Marty Callner,1,0,1,1023
+Marty Stalker,1,0,1,1023
+Martín Sastre,1,0,1,1023
+Marwan Hamed,1,0,1,1023
+Marwan Nabil,1,0,1,1023
+Mary Lambert,1,0,1,1023
+Mary Mazzio,1,0,1,1023
+María Jose Cuevas,1,0,1,1023
+Massimiliano Camaiti,1,0,1,1023
+Massy Tadjedin,1,0,1,1023
+Mat King,0,1,1,1023
+Mat Whitecross,1,0,1,1023
+Matei Dima,1,0,1,1023
+Matheus Souza,1,0,1,1023
+Mathew Orzel,1,0,1,1023
+Mathias Malzieu,1,0,1,1023
+Mathieu Auvray,1,0,1,1023
+Mathieu Kassovitz,1,0,1,1023
+Mati Diop,1,0,1,1023
+Matias Mariani,1,0,1,1023
+Matt Angel,1,0,1,1023
+Matt Aselton,1,0,1,1023
+Matt Bell,1,0,1,1023
+Matt D'Avella,1,0,1,1023
+Matt D'Elia,1,0,1,1023
+Matt Eskandari,1,0,1,1023
+Matt Kay,1,0,1,1023
+Matt Ogens,1,0,1,1023
+Matt Palmer,1,0,1,1023
+Matt Piedmont,1,0,1,1023
+Matt Reeves,1,0,1,1023
+Matt Ross,1,0,1,1023
+Matt Shakman,1,0,1,1023
+Matt Thompson,1,0,1,1023
+Matt Toronto,1,0,1,1023
+Matt Tyrnauer,1,0,1,1023
+Matt Wechsler,1,0,1,1023
+Matt Whitlock,1,0,1,1023
+Matthew Atkinson,1,0,1,1023
+Matthew Cooke,1,0,1,1023
+Matthew Heineman,1,0,1,1023
+Matthew Hope,1,0,1,1023
+Matthew McManus,1,0,1,1023
+Matthew McNeil,1,0,1,1023
+Matthew Michael Carnahan,1,0,1,1023
+Matthew Miele,1,0,1,1023
+Matthew O'Callaghan,1,0,1,1023
+Matthew Robinson,1,0,1,1023
+Matthew Ross,1,0,1,1023
+Matthew Salleh,1,0,1,1023
+Matthew Shoychet,1,0,1,1023
+Matthias Hoene,1,0,1,1023
+Matías Bize,1,0,1,1023
+Mauricio Dias,0,1,1,1023
+Mauro Scandolari,1,0,1,1023
+Max Amini,1,0,1,1023
+Max Jabs,1,0,1,1023
+Max Joseph,1,0,1,1023
+Max Lang,1,0,1,1023
+Max Martini,1,0,1,1023
+Max McGill,1,0,1,1023
+Max Pugh,1,0,1,1023
+Maximilian Erlenwein,1,0,1,1023
+Maxwell McGuire,1,0,1,1023
+Maya Forbes,1,0,1,1023
+Maya Gallus,1,0,1,1023
+Maya Zinshtein,1,0,1,1023
+Mayye Zayed,1,0,1,1023
+Maz Jobrani,1,0,1,1023
+Maïa Sandoz,1,0,1,1023
+Maïmouna Doucouré,1,0,1,1023
+Maïwenn,1,0,1,1023
+Meenu Gaur,1,0,1,1023
+Megan Siler,1,0,1,1023
+Megha Ramaswamy,1,0,1,1023
+Meghan O'Hara,1,0,1,1023
+Mehdi Idir,1,0,1,1023
+Mehmet Ada Öztekin,1,0,1,1023
+Meisa Felaroze,1,0,1,1023
+Mel Smith,1,0,1,1023
+Mel Stuart,1,0,1,1023
+Melanie Mayron,1,0,1,1023
+Melinda Janko,1,0,1,1023
+Meng Hua Ho,1,0,1,1023
+Merawi Gerima,1,0,1,1023
+Mercedes Cordova,1,0,1,1023
+Meshal Aljaser,0,1,1,1023
+Mfanelo Ngoma,1,0,1,1023
+Mic Rodgers,1,0,1,1023
+Micah Bickham,1,0,1,1023
+Michael A. Nickles,1,0,1,1023
+Michael Anderson,1,0,1,1023
+Michael Apted,1,0,1,1023
+Michael Arias,1,0,1,1023
+Michael Barnett,1,0,1,1023
+Michael Barrett,1,0,1,1023
+Michael Blieden,1,0,1,1023
+Michael Bonfiglio,1,0,1,1023
+Michael Buster,1,0,1,1023
+Michael Carney,1,0,1,1023
+Michael Civille,1,0,1,1023
+Michael Cristofer,1,0,1,1023
+Michael Cumming,0,1,1,1023
+Michael Curtiz,1,0,1,1023
+Michael Del Monte,1,0,1,1023
+Michael Doneger,1,0,1,1023
+Michael Duggan,1,0,1,1023
+Michael Epstein,1,0,1,1023
+Michael Fahey,1,0,1,1023
+Michael Feifer,1,0,1,1023
+Michael G. Kehoe,1,0,1,1023
+Michael Gallagher,1,0,1,1023
+Michael Govier,1,0,1,1023
+Michael Harte,1,0,1,1023
+Michael Jai White,1,0,1,1023
+Michael James Regan,1,0,1,1023
+Michael John Warren,1,0,1,1023
+Michael Jones,1,0,1,1023
+Michael Kampa,1,0,1,1023
+Michael Kennedy,1,0,1,1023
+Michael Larnell,1,0,1,1023
+Michael Lennox,1,0,1,1023
+Michael Lockshin,1,0,1,1023
+Michael M. Scott,1,0,1,1023
+Michael Margolis,1,0,1,1023
+Michael Martin,1,0,1,1023
+Michael Mason,1,0,1,1023
+Michael Mayer,1,0,1,1023
+Michael Mazzola,1,0,1,1023
+Michael McNamara,1,0,1,1023
+Michael Paul Stephenson,1,0,1,1023
+Michael Petroni,1,0,1,1023
+Michael Pitiot,1,0,1,1023
+Michael Polish,1,0,1,1023
+Michael Pressman,1,0,1,1023
+Michael Radford,1,0,1,1023
+Michael Ritchie,1,0,1,1023
+Michael Roberts,1,0,1,1023
+Michael Rymer,1,0,1,1023
+Michael Samuels,0,1,1,1023
+Michael Schmitt,1,0,1,1023
+Michael Seater,1,0,1,1023
+Michael Socha,1,0,1,1023
+Michael Spierig,1,0,1,1023
+Michael Steed,1,0,1,1023
+Michael Steiner,1,0,1,1023
+Michael Thelin,1,0,1,1023
+Michael Tolajian,1,0,1,1023
+Michael Ware,1,0,1,1023
+Michael Wech,1,0,1,1023
+Michael Whitton,1,0,1,1023
+Michael Winnick,1,0,1,1023
+Michał Tylka,1,0,1,1023
+Michel Gondry,1,0,1,1023
+Michel Hazanavicius,1,0,1,1023
+Michel Tikhomiroff,0,1,1,1023
+Michelle Bello,1,0,1,1023
+Michelle Caputo,1,0,1,1023
+Michelle Esrick,1,0,1,1023
+Michelle Johnston,1,0,1,1023
+Michelle MacLaren,1,0,1,1023
+Michihito Fujii,1,0,1,1023
+Mick Grogan,0,1,1,1023
+Mickey Fonseca,1,0,1,1023
+Mickey Liddell,1,0,1,1023
+Midhun Manuel Thomas,1,0,1,1023
+Miguel Alexandre,1,0,1,1023
+Miguel Cohan,1,0,1,1023
+Miguel Conde,0,1,1,1023
+Miguel Ángel Lamata,1,0,1,1023
+Miguel Ángel Vivas,1,0,1,1023
+Mijke de Jong,1,0,1,1023
+Mika Kaurismäki,1,0,1,1023
+Mikael Håfström,1,0,1,1023
+Mike Disa,1,0,1,1023
+Mike Diva,1,0,1,1023
+Mike Doyle,1,0,1,1023
+Mike Elliott,1,0,1,1023
+Mike Ezuruonye,1,0,1,1023
+Mike Fetterly,1,0,1,1023
+Mike Fleiss,1,0,1,1023
+Mike Gabriel,1,0,1,1023
+Mike Hodges,1,0,1,1023
+Mike Judge,1,0,1,1023
+Mike McCoy,1,0,1,1023
+Mike Mills,1,0,1,1023
+Mike Myhre,1,0,1,1023
+Mike Nicoll,1,0,1,1023
+Mike Rianda,1,0,1,1023
+Mike Rohl,1,0,1,1023
+Mike Rossiter,1,0,1,1023
+Mike Wiluan,1,0,1,1023
+Milind Dhaimade,1,0,1,1023
+Milind Rau,1,0,1,1023
+Milla Harrison-Hansley,1,0,1,1023
+Milton Horowitz,1,0,1,1023
+Milton Kremer,1,0,1,1023
+Mimi Leder,1,0,1,1023
+Mina Shum,1,0,1,1023
+Mir Mukarram Hossain,1,0,1,1023
+Mir-Jean Bou Chaaya,1,0,1,1023
+Miranda de Pencier,1,0,1,1023
+Miriam Chandy Menacherry,1,0,1,1023
+Mitch Dickman,1,0,1,1023
+Mitch Gould,1,0,1,1023
+Mitzi Vanessa Arreola,1,0,1,1023
+Moataz El Tony,1,0,1,1023
+Mohamed Khan,1,0,1,1023
+Mohamed Mostafa,1,0,1,1023
+Mohamed Yassin,1,0,1,1023
+Mohamed al Salman,0,1,1,1023
+Mohammad Adel,1,0,1,1023
+Mohammad Irfan Ramly,1,0,1,1023
+Mohammed Alhmly,1,0,1,1023
+Mohammed El-Tahawy,1,0,1,1023
+Mohammed Hussain,1,0,1,1023
+Mohammed Saeed Harib,1,0,1,1023
+Mohd Khairul Azri Bin Md Noor,1,0,1,1023
+Mohsin Ali,1,0,1,1023
+Moinak Biswas,1,0,1,1023
+Mona Achache,1,0,1,1023
+Monica Floyd,1,0,1,1023
+Monika Mitchell,1,0,1,1023
+Monique Gardenberg,1,0,1,1023
+Monière,1,0,1,1023
+Monty Tiwa,1,0,1,1023
+Morgan Ingari,1,0,1,1023
+Morgan Matthews,1,0,1,1023
+Morgan Pehme,1,0,1,1023
+Mostafa Abu Seif,1,0,1,1023
+Mostofa Sarwar Farooki,1,0,1,1023
+Moto Sakakibara,1,0,1,1023
+Motonori Sakakibara,1,0,1,1023
+Moyoung Jin,0,1,1,1023
+Mozez Singh,1,0,1,1023
+Mrighdeep Singh Lamba,1,0,1,1023
+Mu Chu,1,0,1,1023
+Muh Chen,1,0,1,1023
+Muhammad Ali,1,0,1,1023
+Muhammad Fadl,1,0,1,1023
+Mukesh Vohra,1,0,1,1023
+Munish Bhardwaj,1,0,1,1023
+Murat Kepez,1,0,1,1023
+Musing Derrick,1,0,1,1023
+Musthafa,1,0,1,1023
+Muzi Mthembu,1,0,1,1023
+Myles Kane,1,0,1,1023
+Myriam Aziza,1,0,1,1023
+Myriam Fares,1,0,1,1023
+Måns Herngren,1,0,1,1023
+Müfit Can Saçıntı,1,0,1,1023
+N. Chandra,1,0,1,1023
+N.D. Wilson,1,0,1,1023
+Na Hyeon,1,0,1,1023
+Nabil Ayouch,1,0,1,1023
+Nacho G. Velilla,1,0,1,1023
+Nadine Ibrahim,1,0,1,1023
+Nag Ashwin,0,1,1,1023
+Nakul Singh Sawhney,1,0,1,1023
+Nalan Kumarasamy,1,0,1,1023
+Nam Ron,1,0,1,1023
+Naman Nitin Mukesh,1,0,1,1023
+Namcito,1,0,1,1023
+Nana Ekvtimishvili,1,0,1,1023
+Nancy Florence Savard,1,0,1,1023
+Nancy Meyers,1,0,1,1023
+Nancy Schwartzman,1,0,1,1023
+Nandita Das,1,0,1,1023
+Nanette Burstein,1,0,1,1023
+Nanfu Wang,1,0,1,1023
+Naoto Amazutsumi,1,0,1,1023
+Narendra Nath,1,0,1,1023
+Naresh Saigal,1,0,1,1023
+Naseef Yusuf Izuddin,1,0,1,1023
+Natalia Garagiola,1,0,1,1023
+Natalia Valdebenito,1,0,1,1023
+Natalie Portman,1,0,1,1023
+Natasha Lyonne,1,0,1,1023
+Nathan Greno,1,0,1,1023
+Nathan Ives,1,0,1,1023
+Nathan Landeg,1,0,1,1023
+Nathan Morlando,1,0,1,1023
+Nathan Wiley,1,0,1,1023
+Nathanael Wiseman,1,0,1,1023
+Nathaniel Warsh,1,0,1,1023
+Nattawut Poonpiriya,1,0,1,1023
+Navdeep Singh,1,0,1,1023
+Navinder Pal Singh,1,0,1,1023
+Navjot Gulati,1,0,1,1023
+Navneet Behal,1,0,1,1023
+Navot Papushado,1,0,1,1023
+Naya Anindita,1,0,1,1023
+Neeraj Ghaywan,1,0,1,1023
+Neeraj Udhwani,1,0,1,1023
+Neeraj Vora,1,0,1,1023
+Neil Armfield,1,0,1,1023
+Neil LaBute,1,0,1,1023
+Neil Rawles,1,0,1,1023
+Neil Triffett,1,0,1,1023
+Nekfeu,1,0,1,1023
+Neri Parenti,1,0,1,1023
+Neslihan Yesilyurt,0,1,1,1023
+Neville Shah,1,0,1,1023
+Ng Ka-Leung,1,0,1,1023
+Nguyen Thanh Tung,1,0,1,1023
+Niall Johnson,1,0,1,1023
+Nibal Arakji,1,0,1,1023
+Nic Mathieu,1,0,1,1023
+Nicanor Loreti,1,0,1,1023
+Nicholas Hytner,1,0,1,1023
+Nicholas McCarthy,1,0,1,1023
+Nicholas Ray,1,0,1,1023
+Nicholas Stoller,1,0,1,1023
+Nicholas Winter,1,0,1,1023
+Nicholas Zeig-Owens,1,0,1,1023
+Nicholas de Pencier,1,0,1,1023
+Nicholaus Goossen,1,0,1,1023
+Nick Cassavetes,1,0,1,1023
+Nick Davis,1,0,1,1023
+Nick Gomez,1,0,1,1023
+Nick Mead,1,0,1,1023
+Nick Moore,1,0,1,1023
+Nick Rowland,1,0,1,1023
+Nick Simon,1,0,1,1023
+Nicky Slimting Walker,1,0,1,1023
+Nicol Paone,1,0,1,1023
+Nicolas Brossette,1,0,1,1023
+Nicolas Cotto,1,0,1,1023
+Nicolas Lopez,0,1,1,1023
+Nicolas Winding Refn,1,0,1,1023
+Nicole Conn,1,0,1,1023
+Nicole Holofcener,1,0,1,1023
+Nicolás Silbert,1,0,1,1023
+Nidhi Sharma,1,0,1,1023
+Niels Arden Oplev,1,0,1,1023
+Nik Amir Mustapha,1,0,1,1023
+Nikhil Nagesh Bhat,1,0,1,1023
+Nikhil Pherwani,1,0,1,1023
+Niki Caro,1,0,1,1023
+Nikkhil Advani,1,0,1,1023
+Nils Tavernier,1,0,1,1023
+Nima Nourizadeh,1,0,1,1023
+Nimród Antal,1,0,1,1023
+Nina Paley,1,0,1,1023
+Nina Wels,1,0,1,1023
+Nirpal Bhogal,1,0,1,1023
+Nishanth Ravindaran,1,0,1,1023
+Nisheeta Keni,1,0,1,1023
+Nishil Sheth,1,0,1,1023
+Nizar Shafi,0,1,1,1023
+Noah Moskin,1,0,1,1023
+Nobuyuki Takeuchi,1,0,1,1023
+Noel Dockstader,1,0,1,1023
+Nonzee Nimibutr,1,0,1,1023
+Noor Imran Mithu,1,0,1,1023
+Nopparoj Chotmunkongsit,0,1,1,1023
+Nora Ephron,1,0,1,1023
+Nora Fingscheidt,1,0,1,1023
+Nora Twomey,1,0,1,1023
+Norberto López Amado,1,0,1,1023
+Norihisa Hiranuma,1,0,1,1023
+Norm Hiscock,0,1,1,1023
+Norton Virgien,1,0,1,1023
+Nottapon Boonprakob,1,0,1,1023
+Noushad,1,0,1,1023
+Noviandra Santosa,1,0,1,1023
+Noé González,1,0,1,1023
+Noël Wells,1,0,1,1023
+Nuel Naval,1,0,1,1023
+Nuhash Humayun,1,0,1,1023
+Numa Perrier,1,0,1,1023
+Nzingha Stewart,1,0,1,1023
+Néstor Sánchez Sotelo,1,0,1,1023
+Obaid Alhmoudi,1,0,1,1023
+Oded Raz,1,0,1,1023
+Odunlade Adekola,1,0,1,1023
+Ofir Raul Graizer,1,0,1,1023
+Okey Oku,1,0,1,1023
+Ola Flyum,1,0,1,1023
+Olaf de Fleur,1,0,1,1023
+Olav Njaastad,1,0,1,1023
+Ole Bornedal,1,0,1,1023
+Oleg Trofim,1,0,1,1023
+Oliver Blackburn,1,0,1,1023
+Oliver Bokelberg,1,0,1,1023
+Oliver Daly,1,0,1,1023
+Oliver Frampton,1,0,1,1023
+Oliver Kienle,1,0,1,1023
+Oliver Schmitz,1,0,1,1023
+Olivia Milch,1,0,1,1023
+Olivia Newman,1,0,1,1023
+Olivier Abbou,1,0,1,1023
+Olivier Afonso,1,0,1,1023
+Olivier Jean-Marie,0,1,1,1023
+Olivier Loustau,1,0,1,1023
+Olivier Nakache,1,0,1,1023
+Olivier Roland,1,0,1,1023
+Olly Reid,1,0,1,1023
+Omung Kumar,1,0,1,1023
+One9,1,0,1,1023
+Onur Bilgetay,1,0,1,1023
+Onur Tukel,1,0,1,1023
+Onur Ünlü,0,1,1,1023
+Oren Peli,1,0,1,1023
+Oren Uziel,1,0,1,1023
+Orson Welles,1,0,1,1023
+Oscar Micheaux,0,1,1,1023
+Oskar Santos,1,0,1,1023
+Osman Ali,1,0,1,1023
+Ossama Abu El Atta,1,0,1,1023
+Otilia Portillo Padua,1,0,1,1023
+Otoja Abit,1,0,1,1023
+Ousmane Ly,0,1,1,1023
+Owen Egerton,1,0,1,1023
+Owen Trevor,1,0,1,1023
+Owll Mina,1,0,1,1023
+Oyefunke Fayoyin,1,0,1,1023
+P.K. Baaburaaj,1,0,1,1023
+P.T. Kunju Muhammad,1,0,1,1023
+Pa. Ranjith,1,0,1,1023
+Paakhi Tyrewala,1,0,1,1023
+Pablo Agüero,1,0,1,1023
+Pablo Aulita,1,0,1,1023
+Pablo Azorín Williams,1,0,1,1023
+Pablo D'Alo Abba,1,0,1,1023
+Pablo Faro,1,0,1,1023
+Pablo Giorgelli,1,0,1,1023
+Pablo Lejarreta,1,0,1,1023
+Pablo Martin Farina,1,0,1,1023
+Pablo Parés,1,0,1,1023
+Pablo Stoll,1,0,1,1023
+Paco Aguilar,1,0,1,1023
+Paco Arango,1,0,1,1023
+Paco Cabezas,1,0,1,1023
+Padraic McKinley,0,1,1,1023
+Padraig Reynolds,1,0,1,1023
+Page Hurwitz,1,0,1,1023
+Pailin Wedel,1,0,1,1023
+Pali Yahya,0,1,1,1023
+Pamela Romanowsky,1,0,1,1023
+Pan Nalin,1,0,1,1023
+Pandu Adjisurya,1,0,1,1023
+Pantham Thongsang,0,1,1,1023
+Paolo Strippoli,1,0,1,1023
+Param Gill,1,0,1,1023
+Paresh Mokashi,1,0,1,1023
+Paritosh Painter,1,0,1,1023
+Park In-je,1,0,1,1023
+Park Joon-hwa,0,1,1,1023
+Parker Phillips,1,0,1,1023
+Partha Chakraborty,1,0,1,1023
+Parthiban,1,0,1,1023
+Partho Ghosh,1,0,1,1023
+Partho Mitra,1,0,1,1023
+Partho Sen-Gupta,1,0,1,1023
+Parveen Kumar,1,0,1,1023
+Pascal Atuma,1,0,1,1023
+Pascal Blanchard,1,0,1,1023
+Pascale Lamche,1,0,1,1023
+Pass Patthanakumjon,0,1,1,1023
+Pat Healy,1,0,1,1023
+Patrice Laliberté,1,0,1,1023
+Patricia Ferreira,1,0,1,1023
+Patricia Tourancheau,1,0,1,1023
+Patrick Durham,1,0,1,1023
+Patrick Graham,0,1,1,1023
+Patrick Leung,1,0,1,1023
+Patrick Osborne,1,0,1,1023
+Patrick Tatopoulos,1,0,1,1023
+Patrik Forsberg,1,0,1,1023
+Patrik Syversen,1,0,1,1023
+Paul Berczeller,1,0,1,1023
+Paul Brizzi,1,0,1,1023
+Paul Dano,1,0,1,1023
+Paul Demeyer,1,0,1,1023
+Paul Feig,1,0,1,1023
+Paul G. Volk,1,0,1,1023
+Paul Katis,1,0,1,1023
+Paul Krüger,1,0,1,1023
+Paul M. Green,1,0,1,1023
+Paul Miller,1,0,1,1023
+Paul Munger,1,0,1,1023
+Paul Raschid,1,0,1,1023
+Paul Reubens,1,0,1,1023
+Paul Schrader,1,0,1,1023
+Paul Serafini,1,0,1,1023
+Paul Shoulberg,1,0,1,1023
+Paul Spurrier,1,0,1,1023
+Paul Tanter,1,0,1,1023
+Paul Taublieb,1,0,1,1023
+Paul Urkijo Alijo,1,0,1,1023
+Paula Apsell,1,0,1,1023
+Paulo Oriol,1,0,1,1023
+Pavel Kostomarov,0,1,1,1023
+Pavel Parkhomenko,1,0,1,1023
+Pavitra Chalam,1,0,1,1023
+Pawan K Shrivastava,1,0,1,1023
+Pawan Kripalani,1,0,1,1023
+Pawan Kumar,1,0,1,1023
+Paween Purijitpanya,1,0,1,1023
+Paween Purikitpanya,1,0,1,1023
+Pedring A. Lopez,1,0,1,1023
+Pedro Antonio,1,0,1,1023
+Pedro Coutinho,1,0,1,1023
+Pedro Flores Maldonado,1,0,1,1023
+Pedro Kos,1,0,1,1023
+Pedro Waddington,0,1,1,1023
+Pedro de Echave García,1,0,1,1023
+Peggy Holmes,1,0,1,1023
+Pepe Bojórquez,1,0,1,1023
+Pepe Mora,0,1,1,1023
+Perci Intalan,1,0,1,1023
+Perry Lang,1,0,1,1023
+Pete Jacobs,1,0,1,1023
+Peter Billingsley,1,0,1,1023
+Peter DeLuise,1,0,1,1023
+Peter Facinelli,1,0,1,1023
+Peter Fison,1,0,1,1023
+Peter Foott,1,0,1,1023
+Peter Galison,1,0,1,1023
+Peter Hewitt,1,0,1,1023
+Peter Ho,0,1,1,1023
+Peter Howitt,1,0,1,1023
+Peter Lord,1,0,1,1023
+Peter McDonnell,0,1,1,1023
+Peter Middleton,1,0,1,1023
+Peter Mimi,1,0,1,1023
+Peter Mortimer,1,0,1,1023
+Peter Nicks,1,0,1,1023
+Peter Pardini,1,0,1,1023
+Peter Ramsey,1,0,1,1023
+Peter Sattler,1,0,1,1023
+Peter Sollett,1,0,1,1023
+Peter Spierig,1,0,1,1023
+Peter Svatek,1,0,1,1023
+Peter Thorwarth,1,0,1,1023
+Peter Tsi,1,0,1,1023
+Peter Webber,1,0,1,1023
+Peter Winther,1,0,1,1023
+Peter Yost,1,0,1,1023
+Phanindra Narsetti,1,0,1,1023
+Phil Alden Robinson,1,0,1,1023
+Phil Burgers,1,0,1,1023
+Phil Joanou,1,0,1,1023
+Phil Johnston,1,0,1,1023
+Phil Lord,1,0,1,1023
+Phil Morrison,1,0,1,1023
+Phil Nibbelink,1,0,1,1023
+Phil Roman,1,0,1,1023
+Phil Sgriccia,0,1,1,1023
+Philip Barantini,1,0,1,1023
+Philip Einstein Lipski,1,0,1,1023
+Philip G. Atwell,1,0,1,1023
+Philip Marlatt,1,0,1,1023
+Philip Yung,1,0,1,1023
+Philipp Eichholtz,1,0,1,1023
+Philippa Lowthorpe,0,1,1,1023
+Philippe Falardeau,1,0,1,1023
+Phillip Youmans,1,0,1,1023
+Phuwanit Pholdee,1,0,1,1023
+Phyllida Lloyd,1,0,1,1023
+Pia Sukanya,1,0,1,1023
+Picky Talarico,0,1,1,1023
+Pierfrancesco Diliberto,1,0,1,1023
+Pierre Coré,1,0,1,1023
+Pierre Deschamps,1,0,1,1023
+Pierre Greco,1,0,1,1023
+Pieter Kuijpers,1,0,1,1023
+Pieter-Jan De Pue,1,0,1,1023
+Pietro Scappini,1,0,1,1023
+Pippa Ehrlich,1,0,1,1023
+Piti Jaturaphat,1,0,1,1023
+Pooja Bhatt,1,0,1,1023
+Prabhakaran,1,0,1,1023
+Prabhu Deva,1,0,1,1023
+Prabhuraj,1,0,1,1023
+Pradeep Verma,1,0,1,1023
+Pradip Kurbah,1,0,1,1023
+Prakash Balwant Saini,1,0,1,1023
+Prakash Kunte,1,0,1,1023
+Pramod Pawar,1,0,1,1023
+Pranav Singh,1,0,1,1023
+Prasanth Varma,1,0,1,1023
+Prashant Nair,1,0,1,1023
+Prasobh Vijayan,1,0,1,1023
+Prateek Vats,1,0,1,1023
+Praveen Kandregula,1,0,1,1023
+Praveen Nischol,1,0,1,1023
+Prawal Raman,1,0,1,1023
+Prem Soni,1,0,1,1023
+Prentice Penny,1,0,1,1023
+Preston A. Whitmore II,1,0,1,1023
+Prime Cruz,1,0,1,1023
+Pulkit,1,0,1,1023
+Puneet Khanna,1,0,1,1023
+Puneet Sira,1,0,1,1023
+Puri Jagannadh,1,0,1,1023
+QLF,1,0,1,1023
+Quek Shio-chuan,0,1,1,1023
+Quinn Kanaly,1,0,1,1023
+Quinn Lasher,1,0,1,1023
+Quoc Bao Tran,1,0,1,1023
+R. Balki,1,0,1,1023
+R. Kannan,1,0,1,1023
+R.J. Daniel Hanna,1,0,1,1023
+Raaghav Dar,1,0,1,1023
+Raam Reddy,1,0,1,1023
+Rachel Bell,0,1,1,1023
+Rachel Griffiths,1,0,1,1023
+Rachel Lears,1,0,1,1023
+Rachel Mason,1,0,1,1023
+Rachel Talalay,1,0,1,1023
+Rachit Kusonkoonsiri,0,1,1,1023
+Radha Blank,1,0,1,1023
+Radhika Rao,1,0,1,1023
+Radhu Karmakar,1,0,1,1023
+Rae Red,1,0,1,1023
+Rahat Kazmi,1,0,1,1023
+Rahat Rahman,1,0,1,1023
+Rahul Dholakia,1,0,1,1023
+Rahul Ravindran,1,0,1,1023
+Rahul Rawail,1,0,1,1023
+Rai Yuvraj Bains,1,0,1,1023
+Raj Amit Kumar,1,0,1,1023
+Raj B. Shetty,1,0,1,1023
+Raj Babu,1,0,1,1023
+Raj Kanwar,1,0,1,1023
+Raj Kaushal,1,0,1,1023
+Raj Khosla,1,0,1,1023
+Raj Mehta,1,0,1,1023
+Raj N. Sippy,1,0,1,1023
+Raj Nidimoru,1,0,1,1023
+Raj R,1,0,1,1023
+Raja Chanda,1,0,1,1023
+Raja Menon,1,0,1,1023
+Raja Sen,1,0,1,1023
+Rajan Madhav,1,0,1,1023
+Rajeev Chaudhari,1,0,1,1023
+Rajeev Patil,1,0,1,1023
+Rajesh Ganguly,1,0,1,1023
+Rajesh Mapuskar,1,0,1,1023
+Rajesh Touchriver,1,0,1,1023
+Rajshree Ojha,1,0,1,1023
+Rajveer Singh Maan,1,0,1,1023
+Rakesh Mehta,1,0,1,1023
+Rakesh Ranjan Kumar,1,0,1,1023
+Rakshith Thirthahalli,1,0,1,1023
+Ralph Macchio,1,0,1,1023
+Ram,1,0,1,1023
+Raman Kumar,1,0,1,1023
+Ramesh Sippy,1,0,1,1023
+Ramesh Talwar,1,0,1,1023
+Ramez Silyan,1,0,1,1023
+Rami Hachache,1,0,1,1023
+Ramin Bahrani,1,0,1,1023
+Ramiro Martínez,1,0,1,1023
+Ramon Térmens,1,0,1,1023
+Ramzy Bedia,1,0,1,1023
+Ramón Salazar,1,0,1,1023
+Rana Eid,1,0,1,1023
+Rana Ranbir,1,0,1,1023
+Randa Chahal Sabbag,1,0,1,1023
+Ranjit Jeyakodi,1,0,1,1023
+Ranjit Tiwari,1,0,1,1023
+Raoul Peck,1,0,1,1023
+Raphael Erichsen,1,0,1,1023
+Rarecho,1,0,1,1023
+Ravi Babu,1,0,1,1023
+Ravi Jadhav,1,0,1,1023
+Ravi Udyawar,1,0,1,1023
+Ravikanth Perepu,1,0,1,1023
+Ravishankar Venkateswaran,1,0,1,1023
+Ray Jiang,1,0,1,1023
+Rayka Zehtabchi,1,0,1,1023
+Raymie Muzquiz,1,0,1,1023
+Raymond McGrath,1,0,1,1023
+Raymond Wood,1,0,1,1023
+Raz Degan,1,0,1,1023
+Raúl Arévalo,1,0,1,1023
+Raúl Campos Delgado,1,0,1,1023
+Rebecca Addelman,1,0,1,1023
+Rebecca Chaiklin,0,1,1,1023
+Rebecca Harrell Tickell,1,0,1,1023
+Rebecca Harrison,1,0,1,1023
+Rebecca Johnson,1,0,1,1023
+Reem Kherici,1,0,1,1023
+Regina Welker,1,0,1,1023
+Reijer Zwaan,1,0,1,1023
+Reiner Holzemer,1,0,1,1023
+Reinhard Klooss,1,0,1,1023
+Remi Weekes,1,0,1,1023
+Remy Kohli,1,0,1,1023
+Renata Terra,1,0,1,1023
+Renato De Maria,1,0,1,1023
+Rene Bueno,1,0,1,1023
+Rene Liu,1,0,1,1023
+Renuka Shahane,1,0,1,1023
+René Pérez Joglar,1,0,1,1023
+Rethabile Ramaphakela,1,0,1,1023
+Reuben Atlas,1,0,1,1023
+Rhiannon Bannenberg,1,0,1,1023
+Ricardo Maldonado,1,0,1,1023
+Ricardo Trogi,1,0,1,1023
+Ricardo de Montreuil,1,0,1,1023
+Riccardo Milani,1,0,1,1023
+Riccardo Pilizzeri,1,0,1,1023
+Rich Moore,1,0,1,1023
+Rich Ragsdale,1,0,1,1023
+Rich Schlansker,0,1,1,1023
+Richard Arellano,0,1,1,1023
+Richard Attenborough,1,0,1,1023
+Richard Bates Jr.,1,0,1,1023
+Richard Brooks,1,0,1,1023
+Richard Claus,1,0,1,1023
+Richard Correll,1,0,1,1023
+Richard Curtis,1,0,1,1023
+Richard Donner,1,0,1,1023
+Richard E. Norman,0,1,1,1023
+Richard Finn,1,0,1,1023
+Richard Gabai,1,0,1,1023
+Richard Greenberg,1,0,1,1023
+Richard J Montoya,1,0,1,1023
+Richard Kelly,1,0,1,1023
+Richard Ladkani,1,0,1,1023
+Richard Laxton,1,0,1,1023
+Richard Linklater,1,0,1,1023
+Richard Loncraine,1,0,1,1023
+Richard Maurice,0,1,1,1023
+Richard Mears,1,0,1,1023
+Richard Michaels,1,0,1,1023
+Richard Miron,1,0,1,1023
+Richard Phelan,1,0,1,1023
+Richard Sears,1,0,1,1023
+Richard Shepard,1,0,1,1023
+Richard da Costa,1,0,1,1023
+Richard van't Riet,1,0,1,1023
+Richie Smyth,1,0,1,1023
+Rick Benattar,1,0,1,1023
+Rick Morales,1,0,1,1023
+Ricky Staub,1,0,1,1023
+Rik Reinholdtsen,1,0,1,1023
+Rikhil Bahadur,1,0,1,1023
+Riki Lindhome,1,0,1,1023
+Rima Das,1,0,1,1023
+Rindala Kodeih,1,0,1,1023
+Rita Coburn Whack,1,0,1,1023
+Ritesh Batra,1,0,1,1023
+Ritu Sarin,1,0,1,1023
+Rizki Balki,1,0,1,1023
+Rob Burnett,1,0,1,1023
+Rob Epstein,1,0,1,1023
+Rob LaDuca,1,0,1,1023
+Rob McKittrick,1,0,1,1023
+Rob Meyer,1,0,1,1023
+Rob Silvestri,1,0,1,1023
+Rob Smat,1,0,1,1023
+Rob W. King,1,0,1,1023
+Rob Zombie,1,0,1,1023
+Robb Dipple,1,0,1,1023
+Robbie Countryman,1,0,1,1023
+Robbie Grewal,1,0,1,1023
+Robert Adetuyi,1,0,1,1023
+Robert Aldrich,1,0,1,1023
+Robert Bahar,1,0,1,1023
+Robert Berlinger,1,0,1,1023
+Robert C. Ramirez,1,0,1,1023
+Robert Cannan,1,0,1,1023
+Robert Clouse,1,0,1,1023
+Robert Cullen,1,0,1,1023
+Robert Eagar,1,0,1,1023
+Robert Eggers,1,0,1,1023
+Robert Kouba,1,0,1,1023
+Robert Krantz,1,0,1,1023
+Robert Markowitz,1,0,1,1023
+Robert McCallum,1,0,1,1023
+Robert McCullough Jr.,1,0,1,1023
+Robert Moresco,1,0,1,1023
+Robert Nixon,1,0,1,1023
+Robert Osman,1,0,1,1023
+Robert Peters,1,0,1,1023
+Robert Pulcini,1,0,1,1023
+Robert Radler,1,0,1,1023
+Robert Schwentke,1,0,1,1023
+Robert Smigel,1,0,1,1023
+Robert Tate,1,0,1,1023
+Robert Townsend,1,0,1,1023
+Roberta Grossman,1,0,1,1023
+Roberto De Feo,1,0,1,1023
+Roberto Girault Facha,1,0,1,1023
+Roberto Santucci,1,0,1,1023
+Robi Michael,1,0,1,1023
+Robin Aubert,1,0,1,1023
+Robin Bissell,1,0,1,1023
+Robiul Alam Robi,1,0,1,1023
+Robyn Butler,1,0,1,1023
+Rocco Ricciardulli,1,0,1,1023
+Rod Cabatana Marmol,1,0,1,1023
+Rod Daniel,1,0,1,1023
+Rod Lurie,1,0,1,1023
+Rodney Rothman,1,0,1,1023
+Rodolphe Guenoden,1,0,1,1023
+Rodrigo Eba,1,0,1,1023
+Rodrigo Guardiola,1,0,1,1023
+Rodrigo Reyes,1,0,1,1023
+Rodrigo Salomón,1,0,1,1023
+Rodrigo Toro,1,0,1,1023
+Rodrigo Triana,1,0,1,1023
+Roel Reiné,1,0,1,1023
+Roger Christian,1,0,1,1023
+Roger Graef,1,0,1,1023
+Roger Gual,1,0,1,1023
+Roger Russell,1,0,1,1023
+Roger Spottiswoode,1,0,1,1023
+Roger Young,1,0,1,1023
+Rohan Sippy,1,0,1,1023
+Rohena Gera,1,0,1,1023
+Rohit Mittal,1,0,1,1023
+Rolfe Kanefsky,1,0,1,1023
+Roly Santos,1,0,1,1023
+Romain Gavras,1,0,1,1023
+Roman Atwood,1,0,1,1023
+Roman Coppola,1,0,1,1023
+Roman Gackowski,1,0,1,1023
+Roman Polanski,1,0,1,1023
+Roman Polański,1,0,1,1023
+Roman White,1,0,1,1023
+Ron Clements,1,0,1,1023
+Ron Krauss,1,0,1,1023
+Ron Underwood,1,0,1,1023
+Rosa Márquez,1,0,1,1023
+Ross Adam,1,0,1,1023
+Ross Hockrow,1,0,1,1023
+Ross R. Shuman,1,0,1,1023
+Ross Venokur,1,0,1,1023
+Rowan Athale,1,0,1,1023
+Roxanne Benjamin,1,0,1,1023
+Roy Allen Smith,1,0,1,1023
+Roy Boulting,1,0,1,1023
+Roy Burdine,1,0,1,1023
+Roy Campanella II,1,0,1,1023
+Roy Poortmans,1,0,1,1023
+Royale Watkins,0,1,1,1023
+Rucha Humnabadkar,1,0,1,1023
+Ruchi Narain,1,0,1,1023
+Rudge Campos,1,0,1,1023
+Rudradeep Bhattacharjee,1,0,1,1023
+Rupert Jones,1,0,1,1023
+Rush Sturges,1,0,1,1023
+Rushmore DeNooyer,1,0,1,1023
+Russell Crowe,1,0,1,1023
+Rusty Nixon,1,0,1,1023
+Ry Russo-Young,1,0,1,1023
+Ryan Crego,1,0,1,1023
+Ryan Fleck,1,0,1,1023
+Ryan Koo,1,0,1,1023
+Ryan Moody,1,0,1,1023
+Ryu Jung-woo,1,0,1,1023
+Ryuichi Hiroki,1,0,1,1023
+Ryuichi Yagi,1,0,1,1023
+Rémy Four,1,0,1,1023
+S. Shankar,1,0,1,1023
+S.A. Zaidi,1,0,1,1023
+Saandeep Patel,1,0,1,1023
+Saara Cantell,1,0,1,1023
+Sabaah Folayan,1,0,1,1023
+Sabal Singh Shekawat,1,0,1,1023
+Sabina Fedeli,1,0,1,1023
+Sabir Khan,1,0,1,1023
+Sabrina Rochelle Kalangie,1,0,1,1023
+Sabu Varghese,1,0,1,1023
+Sacha Gervasi,1,0,1,1023
+Sacha Wolff,1,0,1,1023
+Sachin Kamlakar Khot,1,0,1,1023
+Sachin Kundalkar,1,0,1,1023
+Sadeq Behbehani,1,0,1,1023
+Saeed Hamed,1,0,1,1023
+Safdar Rahman,1,0,1,1023
+Sagar Sarhadi,1,0,1,1023
+Saheed Arafath,1,0,1,1023
+Sai Paranjape,1,0,1,1023
+Saji Surendran,1,0,1,1023
+Sajid Khan,1,0,1,1023
+Saket Behl,1,0,1,1023
+Sakon Tiacharoen,0,1,1,1023
+Salim Akil,1,0,1,1023
+Salima Koroma,1,0,1,1023
+Sally Potter,1,0,1,1023
+Salmeen AlMurry Amer,1,0,1,1023
+Salvador Espinosa,1,0,1,1023
+"Sam ""Blitz"" Bazawule",1,0,1,1023
+Sam Cullman,1,0,1,1023
+Sam Fell,1,0,1,1023
+Sam Irvin,1,0,1,1023
+Sam Levinson,1,0,1,1023
+Sam Loh,1,0,1,1023
+Sam Macaroni,1,0,1,1023
+Sam O'Steen,1,0,1,1023
+Sam Patton,1,0,1,1023
+Sam Rega,1,0,1,1023
+Sam Taylor-Johnson,1,0,1,1023
+Sam Upton,1,0,1,1023
+Sam Voutas,1,0,1,1023
+Sam de Jong,1,0,1,1023
+Samar Khan,1,0,1,1023
+Samar Shaikh,1,0,1,1023
+Sameer Patil,1,0,1,1023
+Sameer Sharma,1,0,1,1023
+Samir Al Asfory,1,0,1,1023
+Samir Karnik,1,0,1,1023
+Samir Soni,1,0,1,1023
+Samit Basu,1,0,1,1023
+Samit Kakkad,1,0,1,1023
+Sammaria Sari Simanjuntak,1,0,1,1023
+Samu Fuentes,1,0,1,1023
+Samuel D. Pollard,1,0,1,1023
+Samuel Jouy,1,0,1,1023
+Samuel Olatunji,1,0,1,1023
+Sandeep Chatterjee,1,0,1,1023
+Sandeep Mohan,1,0,1,1023
+Sandeep Reddy Vanga,1,0,1,1023
+Sandi Tan,1,0,1,1023
+Sandra Restrepo,1,0,1,1023
+Sandy Chronopoulos,1,0,1,1023
+Sanjay Dayma,1,0,1,1023
+Sanjay Gupta,1,0,1,1023
+Sanjay Leela Bhansali,1,0,1,1023
+Sanjay Patel,1,0,1,1023
+Sanjay Soorkar,1,0,1,1023
+Sanjeev Gupta,1,0,1,1023
+Sanjib Dey,1,0,1,1023
+Sanjiv Jaiswal,1,0,1,1023
+Sankalp Reddy,0,1,1,1023
+Santhosh Viswanath,1,0,1,1023
+Santiago Alvarado Ilarri,1,0,1,1023
+Santiago Diaz,1,0,1,1023
+Santosh Manjrekar,1,0,1,1023
+Santram Varma,1,0,1,1023
+Santwana Bardoloi,1,0,1,1023
+Sara Dosa,1,0,1,1023
+Sarah Holt,1,0,1,1023
+Sarah Kruchowski,1,0,1,1023
+Sarah Moshman,1,0,1,1023
+Sarah Smith,1,0,1,1023
+Saravana Rajan,1,0,1,1023
+Saravana Rajendran,1,0,1,1023
+Sarawut Wichiensarn,0,1,1,1023
+Sarik Andreasyan,1,0,1,1023
+Saron Sakina,1,0,1,1023
+Sartaj Singh Pannu,1,0,1,1023
+Sarthak Dasgupta,1,0,1,1023
+Sathyan Anthikad,1,0,1,1023
+Satish Manwar,1,0,1,1023
+Saul Dibb,1,0,1,1023
+Saurabh Kabra,1,0,1,1023
+Saurabh Sinha,1,0,1,1023
+Saurav Palodhi,1,0,1,1023
+Saw Teong Hin,1,0,1,1023
+Scot Armstrong,1,0,1,1023
+Scot McFadyen,1,0,1,1023
+Scott Christian Sava,1,0,1,1023
+Scott Cooper,1,0,1,1023
+Scott Hussion,1,0,1,1023
+Scott Marshall Smith,1,0,1,1023
+Scott Martin,1,0,1,1023
+Scott McAboy,1,0,1,1023
+Scott Mosier,1,0,1,1023
+Scott Pleydell-Pearce,1,0,1,1023
+Scott Speer,1,0,1,1023
+Scott Spiegel,1,0,1,1023
+Scott Walker,1,0,1,1023
+Scott Waugh,1,0,1,1023
+Sean Anders,1,0,1,1023
+Sean Baker,1,0,1,1023
+Sean Foley,1,0,1,1023
+Sean Hanish,1,0,1,1023
+Sean Menard,1,0,1,1023
+Sean Olson,1,0,1,1023
+Sebastian DiNatale,1,0,1,1023
+Sebastian Gutierrez,1,0,1,1023
+Sebastian Jones,1,0,1,1023
+Sebastián Hofmann,1,0,1,1023
+Sedat Kirtan,1,0,1,1023
+Seema Pahwa,1,0,1,1023
+Seiji Mizushima,1,0,1,1023
+Selima Taibi,1,0,1,1023
+Selvamani Selvaraj,1,0,1,1023
+Selçuk Metin,1,0,1,1023
+Semi Chellas,1,0,1,1023
+Serdar Akar,0,1,1,1023
+Seren Yüce,0,1,1,1023
+Serge Ou,1,0,1,1023
+Sergei Bodrov,1,0,1,1023
+Sergio Barrejón,1,0,1,1023
+Sergio Goyri Jr.,1,0,1,1023
+Sergio Pablos,1,0,1,1023
+Seth Fuller,1,0,1,1023
+Seth Gordon,1,0,1,1023
+Seth Henrikson,1,0,1,1023
+Seth Rogen,1,0,1,1023
+Seung-uk Jo,0,1,1,1023
+Shaad Ali,1,0,1,1023
+Shadab Khan,1,0,1,1023
+Shadae Lamar Smith,1,0,1,1023
+Shadi Ali,1,0,1,1023
+Shady Ali,1,0,1,1023
+Shady Hanna,1,0,1,1023
+Shagufta Rafique,1,0,1,1023
+Shaina Allen,1,0,1,1023
+Shammi Kapoor,1,0,1,1023
+Shamyl Othman,1,0,1,1023
+Shamzu Zayba,1,0,1,1023
+Shan Hua,1,0,1,1023
+Shanavas K. Bavakutty,1,0,1,1023
+Shanawaz Nellikunnil,1,0,1,1023
+Shane Acker,1,0,1,1023
+Shanjey Kumar Perumal,1,0,1,1023
+Shanker Raman,1,0,1,1023
+Shantrelle P. Lewis,1,0,1,1023
+Sharan Koppisetty,1,0,1,1023
+Sharan Sharma,1,0,1,1023
+Shari Springer Berman,1,0,1,1023
+Sharmeen Obaid-Chinoy,1,0,1,1023
+Sharon Grimberg,0,1,1,1023
+Sharon Shattuck,1,0,1,1023
+Shashilal K. Nair,1,0,1,1023
+Shaul Schwarz,1,0,1,1023
+Shaun Mir,1,0,1,1023
+Shawn Arranha,1,0,1,1023
+Shawn Crahan,1,0,1,1023
+Shawn Rech,1,0,1,1023
+Shaz Bennett,1,0,1,1023
+Shazia Ali Khan,1,0,1,1023
+Shazia Javed,1,0,1,1023
+Sheena M. Joyce,1,0,1,1023
+Shekhar Kapur,1,0,1,1023
+Shelly Chopra Dhar,1,0,1,1023
+Shen Chi,0,1,1,1023
+Shen Leping,0,1,1,1023
+Sherif Ismail,1,0,1,1023
+Sherif Mandour,1,0,1,1023
+Shikha Makan,1,0,1,1023
+Shin-yeon Won,1,0,1,1023
+Shinji Takagi,1,0,1,1023
+Shivendra Singh Dungarpur,1,0,1,1023
+Shojiro Nishimi,1,0,1,1023
+Shonali Bose,1,0,1,1023
+Shoojit Sircar,1,0,1,1023
+Shravan Kumar,1,0,1,1023
+Shree Narayan Singh,1,0,1,1023
+Shreyas Talpade,1,0,1,1023
+Shrihari Sathe,1,0,1,1023
+Shubham Singh,1,0,1,1023
+Shuko Murase,1,0,1,1023
+Shunsuke Kariyama,1,0,1,1023
+Shweta Basu Prasad,1,0,1,1023
+Sian Heder,1,0,1,1023
+Sibusiso Khuzwayo,1,0,1,1023
+Siddique,1,0,1,1023
+Sidharta Tata,0,1,1,1023
+Sidharth Malhotra,1,0,1,1023
+Sigrid Andrea Bernardo,1,0,1,1023
+Simon Baker,1,0,1,1023
+Simon Curtis,1,0,1,1023
+Simon Frederick,0,1,1,1023
+Simon Gross,1,0,1,1023
+Simon Napier-Bell,1,0,1,1023
+Simon Rumley,1,0,1,1023
+Simon Savelyev,1,0,1,1023
+Simon Verhoeven,1,0,1,1023
+Simranjit Singh Hundal,1,0,1,1023
+Sinan Akkuş,1,0,1,1023
+Sita Likitvanichkul,1,0,1,1023
+Sittisiri Mongkolsiri,1,0,1,1023
+Siu-hung Chung,1,0,1,1023
+Sivaroj Kongsakul,0,1,1,1023
+Skye Borgman,1,0,1,1023
+Smriti Keshari,1,0,1,1023
+Sneha Taurani,1,0,1,1023
+So Yong Kim,1,0,1,1023
+Sofie Šustková,1,0,1,1023
+Sohail Khan,1,0,1,1023
+Sohail Tatari,1,0,1,1023
+Soham Shah,1,0,1,1023
+Songyos Sugmakanan,1,0,1,1023
+Sonia Dauger,1,0,1,1023
+Sonia Kennebeck,1,0,1,1023
+Sonia Lowman,1,0,1,1023
+Sonny Mallhi,1,0,1,1023
+Sonny Marler,1,0,1,1023
+Sooni Taraporevala,1,0,1,1023
+Sophia Nahli Allison,1,0,1,1023
+Sophie Robinson,1,0,1,1023
+Sophie Sartain,1,0,1,1023
+Sopon Sukdapisit,1,0,1,1023
+Sorin Dan Mihalcescu,1,0,1,1023
+Soukarya Ghosal,1,0,1,1023
+Soumitra Ranade,1,0,1,1023
+Spencer Williams,0,1,1,1023
+Sridhar Jetty,1,0,1,1023
+Srijit Mukherji,0,1,1,1023
+Srivinay Salian,1,0,1,1023
+Stacia Crawford,1,0,1,1023
+Stacy Title,1,0,1,1023
+Stanley Menino D'Costa,1,0,1,1023
+Stefan Aust,1,0,1,1023
+Stefan Brogren,0,1,1,1023
+Stefan Moore,1,0,1,1023
+Stefan Westerwelle,1,0,1,1023
+Stefano Lodovichi,0,1,1,1023
+Stefano Mordini,1,0,1,1023
+Stefano Sollima,1,0,1,1023
+Stefon Bristol,1,0,1,1023
+Stella Corradi,1,0,1,1023
+Stephan Rick,1,0,1,1023
+Stephanie Laing,1,0,1,1023
+Stephanie Soechtig,1,0,1,1023
+Stephanie Turner,1,0,1,1023
+Stephanie Zwane,1,0,1,1023
+Stephen Amezdroz,1,0,1,1023
+Stephen Chbosky,1,0,1,1023
+Stephen Cone,1,0,1,1023
+Stephen Donnelly,1,0,1,1023
+Stephen Gyllenhaal,1,0,1,1023
+Stephen Hopkins,1,0,1,1023
+Stephen Kijak,1,0,1,1023
+Stephen Murray,0,1,1,1023
+Stephen S. Campanelli,1,0,1,1023
+Steve Antin,1,0,1,1023
+Steve Barker,1,0,1,1023
+Steve Barron,1,0,1,1023
+Steve Bencich,1,0,1,1023
+Steve Boettcher,1,0,1,1023
+Steve Cheng,1,0,1,1023
+Steve Greenwood,0,1,1,1023
+Steve Hickner,1,0,1,1023
+Steve Loter,1,0,1,1023
+Steve McLean,1,0,1,1023
+Steve Pink,1,0,1,1023
+Steve Race,1,0,1,1023
+Steve Rash,1,0,1,1023
+Steve Rolston,1,0,1,1023
+Steve Saint Leger,1,0,1,1023
+Steven Fine,1,0,1,1023
+Steven Gomez,1,0,1,1023
+Steven Knight,1,0,1,1023
+Steven R. Monroe,1,0,1,1023
+Steven Rinella,1,0,1,1023
+Steven Tsuchida,1,0,1,1023
+Steven Yamamoto,1,0,1,1023
+Steven Zaillian,1,0,1,1023
+Stevie Wermers,1,0,1,1023
+Stig Bergqvist,1,0,1,1023
+Stijn Verlinde,1,0,1,1023
+Stinus Morell Vithner,1,0,1,1023
+Storm Saulter,1,0,1,1023
+Storm Theunissen,1,0,1,1023
+Stu Livingston,1,0,1,1023
+Stuart Baird,1,0,1,1023
+Stuart Heisler,1,0,1,1023
+Stuart Orme,0,1,1,1023
+Stuart Rosenberg,1,0,1,1023
+Stuart Sender,1,0,1,1023
+Stuart Stone,1,0,1,1023
+Stéphane Berla,1,0,1,1023
+Stéphane de Freitas,1,0,1,1023
+Su I-Hsuan,0,1,1,1023
+Subhash Kapoor,1,0,1,1023
+Sudabeh Mortezai,1,0,1,1023
+Sudha Kongara,0,1,1,1023
+Sudhanshu Saria,1,0,1,1023
+Sudhish Kamath,1,0,1,1023
+Sudip Bandyopadhyay,1,0,1,1023
+Sudipto Roy,1,0,1,1023
+Sue Ding,1,0,1,1023
+Sue Kim,1,0,1,1023
+Sujeeth,1,0,1,1023
+Sukhbir Singh,1,0,1,1023
+Sukum Maetawanitch,1,0,1,1023
+Suman Ghosh,1,0,1,1023
+Suman Mukhopadhyay,1,0,1,1023
+Sunao Katabuchi,1,0,1,1023
+Sung Do-jun,1,0,1,1023
+Sung-soo Kim,1,0,1,1023
+Sunil Kumar Agrawal,1,0,1,1023
+Sunil Soraya,1,0,1,1023
+Sunil Thakur,1,0,1,1023
+Sunkanmi Adebayo,1,0,1,1023
+Sunny Lau,0,1,1,1023
+Supavitra Babul,1,0,1,1023
+Suresh Pillai,1,0,1,1023
+Surya S.J.,1,0,1,1023
+Susan Glatzer,1,0,1,1023
+Susan Lacy,1,0,1,1023
+Susan Lambert,1,0,1,1023
+Susan Walter,1,0,1,1023
+Susannah Heath-Eves,1,0,1,1023
+Susanne Bier,1,0,1,1023
+Suseenthiran,1,0,1,1023
+Sushil Majumdar,1,0,1,1023
+Sushrut Jain,1,0,1,1023
+Suzanne Coote,1,0,1,1023
+Svati Chakravarty Bhatkal,1,0,1,1023
+Svetlana Cvetko,1,0,1,1023
+Swapna Waghmare Joshi,1,0,1,1023
+Syamsul Yusof,1,0,1,1023
+Sydney Freeland,1,0,1,1023
+Sydney Pollack,1,0,1,1023
+Sydney Sibilia,1,0,1,1023
+Syed Ahmad Afzal,1,0,1,1023
+Syed Ahmed Shawki,1,0,1,1023
+Syed Atif Ali,1,0,1,1023
+Syed Saleh Ahmed Sobhan,1,0,1,1023
+Sylvain Blais,1,0,1,1023
+Sylvain White,1,0,1,1023
+Sébastien Betbeder,1,0,1,1023
+Sırrı Süreyya Önder,1,0,1,1023
+TT The Artist,1,0,1,1023
+Tade Ogidan,1,0,1,1023
+Takanobu Mizuno,1,0,1,1023
+Takashi Doscher,1,0,1,1023
+Takashi Shimizu,1,0,1,1023
+Takashi Yamazaki,1,0,1,1023
+Takeru Nakajima,1,0,1,1023
+Takeshi Fukunaga,1,0,1,1023
+Takeshi Nozue,1,0,1,1023
+Taketoshi Sado,1,0,1,1023
+Taki Oldham,0,1,1,1023
+Takuma Sato,1,0,1,1023
+Takuya Igarashi,0,1,1,1023
+Takuya Inaba,1,0,1,1023
+Tamara Jenkins,1,0,1,1023
+Tamas Yvan Topolanszky,1,0,1,1023
+Tamer Bassiouni,1,0,1,1023
+Tamta Gabrichidze,1,0,1,1023
+Tan Bing,1,0,1,1023
+Tanawat Aiemjinda,1,0,1,1023
+Tanit Jitnukul,1,0,1,1023
+Tanuj Bhramar,1,0,1,1023
+Tanuj Chopra,1,0,1,1023
+Tanveer Khan,1,0,1,1023
+Tanvir Ahsan,1,0,1,1023
+Tanwarin Sukkhapisit,1,0,1,1023
+Taranveer Singh,1,0,1,1023
+Tarek Abdel Moaty,1,0,1,1023
+Tariq Alkazim,1,0,1,1023
+Tariq Khan,1,0,1,1023
+Taron Lexton,1,0,1,1023
+Tathagata Banerjee,1,0,1,1023
+Tatiana Villela,0,1,1,1023
+Tatsushi Omori,1,0,1,1023
+Taylor Hackford,1,0,1,1023
+Taylor Morden,1,0,1,1023
+Taylor Sheridan,1,0,1,1023
+Ted Braun,1,0,1,1023
+Ted Geoghegan,1,0,1,1023
+Teddy Chan,1,0,1,1023
+Teddy Lussi-Modeste,1,0,1,1023
+Tejas Prabha Vijay Deoskar,1,0,1,1023
+Tekin Girgin,1,0,1,1023
+Teng Huatao,1,0,1,1023
+Tenzing Sonam,1,0,1,1023
+Teo Konuralp,1,0,1,1023
+Terri Randall,1,0,1,1023
+Terrie Samundra,1,0,1,1023
+Terry Hughes,1,0,1,1023
+Terry Loane,1,0,1,1023
+Tetsuo Yajima,1,0,1,1023
+Thanabodee Uawithya,1,0,1,1023
+Tharun Bhascker,1,0,1,1023
+Tharun Bhascker Dhaassyam,0,1,1,1023
+Theo Davies,1,0,1,1023
+Theo Love,1,0,1,1023
+Theodore Melfi,1,0,1,1023
+Theodore Witcher,1,0,1,1023
+Thiagarajan Kumararaja,1,0,1,1023
+Thom Fitzgerald,1,0,1,1023
+Thom Zimny,1,0,1,1023
+Thomas Carter,1,0,1,1023
+Thomas Meadmore,1,0,1,1023
+Thomas Sorriaux,1,0,1,1023
+Thomas Stuber,1,0,1,1023
+Thomas Toby Parkinson,1,0,1,1023
+Thomas Vinterberg,1,0,1,1023
+Thor Freudenthal,1,0,1,1023
+Thurop Van Orman,1,0,1,1023
+Ti West,1,0,1,1023
+Tianyu Zhao,1,0,1,1023
+Ticoy Rodriguez,1,0,1,1023
+Tiffanie Hsu,1,0,1,1023
+Tim Bartley,1,0,1,1023
+Tim Blake Nelson,1,0,1,1023
+Tim Hill,1,0,1,1023
+Tim Neeves,1,0,1,1023
+Tim Rouhana,1,0,1,1023
+Tim Skousen,1,0,1,1023
+Tim Van Someren,1,0,1,1023
+Timo Vuorensola,1,0,1,1023
+Timothy Reckart,1,0,1,1023
+Timothy Ware-Hill,1,0,1,1023
+Tinge Krishnan,1,0,1,1023
+Tinnu Anand,1,0,1,1023
+Tinu Pappachan,1,0,1,1023
+Tirumala Kishore,1,0,1,1023
+To-hoi Kong,1,0,1,1023
+Tobe Hooper,1,0,1,1023
+Toby Haynes,0,1,1,1023
+Toby Trackman,1,0,1,1023
+Todd Biermann,1,0,1,1023
+Todd Haynes,1,0,1,1023
+Todd S. Yellin,1,0,1,1023
+Todd Standing,1,0,1,1023
+Todd Wider,1,0,1,1023
+Todd Wilderman,1,0,1,1023
+Todor Chapkanov,1,0,1,1023
+Tolga Karaçelik,1,0,1,1023
+Tolga Örnek,1,0,1,1023
+Tolu Awobiyi,1,0,1,1023
+Tolulope Itegboje,1,0,1,1023
+Tom Barton-Humphreys,1,0,1,1023
+Tom Edmunds,1,0,1,1023
+Tom Elkins,1,0,1,1023
+Tom Fassaert,1,0,1,1023
+Tom Forrest,1,0,1,1023
+Tom Gianas,1,0,1,1023
+Tom Green,1,0,1,1023
+Tom Holland,1,0,1,1023
+Tom McCarthy,1,0,1,1023
+Tom O'Brien,1,0,1,1023
+Tom O'Dell,1,0,1,1023
+Tom Stern,1,0,1,1023
+Tom Stubberfield,1,0,1,1023
+Tom Tykwer,1,0,1,1023
+Tom Whitter,1,0,1,1023
+Tom Whitworth,1,0,1,1023
+Tomas Brickhill,1,0,1,1023
+Tomas Portella,1,0,1,1023
+Tomasz Mandes,1,0,1,1023
+Tomer Eshed,1,0,1,1023
+Tomer Heymann,1,0,1,1023
+Tomm Moore,1,0,1,1023
+Tommy Avallone,1,0,1,1023
+Tommy Chong,1,0,1,1023
+Tommy O'Haver,1,0,1,1023
+Tommy Wirkola,1,0,1,1023
+Tomoki Kyoda,1,0,1,1023
+Tomotaka Shibayama,1,0,1,1023
+Tony Abulu,1,0,1,1023
+Tony Bancroft,1,0,1,1023
+Tony Collingwood,0,1,1,1023
+Tony Datis,1,0,1,1023
+Tony Elliott,1,0,1,1023
+Tony Kaye,1,0,1,1023
+Tony Leondis,1,0,1,1023
+Tony Stone,1,0,1,1023
+Tony Zierra,1,0,1,1023
+Tope Alake,1,0,1,1023
+Torquil Jones,1,0,1,1023
+Toshiyuki Kanno,1,0,1,1023
+Toshiyuki Tsuru,1,0,1,1023
+Toyin Abraham,1,0,1,1023
+Travis Stevens,1,0,1,1023
+Travis Zariwny,1,0,1,1023
+Travon Free,1,0,1,1023
+Trent Haaga,1,0,1,1023
+Trevor Nunn,1,0,1,1023
+Trevor Ryan,1,0,1,1023
+Trey Borzillieri,0,1,1,1023
+Trey Haley,1,0,1,1023
+Trey Nelson,1,0,1,1023
+Trey Parker,1,0,1,1023
+Trish Sie,1,0,1,1023
+Trisha Ziff,1,0,1,1023
+Tristan Ferland Milewski,1,0,1,1023
+Troy Byer,1,0,1,1023
+Troy Nixey,1,0,1,1023
+Trudie Styler,1,0,1,1023
+Tudor Giurgiu,1,0,1,1023
+Tugçe Soysop,1,0,1,1023
+Tunde Apalowo,1,0,1,1023
+Tyler Greco,1,0,1,1023
+Tyler Measom,0,1,1,1023
+Tània Balló,1,0,1,1023
+Udai Singh Pawar,1,0,1,1023
+Udoka Oyeka,1,0,1,1023
+Uduak-Obong Patrick,1,0,1,1023
+Ui-seok Jo,1,0,1,1023
+Ulrike Kofler,1,0,1,1023
+Umer Adil,1,0,1,1023
+Umesh Bist,1,0,1,1023
+Umesh Ghadge,1,0,1,1023
+Umut Aral,1,0,1,1023
+Umut Kirca,1,0,1,1023
+Unjoo Moon,1,0,1,1023
+Uraaz Bahl,1,0,1,1023
+Uriel Sinai,1,0,1,1023
+Uttung Shelar,1,0,1,1023
+Uwe Boll,1,0,1,1023
+Uzodinma Okpechi,0,1,1,1023
+V C Abhilash,1,0,1,1023
+V. K. Prakash,1,0,1,1023
+V. Scott Balcerek,1,0,1,1023
+Vadim Jean,1,0,1,1023
+Valeria Golino,1,0,1,1023
+Valeria Pivato,1,0,1,1023
+Valli Bindana,1,0,1,1023
+Van M. Pham,1,0,1,1023
+Vandana Kataria,1,0,1,1023
+Vanessa Nöcker,1,0,1,1023
+Vanessa Roth,0,1,1,1023
+Vanita Shastry,1,0,1,1023
+Varun Narvekar,1,0,1,1023
+Vasanth Sai,0,1,1,1023
+Venkatesh Maha,1,0,1,1023
+Venky Kudumula,1,0,1,1023
+Venugopan,1,0,1,1023
+Veronica Velasco,1,0,1,1023
+Vetri Maaran,0,1,1,1023
+Vetrimaaran,1,0,1,1023
+Vibeke Idsøe,1,0,1,1023
+Vibhu Virender Puri,1,0,1,1023
+Vic Armstrong,1,0,1,1023
+Vicente Villanueva,1,0,1,1023
+Vicky Wight,1,0,1,1023
+Victor Cook,1,0,1,1023
+Victor Dal Chele,1,0,1,1023
+Victor Gatonye,1,0,1,1023
+Victor Levin,1,0,1,1023
+Victor Vu,1,0,1,1023
+Victor Zarcoff,1,0,1,1023
+Victoria Bromley,1,0,1,1023
+Vidhu Vinod Chopra,1,0,1,1023
+Vignesh Shivan,0,1,1,1023
+Vijay,1,0,1,1023
+Vijay Jayapal,1,0,1,1023
+Vijay Kumar,1,0,1,1023
+Vijay Kumar Arora,1,0,1,1023
+Vijay Lalwani,1,0,1,1023
+Vijay Maurya,1,0,1,1023
+Vijay Milton,1,0,1,1023
+Vijay Roche,0,1,1,1023
+Vijay S. Bhanushali,0,1,1,1023
+Vijay Yelakanti,1,0,1,1023
+Viju Mane,1,0,1,1023
+Vikram Gandhi,1,0,1,1023
+Vikram Pradhan,1,0,1,1023
+Vikram Tanajirao Patil,1,0,1,1023
+Vinay Bharadwaj,1,0,1,1023
+Vinay Sapru,1,0,1,1023
+Vince Gilligan,1,0,1,1023
+Vincent Kok,1,0,1,1023
+Vincent Perez,1,0,1,1023
+Vincent Ward,1,0,1,1023
+Vincente Minnelli,1,0,1,1023
+Vincenzo Natali,1,0,1,1023
+Vineeth Anil,1,0,1,1023
+Vinod Kapri,1,0,1,1023
+Vipin Parashar,1,0,1,1023
+Viridiana Lieberman,1,0,1,1023
+Vishal Mahadkar,1,0,1,1023
+Vishal Mishra,1,0,1,1023
+Vishnu Govindhan,1,0,1,1023
+Vishwesh Krishnamoorthy,1,0,1,1023
+Visute Poolvoralaks,1,0,1,1023
+Vitor Brandt,1,0,1,1023
+Vivek Agnihotri,1,0,1,1023
+Vivek Wagh,1,0,1,1023
+Volker Arzt,1,0,1,1023
+Volker Weicker,1,0,1,1023
+Vonda Harrell,1,0,1,1023
+Vondie Curtis-Hall,1,0,1,1023
+Vrinda Samartha,1,0,1,1023
+Víctor García,1,0,1,1023
+Wade Allain-Marcus,1,0,1,1023
+Wagner de Assis,1,0,1,1023
+Walerian Borowczyk,1,0,1,1023
+Wally Pfister,1,0,1,1023
+Wash Westmoreland,1,0,1,1023
+Waymon Boone,1,0,1,1023
+Wayne Orr,1,0,1,1023
+Wendy Jo Carlton,1,0,1,1023
+White Trash Tyler,1,0,1,1023
+Wi Ding Ho,1,0,1,1023
+Will Allen,1,0,1,1023
+Will Becher,1,0,1,1023
+Will Canon,1,0,1,1023
+Will Eisenberg,1,0,1,1023
+Will Eubank,1,0,1,1023
+Will Forbes,1,0,1,1023
+Will Graham,1,0,1,1023
+Will Lockhart,1,0,1,1023
+Will Lovelace,1,0,1,1023
+Will Lowell,1,0,1,1023
+Will McCormack,1,0,1,1023
+William Bindley,1,0,1,1023
+William Eubank,1,0,1,1023
+William Friedkin,1,0,1,1023
+William H. Macy,1,0,1,1023
+William Kaufman,1,0,1,1023
+William Monahan,1,0,1,1023
+Wilson Coneybeare,1,0,1,1023
+Wim Bonte,1,0,1,1023
+Wim Wenders,1,0,1,1023
+Wojciech Marczewski,1,0,1,1023
+Wong Fei-Pang,1,0,1,1023
+Wong Kar Wai,1,0,1,1023
+Woo Min-ho,1,0,1,1023
+Woo Ming Jin,1,0,1,1023
+Woody Allen,1,0,1,1023
+Wouter Bouvijn,0,1,1,1023
+Wyatt Cenac,1,0,1,1023
+Wynn Padula,1,0,1,1023
+Xavier Durringer,1,0,1,1023
+Xavier Gens,1,0,1,1023
+Xavier Maingon,1,0,1,1023
+Xavier Manrique,1,0,1,1023
+Xiao Feng,1,0,1,1023
+Xiaoxing Yi,1,0,1,1023
+Xu Zhang,1,0,1,1023
+Y. Joon Chung,1,0,1,1023
+YC Tom Lee,0,1,1,1023
+Yacine Belhousse,1,0,1,1023
+Yance Ford,1,0,1,1023
+Yandy Laurens,1,0,1,1023
+Yang Lei,1,0,1,1023
+Yang Woo-seok,1,0,1,1023
+Yann Arthus-Bertrand,1,0,1,1023
+Yann Gozlan,1,0,1,1023
+Yanyong Kuruaungkoul,1,0,1,1023
+Yarrow Cheney,1,0,1,1023
+Yasir Al Yasiri,1,0,1,1023
+Yasir Nawaz,1,0,1,1023
+Yasuhiro Irie,0,1,1,1023
+Yasushi Kawamura,1,0,1,1023
+Yasushi Muraki,1,0,1,1023
+Yayo Herrero,1,0,1,1023
+Yee Tung-Shing,1,0,1,1023
+Yemi Amodu,1,0,1,1023
+Yen Cheng-kuo,1,0,1,1023
+Yeo Siew Hua,1,0,1,1023
+Yesim Ustaoglu,1,0,1,1023
+Yeung Yat-Tak,1,0,1,1023
+Yibrán Asuad,1,0,1,1023
+Yim Pilsung,0,1,1,1023
+Yin Chen-hao,1,0,1,1023
+Yoav Paz,1,0,1,1023
+Yoo Byung-jae,1,0,1,1023
+Yoon Sung-hyun,1,0,1,1023
+Yoshitaka Takeuchi,1,0,1,1023
+Yoshiyuki Okada,1,0,1,1023
+You-Jeong Chang,1,0,1,1023
+Young Jun Lee,1,0,1,1023
+Younuts!,1,0,1,1023
+Yu Yang,1,0,1,1023
+Yudai Yamaguchi,1,0,1,1023
+Yuen Wo-Ping,1,0,1,1023
+Yuen Woo-ping,1,0,1,1023
+Yuki Tanada,1,0,1,1023
+Yuki Yamato,1,0,1,1023
+Yulene Olaizola,1,0,1,1023
+Yusuf Pirhasan,1,0,1,1023
+Yuval Adler,1,0,1,1023
+Yvan Attal,1,0,1,1023
+Zach Braff,1,0,1,1023
+Zach Clark,1,0,1,1023
+Zach Lipovsky,1,0,1,1023
+Zachary Heinzerling,1,0,1,1023
+Zack Whedon,1,0,1,1023
+Zackary Canepari,1,0,1,1023
+Zakariya,1,0,1,1023
+Zara Hayes,1,0,1,1023
+Zatella Beatty,1,0,1,1023
+Zeek Earl,1,0,1,1023
+Zeke Norton,1,0,1,1023
+Zhang Chong,1,0,1,1023
+Zhang Yimou,1,0,1,1023
+Zhao Ji,1,0,1,1023
+Ziga Virc,1,0,1,1023
+Ziggy Hofmeyr,1,0,1,1023
+Zoe Lister-Jones,1,0,1,1023
+Zsolt Pálfi,1,0,1,1023
+Zuko Nodada,1,0,1,1023
+Zune Kwok,1,0,1,1023
+Álvaro Brechner,1,0,1,1023
+Álvaro Delgado-Aparicio L.,1,0,1,1023
+Álvaro Longoria,1,0,1,1023
+Ángel Gómez Hernández,1,0,1,1023
+Ángeles Reiné,1,0,1,1023
+Çagan Irmak,1,0,1,1023
+Éric Judor,1,0,1,1023
+Éric Toledano,1,0,1,1023
+Éric Warin,1,0,1,1023
+Ísold Uggadóttir,1,0,1,1023
+Óskar Thór Axelsson,1,0,1,1023

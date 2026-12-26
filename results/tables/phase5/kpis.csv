@@ -1,0 +1,14 @@
+metric,value,basis,selected_year
+total_titles,8807.000000,All distinct IDs,2020
+movies,6131.000000,Movie IDs,2020
+tv_shows,2676.000000,TV Show IDs,2020
+movie_share_pct,69.615079,All IDs,2020
+tv_share_pct,30.384921,All IDs,2020
+countries,122.000000,Known country labels,2020
+genres,42.000000,Known genre labels,2020
+avg_movie_minutes,99.564998,Movies with positive minutes,2020
+avg_tv_seasons,1.764948,Series with positive season counts,2020
+annual_additions,1879.000000,Additions in 2020,2020
+yoy_pct,-6.795635,Additions in 2019,2020
+international_coproductions,1315.000000,IDs with at least two country labels,2020
+avg_delay_years,4.697825,Nonnegative year gaps,2020

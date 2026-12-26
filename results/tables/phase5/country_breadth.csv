@@ -1,0 +1,123 @@
+country,titles,genre_labels,leading_genre,leading_genre_pct,genre_hhi
+United States,3690,42,Dramas,22.628726,0.054227
+India,1046,35,International Movies,82.600382,0.175200
+United Kingdom,806,37,British TV Shows,27.915633,0.063326
+Canada,445,37,Comedies,21.123596,0.057107
+France,393,35,International Movies,52.671756,0.108527
+Japan,318,35,International TV Shows,47.484277,0.110110
+Spain,232,32,International Movies,60.344828,0.103621
+South Korea,231,29,International TV Shows,65.800866,0.132145
+Germany,226,32,International Movies,41.592920,0.088262
+Mexico,169,31,International Movies,41.420118,0.085132
+China,162,31,International Movies,43.827160,0.095640
+Australia,160,36,Dramas,23.750000,0.053593
+Egypt,117,21,International Movies,84.615385,0.181451
+Turkey,113,21,International Movies,70.796460,0.146142
+Hong Kong,105,20,International Movies,78.095238,0.196492
+Nigeria,103,16,International Movies,85.436893,0.201868
+Italy,100,28,International Movies,52.000000,0.102438
+Brazil,97,27,International Movies,44.329897,0.083478
+Argentina,91,30,International Movies,63.736264,0.113625
+Belgium,90,22,International Movies,64.444444,0.131457
+Indonesia,90,21,International Movies,88.888889,0.214774
+Taiwan,89,24,International TV Shows,78.651685,0.157504
+Philippines,83,20,International Movies,95.180723,0.216079
+Thailand,70,25,International Movies,57.142857,0.095164
+South Africa,62,24,International Movies,62.903226,0.118459
+Colombia,52,18,International TV Shows,59.615385,0.135510
+Netherlands,50,21,International Movies,74.000000,0.153573
+Denmark,48,20,International Movies,47.916667,0.106310
+Ireland,46,21,Dramas,32.608696,0.076343
+Sweden,42,19,International Movies,45.238095,0.101416
+Poland,41,18,International Movies,63.414634,0.138717
+Singapore,41,22,International TV Shows,46.341463,0.107967
+United Arab Emirates,37,16,International Movies,70.270270,0.159012
+New Zealand,33,20,Dramas,33.333333,0.085066
+Lebanon,31,14,International Movies,70.967742,0.160071
+Israel,30,19,International Movies,46.666667,0.091200
+Norway,30,21,International Movies,53.333333,0.106844
+Chile,29,15,International Movies,58.620690,0.128571
+Russia,27,21,International TV Shows,37.037037,0.087619
+Malaysia,26,15,International Movies,65.384615,0.138322
+Pakistan,24,13,International Movies,79.166667,0.153352
+Czech Republic,22,22,International Movies,45.454545,0.090350
+Switzerland,19,12,International Movies,73.684211,0.201975
+Romania,14,9,International Movies,78.571429,0.194444
+Uruguay,14,10,International Movies,85.714286,0.211073
+Saudi Arabia,13,11,International Movies,69.230769,0.154297
+Austria,12,11,International Movies,75.000000,0.168889
+Luxembourg,12,11,Dramas,66.666667,0.163265
+Finland,11,14,International Movies,54.545455,0.099490
+Greece,11,14,Dramas,27.272727,0.083900
+Hungary,11,9,Dramas,54.545455,0.174603
+Iceland,11,13,Dramas,54.545455,0.111111
+Bulgaria,10,8,Action & Adventure,50.000000,0.179012
+Peru,10,7,International Movies,100.000000,0.272727
+Qatar,10,8,International Movies,90.000000,0.215364
+Jordan,9,11,International Movies,77.777778,0.152000
+Kuwait,8,9,International Movies,62.500000,0.151927
+Serbia,7,8,Dramas,42.857143,0.153061
+Vietnam,7,9,International Movies,100.000000,0.195000
+Cambodia,6,6,Dramas,50.000000,0.194444
+Kenya,6,6,International Movies,66.666667,0.207101
+Morocco,6,6,Dramas,66.666667,0.222222
+Portugal,6,8,Dramas,83.333333,0.183391
+Ghana,5,4,Dramas,100.000000,0.295918
+West Germany,5,10,International Movies,40.000000,0.107438
+Bangladesh,4,4,Dramas,100.000000,0.291667
+Croatia,4,6,Dramas,50.000000,0.185185
+Iran,4,6,Dramas,75.000000,0.206612
+Venezuela,4,4,Documentaries,75.000000,0.312500
+Algeria,3,4,Dramas,100.000000,0.312500
+Malta,3,6,Crime TV Shows,33.333333,0.166667
+Senegal,3,7,Crime TV Shows,33.333333,0.142857
+Slovenia,3,6,Independent Movies,66.666667,0.187500
+Soviet Union,3,6,International Movies,100.000000,0.209877
+Syria,3,6,Dramas,66.666667,0.187500
+Ukraine,3,6,International TV Shows,66.666667,0.183673
+Zimbabwe,3,4,International Movies,100.000000,0.306122
+Cayman Islands,2,2,Children & Family Movies,100.000000,0.500000
+Georgia,2,4,International Movies,100.000000,0.280000
+Guatemala,2,4,International Movies,100.000000,0.280000
+Iraq,2,2,Documentaries,100.000000,0.500000
+Mauritius,2,4,Children & Family Movies,50.000000,0.250000
+Namibia,2,3,International Movies,100.000000,0.375000
+Nepal,2,4,Comedies,100.000000,0.277778
+Afghanistan,1,2,Documentaries,100.000000,0.500000
+Albania,1,2,Dramas,100.000000,0.500000
+Angola,1,2,Action & Adventure,100.000000,0.500000
+Armenia,1,2,Documentaries,100.000000,0.500000
+Azerbaijan,1,3,International TV Shows,100.000000,0.333333
+Bahamas,1,1,Action & Adventure,100.000000,1.000000
+Belarus,1,3,British TV Shows,100.000000,0.333333
+Bermuda,1,1,Documentaries,100.000000,1.000000
+Botswana,1,1,Documentaries,100.000000,1.000000
+Burkina Faso,1,3,Dramas,100.000000,0.333333
+Cameroon,1,2,Dramas,100.000000,0.500000
+Cuba,1,3,Crime TV Shows,100.000000,0.333333
+Cyprus,1,2,Kids' TV,100.000000,0.500000
+Dominican Republic,1,3,Horror Movies,100.000000,0.333333
+East Germany,1,3,Children & Family Movies,100.000000,0.333333
+Ecuador,1,1,Documentaries,100.000000,1.000000
+Ethiopia,1,3,Dramas,100.000000,0.333333
+Jamaica,1,3,Dramas,100.000000,0.333333
+Kazakhstan,1,1,Children & Family Movies,100.000000,1.000000
+Latvia,1,2,Dramas,100.000000,0.500000
+Liechtenstein,1,3,Classic Movies,100.000000,0.333333
+Lithuania,1,2,Dramas,100.000000,0.500000
+Malawi,1,3,Children & Family Movies,100.000000,0.333333
+Mongolia,1,2,Documentaries,100.000000,0.500000
+Montenegro,1,2,Dramas,100.000000,0.500000
+Mozambique,1,3,Dramas,100.000000,0.333333
+Nicaragua,1,1,Documentaries,100.000000,1.000000
+Palestine,1,2,Documentaries,100.000000,0.500000
+Panama,1,2,Documentaries,100.000000,0.500000
+Paraguay,1,2,Action & Adventure,100.000000,0.500000
+Puerto Rico,1,3,Crime TV Shows,100.000000,0.333333
+Samoa,1,2,Documentaries,100.000000,0.500000
+Slovakia,1,2,Dramas,100.000000,0.500000
+Somalia,1,1,Dramas,100.000000,1.000000
+Sri Lanka,1,2,Documentaries,100.000000,0.500000
+Sudan,1,1,Dramas,100.000000,1.000000
+Uganda,1,1,Documentaries,100.000000,1.000000
+Vatican City,1,3,Documentaries,100.000000,0.333333

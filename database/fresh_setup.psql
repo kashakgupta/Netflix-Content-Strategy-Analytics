@@ -1,0 +1,32 @@
+-- Run with psql from the project root on a NEW, empty netflix_db only.
+-- The import uses a client-side path relative to the working directory.
+\set ON_ERROR_STOP on
+DO $guard$
+BEGIN
+  IF current_database() <> 'netflix_db' OR current_setting('server_encoding') <> 'UTF8' THEN
+    RAISE EXCEPTION 'Select a new UTF-8 database named netflix_db';
+  END IF;
+  IF to_regclass('public.netflix_titles') IS NOT NULL
+     OR to_regnamespace('netflix_bi') IS NOT NULL
+     OR to_regnamespace('netflix_clean') IS NOT NULL
+     OR EXISTS (SELECT FROM pg_roles WHERE rolname = 'netflix_reader') THEN
+    RAISE EXCEPTION 'Existing Netflix objects or reader found. Inspect before proceeding.';
+  END IF;
+END $guard$;
+
+\ir schema.sql
+\ir import_data.sql
+\ir views.sql
+-- Clean CSV imports preserve quotes, so no legacy corrections are needed.
+CREATE VIEW netflix_bi.source_titles AS SELECT * FROM public.netflix_titles;
+\ir load_cleaned.sql
+
+BEGIN;
+CREATE ROLE netflix_reader LOGIN NOSUPERUSER NOCREATEDB NOCREATEROLE NOREPLICATION;
+ALTER ROLE netflix_reader SET default_transaction_read_only = on;
+GRANT CONNECT ON DATABASE netflix_db TO netflix_reader;
+GRANT USAGE ON SCHEMA netflix_bi TO netflix_reader;
+GRANT SELECT ON netflix_bi.source_titles, netflix_bi.summary TO netflix_reader;
+COMMIT;
+\ir grant_dashboard_read.sql
+\echo Set the new reader password privately using the psql password prompt before connecting.

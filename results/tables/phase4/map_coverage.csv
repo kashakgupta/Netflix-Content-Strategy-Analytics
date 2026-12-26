@@ -1,0 +1,123 @@
+country,titles,iso3,on_map
+United States,3690,USA,True
+India,1046,IND,True
+United Kingdom,806,GBR,True
+Canada,445,CAN,True
+France,393,FRA,True
+Japan,318,JPN,True
+Spain,232,ESP,True
+South Korea,231,KOR,True
+Germany,226,DEU,True
+Mexico,169,MEX,True
+China,162,CHN,True
+Australia,160,AUS,True
+Egypt,117,EGY,True
+Turkey,113,TUR,True
+Hong Kong,105,HKG,True
+Nigeria,103,NGA,True
+Italy,100,ITA,True
+Brazil,97,BRA,True
+Argentina,91,ARG,True
+Belgium,90,BEL,True
+Indonesia,90,IDN,True
+Taiwan,89,TWN,True
+Philippines,83,PHL,True
+Thailand,70,THA,True
+South Africa,62,ZAF,True
+Colombia,52,COL,True
+Netherlands,50,NLD,True
+Denmark,48,DNK,True
+Ireland,46,IRL,True
+Sweden,42,SWE,True
+Poland,41,POL,True
+Singapore,41,SGP,True
+United Arab Emirates,37,ARE,True
+New Zealand,33,NZL,True
+Lebanon,31,LBN,True
+Israel,30,ISR,True
+Norway,30,NOR,True
+Chile,29,CHL,True
+Russia,27,RUS,True
+Malaysia,26,MYS,True
+Pakistan,24,PAK,True
+Czech Republic,22,CZE,True
+Switzerland,19,CHE,True
+Romania,14,ROU,True
+Uruguay,14,URY,True
+Saudi Arabia,13,SAU,True
+Austria,12,AUT,True
+Luxembourg,12,LUX,True
+Finland,11,FIN,True
+Greece,11,GRC,True
+Hungary,11,HUN,True
+Iceland,11,ISL,True
+Bulgaria,10,BGR,True
+Peru,10,PER,True
+Qatar,10,QAT,True
+Jordan,9,JOR,True
+Kuwait,8,KWT,True
+Serbia,7,SRB,True
+Vietnam,7,VNM,True
+Cambodia,6,KHM,True
+Kenya,6,KEN,True
+Morocco,6,MAR,True
+Portugal,6,PRT,True
+Ghana,5,GHA,True
+West Germany,5,,False
+Bangladesh,4,BGD,True
+Croatia,4,HRV,True
+Iran,4,IRN,True
+Venezuela,4,VEN,True
+Algeria,3,DZA,True
+Malta,3,MLT,True
+Senegal,3,SEN,True
+Slovenia,3,SVN,True
+Soviet Union,3,,False
+Syria,3,SYR,True
+Ukraine,3,UKR,True
+Zimbabwe,3,ZWE,True
+Cayman Islands,2,CYM,True
+Georgia,2,GEO,True
+Guatemala,2,GTM,True
+Iraq,2,IRQ,True
+Mauritius,2,MUS,True
+Namibia,2,NAM,True
+Nepal,2,NPL,True
+Afghanistan,1,AFG,True
+Albania,1,ALB,True
+Angola,1,AGO,True
+Armenia,1,ARM,True
+Azerbaijan,1,AZE,True
+Bahamas,1,BHS,True
+Belarus,1,BLR,True
+Bermuda,1,BMU,True
+Botswana,1,BWA,True
+Burkina Faso,1,BFA,True
+Cameroon,1,CMR,True
+Cuba,1,CUB,True
+Cyprus,1,CYP,True
+Dominican Republic,1,DOM,True
+East Germany,1,,False
+Ecuador,1,ECU,True
+Ethiopia,1,ETH,True
+Jamaica,1,JAM,True
+Kazakhstan,1,KAZ,True
+Latvia,1,LVA,True
+Liechtenstein,1,LIE,True
+Lithuania,1,LTU,True
+Malawi,1,MWI,True
+Mongolia,1,MNG,True
+Montenegro,1,MNE,True
+Mozambique,1,MOZ,True
+Nicaragua,1,NIC,True
+Palestine,1,PSE,True
+Panama,1,PAN,True
+Paraguay,1,PRY,True
+Puerto Rico,1,PRI,True
+Samoa,1,WSM,True
+Slovakia,1,SVK,True
+Somalia,1,SOM,True
+Sri Lanka,1,LKA,True
+Sudan,1,SDN,True
+Uganda,1,UGA,True
+Vatican City,1,VAT,True

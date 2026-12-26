@@ -1,0 +1,43 @@
+genre,count,mean,median
+International Movies,2752,5.13517,2.00000
+Dramas,2427,6.22044,2.00000
+Comedies,1674,6.85902,3.00000
+International TV Shows,1347,1.92873,1.00000
+Documentaries,869,3.06904,1.00000
+Action & Adventure,858,9.62238,4.00000
+TV Dramas,759,1.64690,0.00000
+Independent Movies,756,4.34921,1.00000
+Children & Family Movies,641,5.20437,1.00000
+Romantic Movies,616,6.42370,3.00000
+Thrillers,577,4.41075,2.00000
+TV Comedies,569,2.37258,0.00000
+Crime TV Shows,467,1.19058,0.00000
+Kids' TV,447,3.10067,1.00000
+Docuseries,393,1.61323,0.00000
+Music & Musicals,375,5.90933,1.00000
+Romantic TV Shows,368,2.59511,1.00000
+Horror Movies,357,5.26331,1.00000
+Stand-Up Comedy,342,2.39766,0.00000
+Reality TV,254,1.51575,0.00000
+British TV Shows,252,2.58333,1.00000
+Sci-Fi & Fantasy,242,7.23140,4.00000
+Sports Movies,219,4.31963,1.00000
+Anime Series,175,4.17143,1.00000
+Spanish-Language TV Shows,172,1.73256,0.00000
+TV Action & Adventure,167,1.77246,0.00000
+Korean TV Shows,151,2.03974,1.00000
+Classic Movies,116,45.14655,44.00000
+LGBTQ Movies,102,2.46078,1.00000
+TV Mysteries,97,0.80412,0.00000
+Science & Nature TV,92,1.48913,0.00000
+TV Sci-Fi & Fantasy,83,2.95181,0.00000
+TV Horror,75,0.92000,0.00000
+Anime Features,71,8.14085,4.00000
+Cult Movies,71,25.47887,25.00000
+Teen TV Shows,69,3.04348,0.00000
+Faith & Spirituality,65,2.98462,1.00000
+Movies,57,3.50877,3.00000
+TV Thrillers,57,1.15789,0.00000
+Stand-Up Comedy & Talk Shows,56,0.53571,0.00000
+Classic & Cult TV,26,14.46154,6.50000
+TV Shows,16,19.62500,2.50000

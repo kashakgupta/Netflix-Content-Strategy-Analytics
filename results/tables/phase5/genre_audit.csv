@@ -1,0 +1,43 @@
+genre,snapshot_titles,snapshot_pct,baseline,recent,growth_pct,share_change_pp,exclusion,segment,size_cutoff,benchmark_pct
+International Movies,2752,31.247871,1063,1185,11.476952,-7.045538,,Large / flat or losing share,370.000000,37.292915
+Dramas,2427,27.557625,824,1099,33.373786,-0.829104,,Large / flat or losing share,370.000000,37.292915
+Comedies,1674,19.007608,474,836,76.371308,4.755625,,Large / gaining share,370.000000,37.292915
+International TV Shows,1351,15.340070,419,612,46.062053,0.943330,,Large / gaining share,370.000000,37.292915
+Documentaries,869,9.867151,373,306,-17.962466,-5.291465,,Large / flat or losing share,370.000000,37.292915
+Action & Adventure,859,9.753605,270,372,37.777778,0.033611,,Large / gaining share,370.000000,37.292915
+TV Dramas,763,8.663563,239,328,37.238494,-0.003339,,Large / flat or losing share,370.000000,37.292915
+Independent Movies,756,8.584081,279,349,25.089606,-0.874127,,Large / flat or losing share,370.000000,37.292915
+Children & Family Movies,641,7.278301,163,317,94.478528,2.393133,,Large / gaining share,370.000000,37.292915
+Romantic Movies,616,6.994436,171,323,88.888889,2.265189,,Large / gaining share,370.000000,37.292915
+TV Comedies,581,6.597025,162,243,50.000000,0.528510,,Large / gaining share,370.000000,37.292915
+Thrillers,577,6.551607,179,268,49.720670,0.571134,,Large / gaining share,370.000000,37.292915
+Crime TV Shows,470,5.336664,148,212,43.243243,0.226097,,Large / gaining share,370.000000,37.292915
+Kids' TV,451,5.120927,109,191,75.229358,1.061636,,Large / gaining share,370.000000,37.292915
+Docuseries,395,4.485069,120,169,40.833333,0.109076,,Large / gaining share,370.000000,37.292915
+Music & Musicals,375,4.257977,149,150,0.671141,-1.400936,,Large / flat or losing share,370.000000,37.292915
+Romantic TV Shows,370,4.201204,104,163,56.730769,0.519008,,Large / gaining share,370.000000,37.292915
+Horror Movies,357,4.053594,113,174,53.982301,0.484185,,Small / gaining share,370.000000,37.292915
+Stand-Up Comedy,343,3.894629,152,114,-25.000000,-2.430943,,Small / flat or losing share,370.000000,37.292915
+Reality TV,255,2.895424,56,140,150.000000,1.620436,,Small / gaining share,370.000000,37.292915
+British TV Shows,253,2.872715,91,106,16.483516,-0.486176,,Small / flat or losing share,370.000000,37.292915
+Sci-Fi & Fantasy,243,2.759169,77,117,51.948052,0.289716,,Small / gaining share,370.000000,37.292915
+Sports Movies,219,2.486658,69,97,40.579710,0.058226,,Small / gaining share,370.000000,37.292915
+Anime Series,176,1.998410,33,88,166.666667,1.096106,,Small / gaining share,370.000000,37.292915
+Spanish-Language TV Shows,174,1.975701,51,71,39.215686,0.025176,,Small / gaining share,370.000000,37.292915
+TV Action & Adventure,168,1.907574,37,83,124.324324,0.826743,,Small / gaining share,370.000000,37.292915
+Korean TV Shows,151,1.714545,49,82,67.346939,0.378087,,Small / gaining share,370.000000,37.292915
+Classic Movies,116,1.317134,19,73,284.210526,1.204476,Below minimum,Excluded,370.000000,37.292915
+LGBTQ Movies,102,1.158170,36,47,30.555556,-0.062271,,Small / flat or losing share,370.000000,37.292915
+TV Mysteries,98,1.112751,25,44,76.000000,0.248441,,Small / gaining share,370.000000,37.292915
+Science & Nature TV,92,1.044624,32,35,9.375000,-0.229364,,Small / flat or losing share,370.000000,37.292915
+TV Sci-Fi & Fantasy,84,0.953787,19,38,100.000000,0.305888,Below minimum,Excluded,370.000000,37.292915
+TV Horror,75,0.851595,14,40,185.714286,0.533479,Below minimum,Excluded,370.000000,37.292915
+Anime Features,71,0.806177,16,28,75.000000,0.154894,Below minimum,Excluded,370.000000,37.292915
+Cult Movies,71,0.806177,16,35,118.750000,0.334612,Below minimum,Excluded,370.000000,37.292915
+Teen TV Shows,69,0.783468,10,37,270.000000,0.597451,Below minimum,Excluded,370.000000,37.292915
+Faith & Spirituality,65,0.738049,25,30,20.000000,-0.110994,,Small / flat or losing share,370.000000,37.292915
+Movies,57,0.647212,23,12,-47.826087,-0.502628,,Small / flat or losing share,370.000000,37.292915
+TV Thrillers,57,0.647212,10,26,160.000000,0.315037,Below minimum,Excluded,370.000000,37.292915
+Stand-Up Comedy & Talk Shows,56,0.635858,28,17,-39.285714,-0.550501,,Small / flat or losing share,370.000000,37.292915
+Classic & Cult TV,28,0.317929,13,7,-46.153846,-0.278513,Below minimum,Excluded,370.000000,37.292915
+TV Shows,16,0.181674,4,5,25.000000,-0.012624,Below minimum,Excluded,370.000000,37.292915
