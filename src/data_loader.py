@@ -39,8 +39,12 @@ class Catalogue:
 
 
 def source_mode(source=None):
+    """Explicit settings win. Community Cloud checks out repos under /mount/src."""
     if source is None:
-        source = os.getenv("DATA_SOURCE", dotenv_values(ROOT / ".env", interpolate=False).get("DATA_SOURCE","postgres"))
+        source = os.getenv("DATA_SOURCE")
+    if source is None:
+        default = "csv" if ROOT.as_posix().startswith("/mount/src/") else "postgres"
+        source = dotenv_values(ROOT / ".env", interpolate=False).get("DATA_SOURCE", default)
     if not isinstance(source,str) or source.strip().lower() not in ("postgres","csv"):
         raise CatalogueError("Set DATA_SOURCE to postgres or csv.")
     return source.strip().lower()

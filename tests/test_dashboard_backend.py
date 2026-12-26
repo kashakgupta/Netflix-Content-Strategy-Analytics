@@ -1,3 +1,4 @@
+from pathlib import PurePosixPath
 from unittest.mock import patch
 
 import pandas as pd
@@ -73,6 +74,35 @@ def test_charts(data):
                 charts.heatmap(pd.DataFrame([[2,4],[3,1]]),"Comparison"),
                 charts.world_map(mapped), charts.opportunity_chart(matrix)]:
         assert fig.data and fig.layout.autosize and fig.to_json()
+
+
+def test_source_defaults_and_precedence(monkeypatch):
+    monkeypatch.delenv("DATA_SOURCE", raising=False)
+    with patch.object(dl, "dotenv_values", return_value={}) as config:
+        for root in ("/home/dev/project", "/mount/src-other/project"):
+            monkeypatch.setattr(dl, "ROOT", PurePosixPath(root))
+            assert dl.source_mode() == "postgres"
+        monkeypatch.setattr(dl, "ROOT", PurePosixPath("/mount/src/netflix-content-strategy-analytics"))
+        assert dl.source_mode() == "csv"
+        config.return_value = {"DATA_SOURCE": "postgres"}
+        assert dl.source_mode() == "postgres"
+        monkeypatch.setenv("DATA_SOURCE", " CSV ")
+        assert dl.source_mode() == "csv"
+        assert dl.source_mode("postgres") == "postgres"
+
+
+def test_cloud_csv_without_credentials(monkeypatch):
+    monkeypatch.delenv("DATA_SOURCE", raising=False)
+    monkeypatch.delenv("DB_PASSWORD", raising=False)
+    monkeypatch.setattr(dl, "ROOT", PurePosixPath("/mount/src/netflix-content-strategy-analytics"))
+    refresh_data()
+    with patch.object(dl, "dotenv_values", return_value={}), patch.object(
+        dl, "get_engine", side_effect=AssertionError("CSV must never access PostgreSQL")
+    ):
+        catalogue = dashboard_data()
+        assert catalogue.source == "csv"
+        assert len(catalogue.titles) == catalogue.titles.show_id.nunique() == 8807
+    refresh_data()
 
 
 def test_config(monkeypatch):

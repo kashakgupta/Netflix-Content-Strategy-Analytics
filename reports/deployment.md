@@ -41,13 +41,15 @@ After approval, connect the GitHub account to [Community Cloud](https://share.st
 
 The Cloud build uses Python 3.14. The app requirements select NumPy 2.3.5 for Python 3.14 to use its prebuilt Linux wheel. The local Python 3.12 environment retains NumPy 2.2.6.
 
-In Advanced settings, enter this top-level TOML setting in the Secrets field. It selects the file source and contains no credentials.
+The app selects CSV automatically when the project is checked out under `/mount/src/`, the path observed in this Community Cloud deployment. Other locations default to PostgreSQL. This is a hosting convention and may change. An explicit source argument takes priority over the environment, then the project `.env`, then the location default. A failed PostgreSQL connection never triggers a fallback.
+
+To override an incorrect setting or handle a different hosting path, open the deployed app as its owner, select **Manage app → ⋮ → Settings → Secrets**, and set the following once at the top level, before any section headers. Replace an existing `DATA_SOURCE` line instead of duplicating it. Keep unrelated settings intact. Select **Save changes** and wait for the app to restart. The overview should show **Processed CSV**.
 
 ```toml
 DATA_SOURCE = "csv"
 ```
 
-Keep the local PostgreSQL password off the service. Cloud cannot reach a database on the developer's localhost. Without the setting above, the app defaults to PostgreSQL. Restart the app after changing the source. The local configuration binds to localhost. The hosting service must set its own server address and port at launch.
+Keep the local PostgreSQL password off the service. CSV loading never opens a database connection. Cloud cannot reach a database on the developer's localhost. The hosting service sets its own server address and port at launch.
 
 ## Local deployment rehearsal
 

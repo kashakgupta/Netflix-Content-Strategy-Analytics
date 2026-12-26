@@ -2,7 +2,7 @@
 
 ## Choosing a source
 
-The dashboard calls `dashboard_data()` in src/dashboard_cache.py once per rerun. Show the returned `Catalogue.source` in the interface. Handle `CatalogueError` with a visible message and stop rendering for that run. PostgreSQL is the default. Selection is explicit and a failed connection never starts CSV mode.
+The dashboard calls `dashboard_data()` in src/dashboard_cache.py once per rerun. The interface shows `Catalogue.source` and stops on a load error. PostgreSQL is the local default. The [Community Cloud deployment](deployment.md) defaults to CSV for checkouts under `/mount/src/`. A failed connection never starts CSV mode.
 
 Set DATA_SOURCE in the PowerShell session before launching Streamlit, or in the project .env file. Environment variables take precedence. Restart the app when changing deployment settings.
 
