@@ -54,6 +54,13 @@ def test_filters_and_search(app):
     app.button(key="reset").click().run()
     check(app)
     assert len(app.dataframe[0].value)==len(app.session_state["_full"].titles)
+    app.text_input(key="search_title").set_value("Dick Johnson Is Dead").run()
+    check(app)
+    assert not app.multiselect(key="flt_country").value
+    assert not app.multiselect(key="flt_genre").value
+    assert not app.text_input(key="search_actor").value
+    assert app.dataframe[0].value.Title.tolist()==["Dick Johnson Is Dead"]
+    app.button(key="reset").click().run()
     app.multiselect(key="flt_type").select("Movie").run()
     app.multiselect(key="flt_genre").select("TV Dramas").run()
     check(app)

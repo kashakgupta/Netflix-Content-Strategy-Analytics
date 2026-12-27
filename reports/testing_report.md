@@ -57,6 +57,12 @@ python -m pytest tests/test_dashboard_app.py --tb=short -p no:cacheprovider
 2. At phone width the vertical legend squeezed the map and the workflow text extended past its box. Moved the legend below the map and wrapped the workflow. Both pages passed repeat checks at both widths in both modes. See the updated [mobile map](screenshots/phase8/map_390.png), [desktop map](screenshots/phase8/map_1440.png), [mobile workflow](screenshots/phase8/about_390.png) and [desktop workflow](screenshots/phase8/about_1440.png).
 3. Jupyter reported its Windows selector-thread fallback. A local server log also recorded a connection reset during browser checks. All notebook outputs, browser runs, downloads and final health checks succeeded.
 
+## Community Cloud verification · 27 December 2026
+
+The initial deployment reached the local PostgreSQL default and requested a password. The updated loader selects CSV by default for the hosted checkout under `/mount/src/`. A regression test fails if this mode tries to construct a database engine. All five public GitHub CSV files matched the validated local files byte for byte. The extended suite passed 25 tests and four PostgreSQL dashboard reruns. A read-only comparison matched all five tables and six selections across both modes.
+
+In a signed-out Edge session, all nine [hosted pages](https://kashakgupta-netflix-content-strategy-analyt-dashboardapp-z2azie.streamlit.app/) reported Processed CSV. The seven chart pages rendered 36 Plotly charts with data, plus the embedded production map. Explorer showed 8,807 titles and About reported 35 cleaned fields. The overview showed 6,131 movies and 2,676 series.
+
 ## Remaining limits
 
-Edge used resized desktop viewports. Physical touch devices, other browsers, keyboard and screen-reader accessibility, exhaustive hover and selection behavior, and load testing remain unverified. Before a public release, review dataset redistribution rights and verify the deployed URL separately. This historical snapshot supports catalogue comparisons only.
+Edge used resized desktop viewports. Physical touch devices, other browsers, keyboard and screen-reader accessibility, exhaustive hover and selection behavior, and load testing remain unverified. This historical snapshot supports catalogue comparisons only.

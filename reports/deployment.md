@@ -1,6 +1,8 @@
 # Streamlit Community Cloud deployment
 
-**Deployment target** · public portfolio demonstration of the historical catalogue. This guide describes the configuration. A public URL is only usable after a successful hosted check.
+**[Public dashboard](https://kashakgupta-netflix-content-strategy-analyt-dashboardapp-z2azie.streamlit.app/)** · [GitHub repository](https://github.com/kashakgupta/Netflix-Content-Strategy-Analytics)
+
+All nine pages displayed processed catalogue data in a signed-out Edge session on 27 December 2026. The hosted app does not use the local PostgreSQL server.
 
 ## Run from a clean checkout
 
@@ -55,7 +57,7 @@ Keep the local PostgreSQL password off the service. CSV loading never opens a da
 
 A separate Windows environment installed only the seven direct requirements in the dashboard file. The package consistency check passed. A checkout from the Git index started with the CSV setting above and no raw dataset. All nine pages rendered at 1,440 and 390 pixels in Edge. India plus Dramas returned 662 titles. An actor search for Kher narrowed those results to 55. Empty results and reset worked. The browser downloaded one matching record with eleven columns for *Dick Johnson Is Dead*.
 
-These checks used a local server. A hosted Linux build and signed-out visit still require verification.
+The local rehearsal used Windows. The hosted deployment uses Linux and Python 3.14.11. Repeat the following checks after changing deployment settings.
 
 ## Public acceptance check
 

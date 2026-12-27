@@ -35,8 +35,20 @@ current=st.navigation(pages,position="hidden")
 subtitle=next(r[3] for r in routes if r[1]==current.title)
 
 def reset():
+    # Send explicit values back to mounted widgets. Deleting a key alone can
+    # leave the browser's old selection active on the next interaction.
+    titles = st.session_state["_full"].titles
+    periods = {"flt_release": titles.release_year, "flt_added": titles.year_added}
     for key in list(st.session_state):
-        if key.startswith(("flt_", "search_", "focus_")):
+        if key in periods:
+            years = periods[key].dropna()
+            if not years.empty:
+                st.session_state[key] = (int(years.min()), int(years.max()))
+        elif key.startswith("flt_"):
+            st.session_state[key] = []
+        elif key.startswith("search_"):
+            st.session_state[key] = ""
+        elif key.startswith("focus_"):
             del st.session_state[key]
 
 with st.sidebar:

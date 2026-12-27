@@ -2,7 +2,7 @@
 
 **Content strategy and business analytics dashboard** · Kashak Gupta · PostgreSQL, Python, Jupyter, Plotly and Streamlit
 
-[Executive summary](reports/executive_summary.md) · [Project report](reports/project_report.md) · [Testing evidence](reports/testing_report.md) · [Interview guide](reports/interview_preparation.md)
+**[Open the live dashboard](https://kashakgupta-netflix-content-strategy-analyt-dashboardapp-z2azie.streamlit.app/)** · [Executive summary](reports/executive_summary.md) · [Project report](reports/project_report.md) · [Testing evidence](reports/testing_report.md) · [Interview guide](reports/interview_preparation.md)
 
 **Why did additions fall in 2020?** Among titles retained in this historical catalogue, 2020 had 137 fewer additions than 2019. Movies fell by 140 while TV shows rose by three. A content team could start by checking which film licences expired and which acquisitions changed. The catalogue identifies the shift. Explaining it takes additional evidence.
 
@@ -161,7 +161,7 @@ $env:DASHBOARD_TEST_SOURCE = 'postgres'
 & $python -m pytest tests/test_dashboard_app.py -p no:cacheprovider
 ```
 
-The first command after setting the mode uses local processed data. The next checks the reference snapshot against live SQL and notebook outputs. The last repeats the app tests with PostgreSQL. The [recorded run](reports/testing_report.md) passed 23 tests and four live reruns. Edge checks covered both data sources and two screen widths. No public deployment is claimed.
+The first command after setting the mode uses local processed data. The next checks the reference snapshot against live SQL and notebook outputs. The last repeats the app tests with PostgreSQL. The [deployment checks](reports/testing_report.md) passed 25 tests and four PostgreSQL reruns. All nine hosted pages loaded the processed CSV data in a signed-out browser. PostgreSQL remains the default for local development.
 
 ## Next research steps
 
